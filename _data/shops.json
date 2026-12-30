@@ -75,8 +75,7 @@
     "name": "Air Master",
     "url": "https://www.air-master.hu/",
     "countries": ["HU"],
-    "categories": ["Gas Masks & Connectors"],
-    "tags": ["Machines & Automation"]
+    "categories": ["Machines & Automation", "Gas Masks & Connectors"]
   },
   {
     "name": "Airsoft Legends",
@@ -89,6 +88,13 @@
     "url": "https://allinoneco.co.uk/",
     "countries": ["UK"],
     "categories": ["ABDL"]
+  },
+  {
+    "name": "Allmotex",
+    "url": "https://allmotex.com/",
+    "countries": ["PT"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue"]
   },
   {
     "name": "AlMersDungeon",
@@ -199,8 +205,8 @@
     "name": "Benscore",
     "url": "https://benscore.com/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"],
-    "tags": ["Casual & Streetwear", "Underwear"]
+    "categories": ["Army"],
+    "tags": ["Casual & Streetwear", "Underwear", "Legerkleding", "Militair", "Military", "Tactical & Tech Gear"]
   },
   {
     "name": "Benswild",
@@ -213,7 +219,7 @@
     "name": "BestFixSystems",
     "url": "https://www.bestfixsystems.de/",
     "countries": ["DE"],
-    "categories": ["Specialized"]
+    "categories": ["Cuffs & Restraints"]
   },
   {
     "name": "BIBO Fashion",
@@ -433,14 +439,14 @@
     "name": "DarkShop",
     "url": "https://www.darkshop.nl/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"],
-    "tags": ["Casual & Streetwear", "Cuffs & Restraints", "Underwear", "Workwear"]
+    "categories": ["Tactical & Tech Gear", "Army"],
+    "tags": ["Casual & Streetwear", "Cuffs & Restraints", "Underwear", "Workwear", "Legerkleding", "Militair", "Military"]
   },
   {
     "name": "Despair Lab",
     "url": "https://despairlab.com/",
     "countries": ["CN"],
-    "categories": ["Gas Masks & Connectors"]
+    "categories": ["Machines & Automation", "Gas Masks & Connectors"]
   },
   {
     "name": "DG Lab",
@@ -476,8 +482,8 @@
     "name": "Douwe’s Dump",
     "url": "https://douwesdump.nl/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"],
-    "tags": ["Casual & Streetwear", "Underwear"]
+    "categories": ["Army"],
+    "tags": ["Casual & Streetwear", "Underwear", "Legerkleding", "Militair", "Military", "Tactical & Tech Gear"]
   },
   {
     "name": "Dragon Dildo UK",
@@ -516,8 +522,9 @@
     "name": "Edge O Matic",
     "url": "https://maustec.io/collections/edge-o-matic-base-units",
     "countries": ["US"],
-    "categories": ["Specialized"],
-    "tags": ["Care & Maintenance", "DIY & Repair Supplies", "Machines & Automation", "Pup & Pet Play", "Toys"]
+    "categories": ["Machines & Automation"],
+    "tags": ["Care & Maintenance", "DIY & Repair Supplies", "Pup & Pet Play", "Toys", "Edge-o-Matic", "Maus-Tec"],
+    "aliases": ["MausTec"]
   },
   {
     "name": "Electrastim",
@@ -529,8 +536,8 @@
     "name": "Encased Latex",
     "url": "https://encasedlatex.bigcartel.com/",
     "countries": ["UK"],
-    "categories": ["Specialized"],
-    "tags": ["Rubber & Latex", "Vacbeds & Vacuum Gear"]
+    "categories": ["Sleepsacks & Straitjackets", "Rubber & Latex"],
+    "tags": ["Vacbeds & Vacuum Gear", "Encasedgear", "Skinsack"]
   },
   {
     "name": "EOD Gear",
@@ -570,7 +577,8 @@
     "name": "EuroCatsuits",
     "url": "https://www.eurocatsuits.com/contact.php?la=nl&currency=EUR",
     "countries": ["CZ"],
-    "categories": ["Rubber & Latex", "Vacbeds & Vacuum Gear", "DIY & Repair Supplies"]
+    "categories": ["Rubber & Latex", "Vacbeds & Vacuum Gear", "DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools"]
   },
   {
     "name": "Fabric of the universe",
@@ -578,6 +586,13 @@
     "countries": ["US"],
     "categories": ["Tactical & Tech Gear", "Casual & Streetwear"],
     "tags": ["Underwear"]
+  },
+  {
+    "name": "FaszinationLatex",
+    "url": "https://www.faszinationlatex.com/",
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools"]
   },
   {
     "name": "FC Moto",
@@ -633,6 +648,13 @@
     "countries": ["DE"],
     "categories": ["Pup & Pet Play"],
     "tags": ["Chastity", "Harnesses", "Impact Play", "Machines & Automation", "Rubber & Latex", "Toys"]
+  },
+  {
+    "name": "Fetishuniverse",
+    "url": "https://www.funi.de/",
+    "countries": ["DE"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue"]
   },
   {
     "name": "Fetish Zone",
@@ -704,8 +726,7 @@
     "name": "Fuck Yeah!",
     "url": "https://fuckyeah.uk/",
     "countries": ["UK"],
-    "categories": ["Specialized"],
-    "tags": ["Machines & Automation"]
+    "categories": ["Machines & Automation"]
   },
   {
     "name": "Full Kit Gear",
@@ -757,8 +778,8 @@
     "name": "Gearpoint",
     "url": "https://www.gearpoint.nl/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"],
-    "tags": ["Casual & Streetwear", "Underwear"]
+    "categories": ["Tactical & Tech Gear", "Army"],
+    "tags": ["Casual & Streetwear", "Underwear", "Legerkleding", "Militair", "Military"]
   },
   {
     "name": "Greedy Cluster",
@@ -837,7 +858,7 @@
     "url": "https://www.into-latex.co.uk/",
     "countries": ["UK"],
     "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
-    "tags": ["Care & Maintenance", "Electro", "Underwear"]
+    "tags": ["Care & Maintenance", "Electro", "Underwear", "Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
   },
   {
     "name": "Invincible Rubber",
@@ -856,8 +877,8 @@
     "name": "Jopies webshop",
     "url": "https://www.jopieswebshop.nl/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear", "Workwear"],
-    "tags": ["Sportswear", "Underwear"]
+    "categories": ["Army", "Workwear"],
+    "tags": ["Sportswear", "Underwear", "Legerkleding", "Militair", "Military", "Tactical & Tech Gear"]
   },
   {
     "name": "Jor Wear",
@@ -961,6 +982,13 @@
     "tags": ["Cuffs & Restraints", "Toys"]
   },
   {
+    "name": "KlinikBondage",
+    "url": "https://www.klinikbondage.com/",
+    "countries": ["DE"],
+    "categories": ["Cuffs & Restraints"],
+    "tags": ["Segufix", "Fixatie"]
+  },
+  {
     "name": "Knotme",
     "url": "https://knotme.eu/",
     "countries": ["PL"],
@@ -990,6 +1018,13 @@
     "url": "https://www.latexas.com/",
     "countries": ["DE"],
     "categories": ["Rubber & Latex"]
+  },
+  {
+    "name": "Latex Ateljén",
+    "url": "https://latexateljen.se/",
+    "countries": ["SE"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools"]
   },
   {
     "name": "Latex Catfish",
@@ -1027,17 +1062,45 @@
     "tags": ["Gags", "Pup & Pet Play"]
   },
   {
+    "name": "Latex per Meter",
+    "url": "https://www.latexpermeter.com/",
+    "countries": ["NL"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue"]
+  },
+  {
+    "name": "LatexRepair",
+    "url": "https://www.latexrepair.nl/",
+    "countries": ["NL"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools", "Startpakket", "Starter kit"]
+  },
+  {
     "name": "Latex Skin",
     "url": "https://www.latexskin.pl/",
     "countries": ["PL"],
     "categories": ["Rubber & Latex"]
   },
   {
+    "name": "Latex Supplies",
+    "url": "https://latexsupplies.com/",
+    "countries": ["ES"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
+  },
+  {
     "name": "Latextil",
     "url": "https://www.latextil.de/",
     "countries": ["DE"],
     "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
-    "tags": ["Care & Maintenance", "Gas Masks & Connectors"]
+    "tags": ["Care & Maintenance", "Gas Masks & Connectors", "Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools", "Startpakket", "Starter kit"]
+  },
+  {
+    "name": "Latexwork",
+    "url": "https://latexwork.com/",
+    "countries": ["DE"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools", "Startpakket", "Starter kit"]
   },
   {
     "name": "Latex’D",
@@ -1119,8 +1182,8 @@
     "name": "MC Hurt",
     "url": "https://www.mchurt.eu/en/",
     "countries": ["DE"],
-    "categories": ["General"],
-    "tags": ["Cuffs & Restraints", "Gags", "Impact Play", "Rope & Shibari", "Sleepsacks & Straitjackets"]
+    "categories": ["Impact Play"],
+    "tags": ["Cuffs & Restraints", "Gags", "Rope & Shibari", "Sleepsacks & Straitjackets"]
   },
   {
     "name": "Men Attitude",
@@ -1172,6 +1235,13 @@
     "tags": ["Care & Maintenance", "Harnesses", "Leather", "Rubber & Latex", "Toys", "Underwear"]
   },
   {
+    "name": "MJTrends",
+    "url": "https://www.mjtrends.com/",
+    "countries": ["US"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latexlijm", "Latex glue", "Gereedschap", "Tools"]
+  },
+  {
     "name": "mmmm",
     "url": "https://mmmm.sk/",
     "countries": ["SK"],
@@ -1188,7 +1258,7 @@
     "name": "MotorCross AAD",
     "url": "https://www.motorcrossaad-webshop.nl/",
     "countries": ["NL"],
-    "categories": ["Specialized"]
+    "categories": ["MX Gear"]
   },
   {
     "name": "MR-S-Leather",
@@ -1231,9 +1301,10 @@
   },
   {
     "name": "My K9 EU",
-    "url": "https://www.my-k9.eu/en/embroidered-dog-collars-with-name-personalised",
+    "url": "https://4kyon.com/",
     "countries": ["NL"],
-    "categories": ["Specialized"]
+    "categories": ["Pup & Pet Play"],
+    "aliases": ["4Kyon"]
   },
   {
     "name": "Mystim",
@@ -1267,11 +1338,18 @@
     "categories": ["Toys"]
   },
   {
+    "name": "NimuesLatex",
+    "url": "https://nimueslatex.com/",
+    "countries": ["US"],
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie"]
+  },
+  {
     "name": "NL Tactical",
     "url": "https://www.nltactical.nl/en/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"],
-    "tags": ["Underwear"]
+    "categories": ["Tactical & Tech Gear", "Army"],
+    "tags": ["Underwear", "Legerkleding", "Militair", "Military"]
   },
   {
     "name": "Nomad Complex",
@@ -1279,6 +1357,13 @@
     "countries": ["CA"],
     "categories": ["Furry", "Casual & Streetwear"],
     "tags": ["Underwear"]
+  },
+  {
+    "name": "NordicLatex",
+    "url": "https://www.etsy.com/shop/NordicLatex",
+    "countries": ["US"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Gereedschap", "Tools"]
   },
   {
     "name": "Nothosaur",
@@ -1291,6 +1376,13 @@
     "url": "https://www.nru.co.uk/",
     "countries": ["UK"],
     "categories": ["ABDL"]
+  },
+  {
+    "name": "ODDIA",
+    "url": "https://weareoddia.com/en/",
+    "countries": ["CZ"],
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools"]
   },
   {
     "name": "Odyn Athletics",
@@ -1432,16 +1524,17 @@
     "tags": ["Care & Maintenance", "Chastity", "Cuffs & Restraints", "Electro", "Gags", "Harnesses", "Impact Play", "Leather", "Neoprene", "Playroom", "Pup & Pet Play", "Rubber & Latex", "Toys", "Underwear"]
   },
   {
+    "name": "Radical Rubber",
+    "url": "https://radicalrubber.co.uk/",
+    "countries": ["UK"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware", "Latexlijm", "Latex glue", "Gereedschap", "Tools", "Startpakket", "Starter kit"]
+  },
+  {
     "name": "Ram Shackle Leather",
     "url": "https://www.ramshacklegear.com/",
     "countries": ["US"],
     "categories": ["Pup & Pet Play"]
-  },
-  {
-    "name": "Raw Love Studios",
-    "url": "https://www.etsy.com/shop/RawLoveStudio",
-    "countries": ["US"],
-    "categories": ["Specialized"]
   },
   {
     "name": "RB Originals",
@@ -1465,7 +1558,7 @@
     "name": "Reduktionfan shop",
     "url": "https://reduktionsfan-shop.com/",
     "countries": ["DE"],
-    "categories": ["Specialized"]
+    "categories": ["Gas Masks & Connectors", "Machines & Automation"]
   },
   {
     "name": "Refform",
@@ -1511,8 +1604,8 @@
     "name": "Rubbella",
     "url": "https://www.rubbella.nl/?lang=en",
     "countries": ["NL"],
-    "categories": ["Rubber & Latex"],
-    "tags": ["Care & Maintenance", "DIY & Repair Supplies", "Underwear"]
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
+    "tags": ["Care & Maintenance", "Underwear", "Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
   },
   {
     "name": "Rubber Dutch",
@@ -1543,8 +1636,8 @@
     "name": "Rubberik",
     "url": "https://rubberik.at/index.php?route=common/home",
     "countries": ["AT"],
-    "categories": ["Rubber & Latex"],
-    "tags": ["Care & Maintenance", "Gas Masks & Connectors", "Underwear"]
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
+    "tags": ["Care & Maintenance", "Gas Masks & Connectors", "Underwear", "Latex sheeting", "Latexfolie"]
   },
   {
     "name": "Rubber Loft",
@@ -1600,15 +1693,15 @@
   },
   {
     "name": "Segufix Shop Germany",
-    "url": "https://www.segufixshop-germany.com/",
+    "url": "https://www.segufix.com/",
     "countries": ["DE"],
-    "categories": ["Specialized"]
+    "categories": ["Cuffs & Restraints"]
   },
   {
     "name": "Serious kit",
     "url": "https://www.seriouskitshop.com/",
     "countries": ["UK"],
-    "categories": ["Electro", "Vacbeds & Vacuum Gear"],
+    "categories": ["Machines & Automation", "Electro", "Vacbeds & Vacuum Gear"],
     "tags": ["Harnesses"]
   },
   {
@@ -1661,8 +1754,7 @@
     "name": "Slick Aroma Gear",
     "url": "https://shop.slickstore.co.uk/product-category/aroma-gear/",
     "countries": ["UK"],
-    "categories": ["Specialized"],
-    "tags": ["Gas Masks & Connectors"]
+    "categories": ["Gas Masks & Connectors"]
   },
   {
     "name": "Slick Latex Care",
@@ -1687,7 +1779,7 @@
     "name": "SneakerMask",
     "url": "https://sneakermask.com/",
     "countries": ["ES"],
-    "categories": ["Specialized"]
+    "categories": ["Sportswear"]
   },
   {
     "name": "Space Pup Silver",
@@ -1770,6 +1862,13 @@
     "url": "https://stylefetish.de/",
     "countries": ["DE"],
     "categories": ["Playroom", "Cuffs & Restraints"]
+  },
+  {
+    "name": "Supatex UK",
+    "url": "https://www.supatex.co.uk/",
+    "countries": ["UK"],
+    "categories": ["DIY & Repair Supplies"],
+    "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
   },
   {
     "name": "SwisOk",
@@ -1928,7 +2027,8 @@
     "name": "UF Pro",
     "url": "https://ufpro.com/",
     "countries": ["NL"],
-    "categories": ["Tactical & Tech Gear"]
+    "categories": ["Tactical & Tech Gear", "Army"],
+    "tags": ["Legerkleding", "Militair", "Military"]
   },
   {
     "name": "Uncover Creations",
@@ -1966,6 +2066,13 @@
     "tags": ["Care & Maintenance"]
   },
   {
+    "name": "US Jail Supply",
+    "url": "https://www.usjailsupply.com/category_s/1844.htm",
+    "countries": ["US"],
+    "categories": ["Prison"],
+    "tags": ["Gevangeniskleding", "Gevangenis", "Jail", "Prisoner", "Inmate uniforms"]
+  },
+  {
     "name": "Ut disguise master mask",
     "url": "https://www.utdisguisemastermask.com/collections/fetish-masks",
     "countries": ["US"],
@@ -1989,7 +2096,7 @@
     "name": "Venus for Men",
     "url": "https://venusformen.com/",
     "countries": ["US"],
-    "categories": ["Specialized"]
+    "categories": ["Machines & Automation"]
   },
   {
     "name": "Villain garcon",

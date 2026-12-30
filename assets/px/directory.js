@@ -405,7 +405,7 @@
       p.append(external(credit),'.');body.append(p);
     }
     section('Using the webshop list');
-    paragraph('Categories show what a shop specializes in. General is for shops with a wide range. Specialized covers niches without a dedicated category.');
+    paragraph('Categories show what a shop specializes in. General is for shops with a wide range.');
     paragraph('Search also finds shops that carry a product outside their main specialties. Try “pup play US” or “latex NL”. Clear the category filter to search all shops.');
     paragraph('Country labels come from the community. They do not confirm shipping or business locations. SW is shown as supplied.');
     section('Adults only · 18+');
