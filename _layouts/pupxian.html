@@ -22,7 +22,7 @@
   <meta name="description" content="{{ page_info.description | escape }}">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23191a18'/%3E%3Cpath d='M6 4h12v16l-6-4-6 4Z' fill='%23b0ff2c'/%3E%3C/svg%3E">
   <link rel="preload" href="{{ prefix }}assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=22">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=24">
   {% if page.hypno %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=21">
   <script defer src="{{ prefix }}assets/px/hypno.js?v=13"></script>
@@ -32,7 +32,7 @@
   {% else %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
   {% endif %}
-  <script defer src="{{ prefix }}assets/px/directory.js?v=16"></script>
+  <script defer src="{{ prefix }}assets/px/directory.js?v=24"></script>
 </head>
 <body{% if page.hypno %} class="hypno"{% elsif page.content_page %} class="content-page{% if page.topic == 'travel' %} travel-page{% endif %}"{% endif %}>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -43,26 +43,27 @@
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
     <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5h.3M4 12h.3M4 19h.3M9 5h11M9 12h11M9 19h11"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
   </svg>
   <header>
     <div class="wrap bar">
       <a class="brand" href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" aria-label="{{ site.data.pages.brand | escape }} home"><b>{{ site.data.pages.brand | escape }}</b></a>
-      <nav class="enhanced" id="nav" aria-label="Main">
-        <a href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" id="home-link"{% unless page.hypno or page.content_page %} aria-current="page"{% endunless %}>{{ site.data.pages.shops.title | escape }}</a>
-        <a id="hypno-link" href="{% if page.hypno %}./{% else %}{{ prefix }}hypno/{% endif %}"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
-        <a id="travel-link" href="{{ prefix }}travel-events/"{% if page.topic == 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.travel.title | escape }}</a>
-        <a id="content-link" href="{{ prefix }}other-content/"{% if page.content_page and page.topic != 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.other.title | escape }}</a>
-        <a href="#updates">{{ site.data.pages.updates.title | escape }}</a>
-        <a href="#about">{{ site.data.pages.about.title | escape }}</a>
-        <a href="#contribute" class="mobile-only">{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
-      </nav>
+      <div class="navigation enhanced">
+        <nav id="nav" aria-label="Main">
+          <a href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" id="home-link"{% unless page.hypno or page.content_page %} aria-current="page"{% endunless %}><span class="nav-full">{{ site.data.pages.shops.title | escape }}</span><span class="nav-short">{{ site.data.pages.shops.shortTitle | default: "Shops" | escape }}</span></a>
+          <a id="hypno-link" href="{% if page.hypno %}./{% else %}{{ prefix }}hypno/{% endif %}"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
+          <a id="travel-link" href="{{ prefix }}travel-events/"{% if page.topic == 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.travel.title | escape }}</a>
+          <a id="content-link" href="{{ prefix }}other-content/"{% if page.content_page and page.topic != 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.other.title | escape }}</a>
+        </nav>
+        <nav id="info-nav" aria-label="Site information">
+          <a href="#updates">{{ site.data.pages.updates.title | escape }}</a>
+          <a href="#about">{{ site.data.pages.about.title | escape }}</a>
+        </nav>
+      </div>
       <div class="actions enhanced">
-        <button type="button" class="saved-btn" id="saved" aria-pressed="false"><svg class="icon"><use href="#i-bookmark"/></svg> Saved<span id="saved-num"></span></button>
-        <a class="suggest" href="#contribute" title="{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}"><svg class="icon"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
-        <button type="button" id="menu" class="mobile-only" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+        <button type="button" class="saved-btn" id="saved" title="Saved" aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="#i-bookmark"/></svg> <span class="saved-label">Saved</span><span id="saved-num"></span></button>
+        <a class="suggest" href="#contribute" title="{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
       </div>
     </div>
   </header>

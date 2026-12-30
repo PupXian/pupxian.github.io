@@ -99,13 +99,6 @@
     const r=modal.getBoundingClientRect();
     if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) modal.close();
   };
-  function menu(open) {
-    $('nav').classList.toggle('open',open);
-    $('menu').setAttribute('aria-expanded',String(open));
-  }
-  $('menu').onclick = ()=>menu(!$('nav').classList.contains('open'));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false);});
-
   const onHypno = document.body.classList.contains('hypno');
   const categories = new Map();
   let shopRoute;
@@ -426,7 +419,6 @@
       }
     }
     $('saved').onclick = ()=>{
-      menu(false);
       if (savedOnly) leaveSaved();
       else {
         previous={query:query.value, region:region.value, order:order.value, category};
@@ -484,7 +476,6 @@
     else if (shopRoute) shopRoute(id);
   }
   document.addEventListener('click',e=>{
-    if (!e.target.closest('#menu')) menu(false);
     const a=e.target.closest('a[href^="#"]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
