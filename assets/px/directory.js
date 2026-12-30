@@ -35,6 +35,7 @@
   const english = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames('en', {type:'region'}) : null;
   const dutch = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames('nl', {type:'region'}) : null;
   function labelFor(code, names=english) {
+    if (code==='CN') return 'China';
     if (code==='CH' || code==='SW' || !names || !/^[A-Z]{2}$/.test(code)) return code;
     return names.of(regionCode(code)) || code;
   }
@@ -44,12 +45,31 @@
     'rope--shibari':'touw kinbaku', 'electro':'estim e stim electrostim',
     'gas-masks--connectors':'gasmaske gasmask gasmasker gasmaskers',
     'leather':'leer leder leatherwear', 'underwear--clothing':'underwear kleding ondergoed',
+    'underwear':'ondergoed ondermode onderkleding clothing',
+    'casual--streetwear':'casualwear street wear vrijetijdskleding kleding clothing',
+    'harnesses':'harness harnas harnassen harnais',
+    'gags':'knebel knevel mondknevels',
+    'cuffs--restraints':'boeien handboeien polsboeien restraints',
+    'vacbeds--vacuum-gear':'vacbed vacuumbed vacuumbedden',
+    'sleepsacks--straitjackets':'slaapzak dwangbuis dwangbuizen straightjacket',
+    'inflatables':'opblaasbaar opblaasbare',
+    'impact-play':'impactspel slagspel',
+    'neoprene':'neopreen', 'silicone':'siliconen',
+    'care--maintenance':'onderhoud verzorging',
+    'diy--repair-supplies':'reparatie zelfbouw',
+    'workwear':'werkkleding', 'mx-gear':'motocross motorcross',
+    'machines--automation':'machines automatisering',
     'art-work':'artwork kunst','sportswear':'sportkleding'
   };
   // Keep the original links to categories working, including #rubber--latex.
   function categoryId(name) {
     if (name === 'Art & Illustration') return 'art-work';
     return name.toLowerCase().replace(/ +/g,'-').replace(/[^a-z0-9-]/g,'') || encodeURIComponent(name);
+  }
+  // A tag uses the same search vocabulary as a category, but never creates a filter.
+  function searchLabel(label) {
+    const id = categoryId(label);
+    return Object.hasOwn(keywords,id) ? label + ' ' + keywords[id] : label;
   }
   const shops = new Map(), categories = new Map();
   const source = $('editorial');
@@ -102,7 +122,8 @@
     item.regions.forEach(code=>regions.add(code));
     item.names = Array.from(item.aliases,normalize);
     item.hostname = new URL(item.url).hostname.replace(/^www\./,'');
-    item.index = normalize([...item.aliases, ...item.tags, ...Array.from(item.categories,c=>c.name+' '+(keywords[c.id]||'')), item.hostname].join(' '));
+    const topics = [...item.tags, ...Array.from(item.categories, c => c.name)];
+    item.index = normalize([...item.aliases, ...topics.map(searchLabel), item.hostname].join(' '));
     item.compact = item.index.replaceAll(' ','');
   }
   const query = $('q'), region = $('region'), order = $('order');
@@ -268,6 +289,7 @@
     if (query.value.trim()) chip('“'+query.value.trim()+'”',()=>query.value='');
 
     if (savedOnly) chip('Saved',leaveSaved);
+    if (query.value.trim()) group.append(el('span', 'Results also include shops that carry related products.'));
     group.hidden = !group.childElementCount;
   }
   function render(more=false) {
@@ -302,7 +324,7 @@
   const compact = matchMedia('(max-width: 940px)');
   const tiny = matchMedia('(max-width: 370px)');
   function sizeLabels() {
-    query.placeholder = tiny.matches ? 'Search shops…' : compact.matches ? 'Shop, category or country' : 'Search by shop, category or country';
+    query.placeholder = tiny.matches ? 'Search shops…' : compact.matches ? 'Shop, product type or country' : 'Search by shop, product type or country';
     $('mobile-category').options[0].textContent = tiny.matches ? 'Category' : 'All categories';
     region.options[0].textContent = tiny.matches ? 'Country' : 'All countries';
     $('subtitle').textContent = compact.matches
@@ -383,7 +405,9 @@
       p.append(external(credit),'.');body.append(p);
     }
     section('Using the webshop list');
-    paragraph('Try “latex NL” or “leather UK”. Country labels come from the community. They do not confirm shipping or business locations. CH and SW are shown as supplied. A shop can appear in more than one category.');
+    paragraph('Categories show what a shop specializes in. General is for shops with a wide range. Specialized covers niches without a dedicated category.');
+    paragraph('Search also finds shops that carry a product outside their main specialties. Try “pup play US” or “latex NL”. Clear the category filter to search all shops.');
+    paragraph('Country labels come from the community. They do not confirm shipping or business locations. SW is shown as supplied.');
     section('Adults only · 18+');
     paragraph($('disclaimer')?.nextElementSibling?.textContent || 'Only for adults aged 18 or older.');
     section('Privacy');
@@ -408,7 +432,19 @@
       const automatic = $('automatic-updates');
       const earlier = $('updates')?.nextElementSibling?.querySelectorAll('li') || [];
       if (automatic) {
-        for (const day of automatic.children) body.append(day.cloneNode(true));
+        for (const day of automatic.children) {
+          const sectionCopy = day.cloneNode(true);
+          // Keep long update days readable while retaining every underlying entry.
+          for (const list of sectionCopy.querySelectorAll('ul')) {
+            if (list.childElementCount <= 10) continue;
+            const fold = el('details');
+            const summary = el('summary', 'View ' + list.childElementCount + ' entries', 'accent');
+            summary.style.cursor = 'pointer';
+            list.replaceWith(fold);
+            fold.append(summary, list);
+          }
+          body.append(sectionCopy);
+        }
         if (earlier.length) section('Earlier updates');
       } else if (!earlier.length) paragraph('No updates yet.');
       for (const li of earlier) {
@@ -451,6 +487,10 @@
   }
   function route(id) {
     if (id===reportId) id='contribute';
+    // The old combined category was split into Underwear and Casual & Streetwear.
+    if (id==='underwear--clothing' && !categories.has(id)) {
+      reset();query.value='clothing';render();goResults();return;
+    }
     if (id==='shop-updates') id='updates';
     // Keep old README anchors working without shadowing a shop category or a menu item.
     if (id==='additional-interesting-kink-sites--channels' || id==='chastity-1') id='resources';
