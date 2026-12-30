@@ -1,0 +1,21 @@
+<aside class="tr-bar" id="tr-bar" aria-labelledby="tr-browse" hidden>
+  <h2 id="tr-browse">{{ current_topic.browse | escape }}</h2>
+  <div class="tr-modes" role="group" aria-label="Travel categories">
+    <button type="button" data-mode="events" aria-pressed="true">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4Z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>
+      {{ current_topic.filters[0] | escape }}<small></small>
+    </button>
+    <button type="button" data-mode="clubs" aria-pressed="false">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 4h19L12 14Zm4 4h11M12 14v7m-5 0h10"/></svg>
+      {{ current_topic.filters[1] | escape }}<small></small>
+    </button>
+  </div>
+  <div class="tr-location-filter">
+    <label for="tr-country">{{ current_topic.country | escape }}</label>
+    <div class="picker tr-country">
+      <select id="tr-country" aria-label="Filter by country"><option value="">{{ current_topic.allCountries | escape }}</option></select>
+      <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+    </div>
+  </div>
+  <p class="oc-tip">{{ current_topic.tip | escape }}</p>
+</aside>
