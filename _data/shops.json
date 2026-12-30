@@ -3,7 +3,7 @@
     "name": "0 Fox Shop",
     "url": "https://0foxshop.com/",
     "countries": ["US"],
-    "categories": ["Underwear & Clothing"]
+    "categories": ["Underwear & Clothing", "Furry"]
   },
   {
     "name": "24MX",
@@ -15,18 +15,18 @@
     "name": "665 Leather",
     "url": "https://www.665leather.com/",
     "countries": ["US"],
-    "categories": ["General"]
+    "categories": ["Care & Maintenance", "Cuffs & Restraints", "Harnesses", "Impact Play", "Machines & Automation", "Neoprene", "Sleepsacks & Straitjackets", "Chastity", "Electro", "Gas Masks & Connectors", "Leather", "Playroom", "Pup & Pet Play", "Toys", "Underwear & Clothing"]
   },
   {
     "name": "AASSSOX",
     "url": "https://aasssoxx.pl/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["PL"],
+    "categories": ["Underwear & Clothing", "Harnesses", "Neoprene", "Nylon", "PVC & Vinyl", "Spandex & Lycra", "Pup & Pet Play", "Sportswear"]
   },
   {
     "name": "AB-DL-TB Club Shop",
     "url": "https://ab-dl-tb-club-shop.nl/en/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["ABDL"]
   },
   {
@@ -38,7 +38,7 @@
   {
     "name": "ABDLfactory",
     "url": "https://abdlfactory.com/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["ABDL"]
   },
   {
@@ -50,26 +50,26 @@
   {
     "name": "Addicted",
     "url": "https://addicted.es/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["ES"],
+    "categories": ["Underwear & Clothing", "Harnesses"]
   },
   {
     "name": "AD Fetish",
     "url": "https://adfetish.com/",
     "countries": ["ES"],
-    "categories": ["Underwear & Clothing"]
+    "categories": ["Underwear & Clothing", "Harnesses", "Leather", "Toys"]
   },
   {
     "name": "Adidas Wrestling",
     "url": "https://adidaswrestling.com/collections/wrestling-singlets",
-    "countries": [],
+    "countries": ["US"],
     "categories": ["Sportswear"]
   },
   {
     "name": "Air Master",
     "url": "https://www.air-master.hu/",
-    "countries": [],
-    "categories": ["Specialized"]
+    "countries": ["HU"],
+    "categories": ["Machines & Automation", "Gas Masks & Connectors"]
   },
   {
     "name": "Airsoft Legends",
@@ -81,13 +81,13 @@
     "name": "Allinoneco",
     "url": "https://allinoneco.co.uk/",
     "countries": ["UK"],
-    "categories": ["ABDL"]
+    "categories": ["ABDL", "Underwear & Clothing"]
   },
   {
     "name": "AlMersDungeon",
     "url": "https://www.etsy.com/shop/AlMersDungeon",
-    "countries": [],
-    "categories": ["Furry"]
+    "countries": ["SK"],
+    "categories": ["Furry", "Cuffs & Restraints", "Harnesses", "Pup & Pet Play"]
   },
   {
     "name": "Alpine Stars",
@@ -104,20 +104,20 @@
   {
     "name": "Anatomie Shop",
     "url": "https://eu.shibaristore.com/",
-    "countries": [],
-    "categories": ["Rope & Shibari"]
+    "countries": ["UK"],
+    "categories": ["Rope & Shibari", "Care & Maintenance"]
   },
   {
     "name": "Andrew Fox Crafts",
     "url": "https://www.etsy.com/shop/AndrewFoxCrafts",
-    "countries": [],
-    "categories": ["Leather"]
+    "countries": ["FR"],
+    "categories": ["Leather", "Cuffs & Restraints", "Pup & Pet Play"]
   },
   {
     "name": "Army of Men",
     "url": "https://armyofmen.com/",
     "countries": ["AU"],
-    "categories": ["General"]
+    "categories": ["Cuffs & Restraints", "Harnesses", "Leather", "Pup & Pet Play"]
   },
   {
     "name": "Aroma Pump Hose",
@@ -128,20 +128,20 @@
   {
     "name": "ARubber",
     "url": "https://www.etsy.com/shop/ARubber",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["CZ"],
+    "categories": ["Rubber & Latex", "Cuffs & Restraints", "Harnesses", "Furry", "Pup & Pet Play"]
   },
   {
     "name": "Ass tricks apparel",
     "url": "https://www.asstricksapparel.com/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["US"],
+    "categories": ["Underwear & Clothing", "Harnesses"]
   },
   {
     "name": "Attire Invention",
     "url": "https://attire-invention.de/",
     "countries": ["DE"],
-    "categories": ["Tactical & Tech Gear"]
+    "categories": ["Tactical & Tech Gear", "Harnesses"]
   },
   {
     "name": "Auner",
@@ -152,8 +152,8 @@
   {
     "name": "Awruffgear",
     "url": "https://awruffgear.com/",
-    "countries": [],
-    "categories": ["Furry"]
+    "countries": ["DE"],
+    "categories": ["Furry", "Underwear & Clothing"]
   },
   {
     "name": "Bad Dragon",
@@ -164,8 +164,8 @@
   {
     "name": "Barcode Berlin",
     "url": "https://store.barcodeberlin.com/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["PT"],
+    "categories": ["Underwear & Clothing", "Sportswear"]
   },
   {
     "name": "Barotique",
@@ -195,7 +195,7 @@
     "name": "Benswild",
     "url": "https://benswild.com/",
     "countries": ["DE"],
-    "categories": ["General"]
+    "categories": ["General", "Cuffs & Restraints", "Harnesses", "Leather", "Pup & Pet Play", "Toys"]
   },
   {
     "name": "BestFixSystems",
@@ -218,105 +218,105 @@
   {
     "name": "Bizarre",
     "url": "https://www.bizzare.nl/index.php?language=en",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["NL"],
+    "categories": ["Underwear & Clothing", "Harnesses", "PVC & Vinyl"]
   },
   {
     "name": "Bizarre-Rubber-Shop",
     "url": "https://www.heavyrubber-shop.com/?lang=eng",
-    "countries": [],
-    "categories": ["Rubber & Latex"],
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "Gas Masks & Connectors"],
     "aliases": ["Heavy Rubber"]
   },
   {
     "name": "Black Body",
     "url": "https://www.blackbody.nl/",
     "countries": ["NL"],
-    "categories": ["General"]
+    "categories": ["General", "Harnesses", "Neoprene", "Gas Masks & Connectors", "Leather", "Rubber & Latex", "Toys", "Underwear & Clothing"]
   },
   {
     "name": "Blackdog Shop",
     "url": "https://blackdog-shop.com/",
-    "countries": [],
+    "countries": ["HU"],
     "categories": ["Leather"]
   },
   {
     "name": "Black Paws",
     "url": "https://www.blackpaws.co.uk/",
     "countries": ["UK"],
-    "categories": ["Pup & Pet Play"]
+    "categories": ["Pup & Pet Play", "Leather"]
   },
   {
     "name": "Black Store",
     "url": "https://www.blackstore.ch/",
     "countries": ["SW"],
-    "categories": ["General"]
+    "categories": ["Cuffs & Restraints", "Sleepsacks & Straitjackets"]
   },
   {
     "name": "BlackStyle",
     "url": "https://www.blackstyle.de/",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "Cuffs & Restraints", "Gags", "Gas Masks & Connectors"]
   },
   {
     "name": "Bock Leder",
     "url": "https://www.bockleder.de/index.php",
     "countries": ["DE"],
-    "categories": ["Underwear & Clothing"]
+    "categories": ["Underwear & Clothing", "PVC & Vinyl", "Leather"]
   },
   {
     "name": "BondageRope.EU",
     "url": "https://bondagerope.eu/en/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Rope & Shibari"]
   },
   {
     "name": "Boxer Barcelona",
     "url": "https://boxerbarcelona.com/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["ES"],
+    "categories": ["Underwear & Clothing", "Electro"]
   },
   {
     "name": "Box Menswear",
     "url": "https://eu.boxmenswear.com/",
     "countries": ["UK"],
-    "categories": ["Underwear & Clothing"]
+    "categories": ["Underwear & Clothing", "Sportswear"]
   },
   {
     "name": "Breedwell",
     "url": "https://breedwell.com/",
     "countries": ["US"],
-    "categories": ["Underwear & Clothing"]
+    "categories": ["Underwear & Clothing", "Harnesses"]
   },
   {
     "name": "Bright And Shiny Store",
     "url": "https://www.brightandshinystore.com/",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["UA"],
+    "categories": ["Rubber & Latex", "Sleepsacks & Straitjackets", "Spandex & Lycra", "Superhero / Zentai"]
   },
   {
     "name": "Butcherei Lindinger",
     "url": "https://www.butcherei.com/",
     "countries": ["DE"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Cuffs & Restraints", "Impact Play", "Neoprene", "Leather", "Underwear & Clothing"]
   },
   {
     "name": "Candy Coated Kink",
     "url": "http://candycoatedkink.com/",
     "countries": ["US"],
-    "categories": ["Specialized"]
+    "categories": ["Inflatables", "PVC & Vinyl", "Vacbeds & Vacuum Gear", "Rubber & Latex"]
   },
   {
     "name": "Carrara Designs",
     "url": "https://carrara-designs.be/",
-    "countries": [],
+    "countries": ["BE"],
     "categories": ["Chastity"]
   },
   {
     "name": "Cheeky boy Harness",
     "url": "https://cheekyboyharness.com/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["UK"],
+    "categories": ["Underwear & Clothing", "Harnesses"]
   },
   {
     "name": "Cherry Keeper",
@@ -328,30 +328,30 @@
     "name": "Church of Sinvention",
     "url": "https://churchofsinvention.com/",
     "countries": ["CA"],
-    "categories": ["General"]
+    "categories": ["General", "Cuffs & Restraints", "Leather"]
   },
   {
     "name": "Clone Zone",
     "url": "https://www.clonezonedirect.co.uk/",
     "countries": ["UK"],
-    "categories": ["General"]
+    "categories": ["Harnesses", "Neoprene", "Chastity", "Leather", "Pup & Pet Play", "Rubber & Latex", "Toys", "Underwear & Clothing"]
   },
   {
     "name": "Coco Latex",
     "url": "https://www.etsy.com/nl/shop/CocoLatex",
-    "countries": [],
+    "countries": ["ES"],
     "categories": ["Rubber & Latex"]
   },
   {
     "name": "Code 22",
     "url": "https://www.code22.eu/",
-    "countries": [],
-    "categories": ["Underwear & Clothing"]
+    "countries": ["ES"],
+    "categories": ["Underwear & Clothing", "Sportswear"]
   },
   {
     "name": "Crackstuffers",
     "url": "https://crackstuffers.com/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Toys"]
   },
   {
@@ -363,61 +363,61 @@
   {
     "name": "CrunchyCurl",
     "url": "https://crunchycurl.com/",
-    "countries": [],
-    "categories": ["Furry"]
+    "countries": ["DE"],
+    "categories": ["Furry", "Cuffs & Restraints", "Harnesses"]
   },
   {
     "name": "Cuddle Kingdom",
     "url": "https://cuddlekingdom.eu/en/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["ABDL"]
   },
   {
     "name": "Cuddlz",
     "url": "https://www.cuddlz.com/",
     "countries": ["UK"],
-    "categories": ["ABDL"]
+    "categories": ["ABDL", "Harnesses", "Impact Play"]
   },
   {
     "name": "Cuffed Store",
     "url": "https://cuffed.store/",
-    "countries": [],
-    "categories": ["General"]
+    "countries": ["DE"],
+    "categories": ["Cuffs & Restraints", "Harnesses", "Rubber & Latex"]
   },
   {
     "name": "Dark-Ink",
     "url": "https://www.dark-ink.com/en/",
-    "countries": [],
+    "countries": ["FR"],
     "categories": ["General"]
   },
   {
     "name": "Darkmatter69",
     "url": "https://darkmatter69.com/",
     "countries": ["US"],
-    "categories": ["Playroom"]
+    "categories": ["Playroom", "Machines & Automation", "Electro"]
   },
   {
     "name": "DarkShop",
     "url": "https://www.darkshop.nl/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Despair Lab",
     "url": "https://despairlab.com/",
-    "countries": [],
+    "countries": ["CN"],
     "categories": ["Gas Masks & Connectors"]
   },
   {
     "name": "DG Lab",
     "url": "https://www.dungeon-lab.com/home.php",
-    "countries": [],
+    "countries": ["CN"],
     "categories": ["Electro"]
   },
   {
     "name": "Diaper Minister",
     "url": "https://www.diaper-minister.com/en/",
-    "countries": [],
+    "countries": ["FR"],
     "categories": ["ABDL"]
   },
   {
@@ -435,7 +435,7 @@
   {
     "name": "DLISPA EStim",
     "url": "https://dlispa.com/online-shop/",
-    "countries": [],
+    "countries": ["HK"],
     "categories": ["Electro"]
   },
   {
@@ -460,7 +460,7 @@
     "name": "Dungorium",
     "url": "https://www.dungorium.com/",
     "countries": ["DE"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "E-Stim Systems",
@@ -477,7 +477,7 @@
   {
     "name": "Edge O Matic",
     "url": "https://maustec.io/collections/edge-o-matic-base-units",
-    "countries": [],
+    "countries": ["US"],
     "categories": ["Specialized"]
   },
   {
@@ -496,7 +496,7 @@
     "name": "Encased Latex",
     "url": "https://encasedlatex.bigcartel.com/",
     "countries": ["UK"],
-    "categories": ["Specialized"]
+    "categories": ["Vacbeds & Vacuum Gear", "Rubber & Latex"]
   },
   {
     "name": "EOD Gear",
@@ -526,14 +526,14 @@
     "name": "Estim Emporium",
     "url": "https://www.estim-emporium.net/",
     "countries": ["UK"],
-    "categories": ["Electro", "Furry"],
+    "categories": ["Electro"],
     "aliases": ["E-stim Emporium"]
   },
   {
     "name": "EuroCatsuits",
     "url": "https://www.eurocatsuits.com/contact.php?la=nl&currency=EUR",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["CZ"],
+    "categories": ["Rubber & Latex", "DIY & Repair Supplies", "Vacbeds & Vacuum Gear"]
   },
   {
     "name": "Fabric of the universe",
@@ -587,7 +587,7 @@
   {
     "name": "Fetish Pets Store",
     "url": "https://www.fetish-pets-store.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Pup & Pet Play"]
   },
   {
@@ -611,19 +611,19 @@
   {
     "name": "FKME",
     "url": "https://fkmemerch.com/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Underwear & Clothing"]
   },
   {
     "name": "Flurb",
     "url": "https://flurb.me/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Toys"]
   },
   {
     "name": "F Machine",
     "url": "https://f-machine.com/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Specialized"]
   },
   {
@@ -647,7 +647,7 @@
   {
     "name": "Fox Racing",
     "url": "https://nl.foxracing.com/sale/",
-    "countries": [],
+    "countries": ["ES"],
     "categories": ["MX Gear"]
   },
   {
@@ -671,13 +671,13 @@
   {
     "name": "Future Fetish",
     "url": "https://futurefetish.com/",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["Rubber & Latex"]
   },
   {
     "name": "G8DBOY",
     "url": "https://www.etsy.com/shop/G8DBOY",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["Pup & Pet Play"]
   },
   {
@@ -689,13 +689,13 @@
   {
     "name": "Gear Berlin",
     "url": "https://gearberlin.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Underwear & Clothing"]
   },
   {
     "name": "Gear Factory",
     "url": "https://www.gear-factory.eu/shop",
-    "countries": [],
+    "countries": ["BE"],
     "categories": ["Pup & Pet Play"]
   },
   {
@@ -725,7 +725,7 @@
   {
     "name": "Herr Amsterdam",
     "url": "https://herr.amsterdam/shop",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -761,7 +761,7 @@
   {
     "name": "House of SXN",
     "url": "https://houseofsxn.com/",
-    "countries": [],
+    "countries": ["US"],
     "categories": ["Leather"]
   },
   {
@@ -774,13 +774,13 @@
     "name": "Into Latex",
     "url": "https://www.into-latex.co.uk/",
     "countries": ["UK"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Care & Maintenance", "Electro"]
   },
   {
     "name": "Invincible Rubber",
     "url": "https://www.invinciblerubber.com/",
     "countries": ["UK"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Jet Pup",
@@ -809,7 +809,7 @@
   {
     "name": "Jupitor",
     "url": "https://www.jupitor.shop/products",
-    "countries": [],
+    "countries": ["FR"],
     "categories": ["Art & Illustration"]
   },
   {
@@ -858,7 +858,7 @@
   {
     "name": "Kink projects",
     "url": "https://www.kinkprojects.com/",
-    "countries": [],
+    "countries": ["CN"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -876,7 +876,7 @@
   {
     "name": "Kinky Stuff Made",
     "url": "https://kinkystuffmade.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Specialized"]
   },
   {
@@ -888,7 +888,7 @@
   {
     "name": "Knotme",
     "url": "https://knotme.eu/",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["Toys"]
   },
   {
@@ -906,13 +906,13 @@
   {
     "name": "Latex 101",
     "url": "https://www.latex101.com/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Rubber & Latex"]
   },
   {
     "name": "Latexas",
     "url": "https://www.latexas.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -924,7 +924,7 @@
   {
     "name": "Latex Crazy",
     "url": "https://en.latexcrazy.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -948,25 +948,25 @@
   {
     "name": "Latex Skin",
     "url": "https://www.latexskin.pl/",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["Rubber & Latex"]
   },
   {
     "name": "Latextil",
     "url": "https://www.latextil.de/",
     "countries": ["DE"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Latex’D",
     "url": "https://latexd.wixsite.com/tightshiny/home",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["Rubber & Latex"]
   },
   {
     "name": "Latowski",
     "url": "http://www.latowski.de/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Chastity"]
   },
   {
@@ -996,7 +996,7 @@
   {
     "name": "Littles Laboratory",
     "url": "https://littleslaboratory.com/",
-    "countries": [],
+    "countries": ["US"],
     "categories": ["ABDL"]
   },
   {
@@ -1008,19 +1008,19 @@
   {
     "name": "Lovense toys",
     "url": "https://www.lovense.com/",
-    "countries": [],
+    "countries": ["SG"],
     "categories": ["General"]
   },
   {
     "name": "Maciag Offroad",
     "url": "https://www.maciag-offroad.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["MX Gear"]
   },
   {
     "name": "Maskulo",
     "url": "https://maskulo.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Underwear & Clothing"]
   },
   {
@@ -1032,7 +1032,7 @@
   {
     "name": "MC Hurt",
     "url": "https://www.mchurt.eu/en/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["General"]
   },
   {
@@ -1050,8 +1050,8 @@
   {
     "name": "MEO",
     "url": "https://www.meo.de/nl/",
-    "countries": [],
-    "categories": ["General"]
+    "countries": ["DE"],
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Mince",
@@ -1062,14 +1062,14 @@
   {
     "name": "Mister B",
     "url": "https://www.misterb.com/",
-    "countries": [],
-    "categories": ["General"]
+    "countries": ["NL"],
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Mister Mitch",
     "url": "https://www.mistermitch.nl/",
     "countries": ["NL"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "MistrBear",
@@ -1086,7 +1086,7 @@
   {
     "name": "Moan Speak",
     "url": "https://moanspeak.com/",
-    "countries": [],
+    "countries": ["PT"],
     "categories": ["Gags"]
   },
   {
@@ -1099,12 +1099,12 @@
     "name": "MR-S-Leather",
     "url": "https://www.mr-s-leather.com/",
     "countries": ["US"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "MR. Riegillio",
     "url": "https://mr-riegillio.com/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["General"]
   },
   {
@@ -1123,7 +1123,7 @@
     "name": "My-Steel",
     "url": "https://www.my-steel.de/home",
     "countries": ["DE"],
-    "categories": ["Chastity"]
+    "categories": ["Chastity", "Electro"]
   },
   {
     "name": "My Inner Baby",
@@ -1134,13 +1134,13 @@
   {
     "name": "My K9 EU",
     "url": "https://www.my-k9.eu/en/embroidered-dog-collars-with-name-personalised",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Pup & Pet Play"]
   },
   {
     "name": "Mystim",
     "url": "https://www.mystim.com/en",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Electro"]
   },
   {
@@ -1152,19 +1152,19 @@
   {
     "name": "Naughty Fox",
     "url": "https://naughty-fox.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Toys"]
   },
   {
     "name": "Neosteel",
     "url": "https://neosteel.de/en/shop/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Chastity"]
   },
   {
     "name": "Neotori",
     "url": "https://neotori.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Toys"]
   },
   {
@@ -1224,7 +1224,7 @@
   {
     "name": "Parus Leder",
     "url": "https://parus-leder.de/en/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Leather"]
   },
   {
@@ -1254,7 +1254,7 @@
   {
     "name": "Poppers Aromas",
     "url": "https://www.poppers-aromas.eu/",
-    "countries": [],
+    "countries": ["FR"],
     "categories": ["Poppers & Enhancers"]
   },
   {
@@ -1278,7 +1278,7 @@
   {
     "name": "Privatina",
     "url": "https://privatina-shop.com/",
-    "countries": [],
+    "countries": ["PL"],
     "categories": ["ABDL"]
   },
   {
@@ -1290,14 +1290,14 @@
   {
     "name": "Pump!",
     "url": "https://wearpump.com/int/",
-    "countries": [],
+    "countries": ["CA"],
     "categories": ["Underwear & Clothing"]
   },
   {
     "name": "Puppy Pride",
     "url": "https://puppypride.store/",
     "countries": ["UK"],
-    "categories": ["Pup & Pet Play"]
+    "categories": ["Pup & Pet Play", "Electro"]
   },
   {
     "name": "Pup sitter shop",
@@ -1315,7 +1315,7 @@
     "name": "R&Co",
     "url": "https://www.randco.de/",
     "countries": ["DE"],
-    "categories": ["General"]
+    "categories": ["General", "Care & Maintenance", "Electro"]
   },
   {
     "name": "Ram Shackle Leather",
@@ -1332,7 +1332,7 @@
   {
     "name": "RB Originals",
     "url": "https://www.rboriginals.com/webshop/index.php",
-    "countries": [],
+    "countries": ["FR"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -1363,13 +1363,13 @@
     "name": "Regulation Store",
     "url": "https://regulation.store/",
     "countries": ["UK"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Rob Shop",
     "url": "https://www.rob.eu/",
-    "countries": [],
-    "categories": ["General"]
+    "countries": ["NL"],
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Roguefang",
@@ -1380,20 +1380,20 @@
   {
     "name": "Ropes & Riggers",
     "url": "https://www.ropesandriggers.com/",
-    "countries": [],
-    "categories": ["Rope & Shibari"]
+    "countries": ["DK"],
+    "categories": ["Rope & Shibari", "Electro"]
   },
   {
     "name": "Rub Addiction",
     "url": "https://www.rubaddiction.com/",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Rubbella",
     "url": "https://www.rubbella.nl/?lang=en",
     "countries": ["NL"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Rubber Bunker",
@@ -1422,13 +1422,13 @@
   {
     "name": "RubberFun",
     "url": "https://rubberfun.nl/nl/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Gas Masks & Connectors"]
   },
   {
     "name": "Rubberik",
     "url": "https://rubberik.at/index.php?route=common/home",
-    "countries": [],
+    "countries": ["AT"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -1488,49 +1488,49 @@
   {
     "name": "Segufix Shop Germany",
     "url": "https://www.segufixshop-germany.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Specialized"]
   },
   {
     "name": "Serious kit",
     "url": "https://www.seriouskitshop.com/",
-    "countries": [],
-    "categories": ["Specialized"]
+    "countries": ["UK"],
+    "categories": ["Specialized", "Electro"]
   },
   {
     "name": "Sew Dog",
     "url": "https://sew.dog/store",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Furry"]
   },
   {
     "name": "Shoshu Amsterdam",
     "url": "https://shosu.amsterdam/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["Specialized"]
   },
   {
     "name": "SilenCilicone",
     "url": "https://silencilicone.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Gags"]
   },
   {
     "name": "Simon-O",
     "url": "https://www.simon-o.com/",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["AT"],
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Sinnovator",
     "url": "https://sinnovator.com/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Toys"]
   },
   {
     "name": "Sk8erboy",
     "url": "https://www.sk8erboy.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Underwear & Clothing"]
   },
   {
@@ -1578,7 +1578,7 @@
   {
     "name": "Spartas Harness",
     "url": "https://www.spartasharness.com/",
-    "countries": [],
+    "countries": ["ES"],
     "categories": ["General"]
   },
   {
@@ -1608,7 +1608,7 @@
   {
     "name": "Steelworxx",
     "url": "https://www.steelworxx.de/Stainless-steel",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Chastity"]
   },
   {
@@ -1627,7 +1627,7 @@
     "name": "Stricken Designs",
     "url": "https://strickendesigns.com/products",
     "countries": ["UK"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Stricken Designs Gas Masks",
@@ -1638,7 +1638,7 @@
   {
     "name": "Studio Gum",
     "url": "https://www.studiogum.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Rubber & Latex"]
   },
   {
@@ -1674,7 +1674,7 @@
   {
     "name": "Tavaron’s Leather",
     "url": "https://www.etsy.com/shop/TAVARONsLEATHER",
-    "countries": [],
+    "countries": ["UA"],
     "categories": ["Leather"]
   },
   {
@@ -1717,7 +1717,7 @@
     "name": "Tom Rockets",
     "url": "https://tomrockets.com/",
     "countries": ["DE"],
-    "categories": ["Poppers & Enhancers"]
+    "categories": ["Poppers & Enhancers", "Electro"]
   },
   {
     "name": "Topped Toys",
@@ -1734,8 +1734,8 @@
   {
     "name": "Toy Versand",
     "url": "https://shop.toy-versand.com/en/index?language=en",
-    "countries": [],
-    "categories": ["General"]
+    "countries": ["DE"],
+    "categories": ["General", "Electro"]
   },
   {
     "name": "Tuftsquad",
@@ -1752,13 +1752,13 @@
   {
     "name": "Twink-x",
     "url": "https://twink-x.com/",
-    "countries": [],
+    "countries": ["DE"],
     "categories": ["Underwear & Clothing"]
   },
   {
     "name": "Twisted Beast",
     "url": "https://twistedbeaststore.eu/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Toys"]
   },
   {
@@ -1783,7 +1783,7 @@
     "name": "UberKinky",
     "url": "https://www.uberkinky.com/",
     "countries": ["UK", "US"],
-    "categories": ["General"]
+    "categories": ["General", "Electro"]
   },
   {
     "name": "UF Pro",
@@ -1794,13 +1794,13 @@
   {
     "name": "Uncover Creations",
     "url": "https://uncovercreations.com/",
-    "countries": [],
+    "countries": ["UK"],
     "categories": ["Toys"]
   },
   {
     "name": "Underground Fetish",
     "url": "https://www.underground-fetish.com/",
-    "countries": [],
+    "countries": ["NL"],
     "categories": ["General"]
   },
   {
@@ -1813,13 +1813,13 @@
     "name": "UNIQDSN",
     "url": "https://uniqdsn.com/",
     "countries": ["US"],
-    "categories": ["Rubber & Latex"]
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Untitled Rubber",
     "url": "https://www.untitledrubber.com/shop",
-    "countries": [],
-    "categories": ["Rubber & Latex"]
+    "countries": ["NL"],
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
   },
   {
     "name": "Ut disguise master mask",
@@ -1837,7 +1837,7 @@
     "name": "Vast",
     "url": "https://www.vast.de/en",
     "countries": ["DE"],
-    "categories": ["Gas Masks & Connectors", "Playroom"]
+    "categories": ["Gas Masks & Connectors", "Playroom", "Electro"]
   },
   {
     "name": "Venus for Men",
@@ -1848,7 +1848,7 @@
   {
     "name": "Villain garcon",
     "url": "https://vilaingarcon.com/",
-    "countries": [],
+    "countries": ["CA"],
     "categories": ["Rubber & Latex"]
   },
   {
