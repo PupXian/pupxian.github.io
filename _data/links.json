@@ -1,8 +1,23 @@
 [
   {
+    "name": "3DSM Store — STL files",
+    "url": "https://3dsm.store/product-category/3d-files-only/",
+    "categories": ["3D Printing"]
+  },
+  {
+    "name": "AshDoge TF",
+    "url": "https://ashdogetf.com/",
+    "categories": ["Hypno"]
+  },
+  {
     "name": "BDSM Limits",
     "url": "https://www.bdsm-limits.com/",
     "categories": ["BDSM lists"]
+  },
+  {
+    "name": "BDSMzaken",
+    "url": "https://www.bdsmzaken.nl/",
+    "categories": ["Community & Culture"]
   },
   {
     "name": "BrainFuel",
@@ -12,6 +27,21 @@
   {
     "name": "Chaster",
     "url": "https://chaster.app/",
+    "categories": ["Chastity"]
+  },
+  {
+    "name": "Chaster — Extensions",
+    "url": "https://docs.chaster.app/extensions/",
+    "categories": ["Chastity"]
+  },
+  {
+    "name": "ChastiSafe",
+    "url": "https://chastisafe.net/",
+    "categories": ["Chastity"]
+  },
+  {
+    "name": "Chastity Mansion",
+    "url": "https://chastitymansion.com/",
     "categories": ["Chastity"]
   },
   {
@@ -30,14 +60,49 @@
     "categories": ["Instructions"]
   },
   {
+    "name": "KB3D — The 3D Print Lab",
+    "url": "https://www.kb3d.co.uk/pages/the-3d-print-lab",
+    "categories": ["3D Printing"]
+  },
+  {
     "name": "kinksheet",
     "url": "https://kinksheet.com/",
     "categories": ["BDSM lists"]
   },
   {
+    "name": "Learn Hypnokink",
+    "url": "https://www.learnhypnokink.com/",
+    "categories": ["Hypno"]
+  },
+  {
+    "name": "Leather Archives & Museum",
+    "url": "https://leatherarchives.org/",
+    "categories": ["Community & Culture"]
+  },
+  {
+    "name": "MakerLove — Free STL library",
+    "url": "https://www.makerlove.com/",
+    "categories": ["3D Printing"]
+  },
+  {
+    "name": "Master/slave Lifestyle — Podcast",
+    "url": "https://masterslavelifestyle.com/master-slave-bdsm-podcast/",
+    "categories": ["Masters & Slaves"]
+  },
+  {
+    "name": "MAsT International — Chapter Locator",
+    "url": "https://www.mast.net/chapters.php",
+    "categories": ["Masters & Slaves"]
+  },
+  {
     "name": "Nimja Hypnosis",
     "url": "https://hypno.nimja.com/",
     "categories": ["Hypno"]
+  },
+  {
+    "name": "Obedience — D/s habit tracker",
+    "url": "https://obedienceapp.com/",
+    "categories": ["Masters & Slaves"]
   },
   {
     "name": "S10 Boy’s hypno Audio files (Telegram)",
@@ -52,7 +117,47 @@
   {
     "name": "Slave registry",
     "url": "https://slavereg.com",
-    "categories": ["Other"]
+    "categories": ["Masters & Slaves"]
+  },
+  {
+    "name": "Spiral Galère",
+    "url": "https://www.spiralgalere.com/",
+    "categories": ["Hypno"]
+  },
+  {
+    "name": "Submissive Guide",
+    "url": "https://submissiveguide.com/",
+    "categories": ["Masters & Slaves"]
+  },
+  {
+    "name": "TheDuchy — Experience & Curiosity Checklist",
+    "url": "https://www.theduchy.com/blogs/bdsm-checklist",
+    "categories": ["BDSM lists"]
+  },
+  {
+    "name": "The Fox’s Den — YouTube",
+    "url": "https://www.youtube.com/channel/UCmjWAiOL-Do64S7F2lGQCtg",
+    "categories": ["Hypno"]
+  },
+  {
+    "name": "The Tist List",
+    "url": "https://tistlist.com/",
+    "categories": ["Hypno"]
+  },
+  {
+    "name": "Tom of Finland Foundation",
+    "url": "https://www.tomoffinland.org/programs",
+    "categories": ["Community & Culture"]
+  },
+  {
+    "name": "VSSM — Events in the Netherlands",
+    "url": "https://www.vssm.nl/",
+    "categories": ["Community & Culture"]
+  },
+  {
+    "name": "Yall Hypnofox — YouTube",
+    "url": "https://www.youtube.com/@yallhypno",
+    "categories": ["Hypno"]
   },
   {
     "name": "Youtube - You do not choose hypno video",
