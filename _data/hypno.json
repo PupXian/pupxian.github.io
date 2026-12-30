@@ -1,0 +1,142 @@
+[
+  {
+    "name": "AshDoge TF",
+    "url": "https://ashdogetf.com/",
+    "categories": ["Audio files"],
+    "type": "Audio & stories",
+    "description": "Transformation stories and recordings with a focus on pup and furry themes. Free and subscriber files are listed separately."
+  },
+  {
+    "name": "Binaural Beats Generator",
+    "url": "https://hypnosisgenerator.com/binaural-beats",
+    "categories": ["Generators & tools"],
+    "type": "Stereo audio",
+    "description": "Choose the tone and beat frequency, then set a stop timer. This player uses stereo headphones."
+  },
+  {
+    "name": "BrainFuel",
+    "url": "https://www.kink-different.com/brain_fuel_mobile",
+    "categories": ["Generators & tools"],
+    "type": "Mobile player",
+    "description": "The mobile web player from Kink Different. Open it in your browser to see the available clips."
+  },
+  {
+    "name": "ChaoticHypnosis",
+    "url": "https://www.chaotichypno.com/tag/hypnotic-audio",
+    "categories": ["Audio files"],
+    "type": "Audio fiction",
+    "description": "Story-led recordings, including the fictional radio broadcasts of SINK FM. Each post has its own tags."
+  },
+  {
+    "name": "Hypnoviz",
+    "url": "https://hypnoviz.com/scenes/spiral",
+    "categories": ["Generators & tools"],
+    "type": "Audio visualizer",
+    "description": "Pair your own audio with a spiral that changes shape and colour in time with the beat."
+  },
+  {
+    "name": "Learn Hypnokink",
+    "url": "https://www.learnhypnokink.com/",
+    "categories": ["Guides & community"],
+    "type": "Guide",
+    "description": "A free introduction by sleepingirl and GleefulAbandon, available online and as an offline download."
+  },
+  {
+    "name": "Nimja Hypnosis",
+    "url": "https://hypno.nimja.com/",
+    "categories": ["Audio files"],
+    "type": "Audio library",
+    "description": "Browse a large free library, read scripts or start with Nimja’s guide for first-time listeners."
+  },
+  {
+    "name": "Nimja — Custom Spiral",
+    "url": "https://hypno.nimja.com/visual/customise/42",
+    "categories": ["Generators & tools"],
+    "type": "Visual editor",
+    "description": "Adjust the curve and colour gradient, add lines of text and preview your design in a second tab."
+  },
+  {
+    "name": "Puppy Play Space",
+    "url": "https://www.youtube.com/watch?v=psQkLvKTaLQ",
+    "categories": ["Videos"],
+    "type": "YouTube video",
+    "description": "A pup play session by Entrancement. The description lists the suggested cues and their effects in advance."
+  },
+  {
+    "name": "S10 Boy",
+    "url": "https://t.me/s10boi_hypno",
+    "categories": ["Audio files"],
+    "type": "Telegram",
+    "description": "S10 Boy’s channel for audio files. The link opens Telegram, where a sign-in may be required."
+  },
+  {
+    "name": "Spiral Galère",
+    "url": "https://www.spiralgalere.com/",
+    "categories": ["Guides & community"],
+    "type": "Community",
+    "description": "A hypnosis community for men. Read the public introduction or sign in with Discord for member events."
+  },
+  {
+    "name": "Spiral Generator",
+    "url": "https://hypnosisgenerator.com/spiral",
+    "categories": ["Generators & tools"],
+    "type": "Visual editor",
+    "description": "Set the colours, speed and number of arms. Export a still PNG or a loop as a GIF or MP4."
+  },
+  {
+    "name": "Tennfan Hypnosis",
+    "url": "https://www.youtube.com/channel/UCn9vks79RjopMHjcKGdu3hg",
+    "categories": ["Videos"],
+    "type": "YouTube channel",
+    "description": "Recreational sessions built around wordplay and confusion. Tennfan labels the suggestions in each recording."
+  },
+  {
+    "name": "The Fox’s Den",
+    "url": "https://www.youtube.com/channel/UCmjWAiOL-Do64S7F2lGQCtg",
+    "categories": ["Videos"],
+    "type": "YouTube channel",
+    "description": "A shared channel where different narrators take turns with hypnosis and ASMR recordings."
+  },
+  {
+    "name": "The Hypno Collective",
+    "url": "https://thehypnocollective.com/playlists/",
+    "categories": ["Audio files"],
+    "type": "Playlists",
+    "description": "Discover different voices through themed playlists, including beginner sessions, pet play and audio loops."
+  },
+  {
+    "name": "The Tist List",
+    "url": "https://tistlist.com/",
+    "categories": ["Guides & community"],
+    "type": "Creator directory",
+    "description": "Find a new creator by voice or topic. The directory also includes profiles of past contributors."
+  },
+  {
+    "name": "UltraHypnosis",
+    "url": "https://www.youtube.com/channel/UCfQ_5i_x0r5OOUvt7Wygx7g",
+    "categories": ["Videos"],
+    "type": "YouTube channel",
+    "description": "Explore recordings by UltraHypnosis and Fiona Clearwater, including short introductions to their different voices."
+  },
+  {
+    "name": "Yall Hypnofox",
+    "url": "https://www.youtube.com/@yallhypno",
+    "categories": ["Videos"],
+    "type": "YouTube channel",
+    "description": "Yall’s video collection. For recordings without the video, look for his free library under Audio files."
+  },
+  {
+    "name": "Yall Hypnofox — Free audio",
+    "url": "https://yallhypno.com/free-audio/",
+    "categories": ["Audio files"],
+    "type": "Free audio",
+    "description": "Go straight to Yall’s free recordings, from quiet relaxation sessions to adult roleplay."
+  },
+  {
+    "name": "You Do Not Choose",
+    "url": "https://www.youtube.com/watch?v=bwr2jMmK6zQ",
+    "categories": ["Videos"],
+    "type": "YouTube video",
+    "description": "A single session by The Hypnotic Voice. Read the creator’s notes before pressing play."
+  }
+]

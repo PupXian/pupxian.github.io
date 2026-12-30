@@ -1,23 +1,20 @@
-# Edge-o-matic
-With trial and Error I found some settings that work great for me, see here below! 
+---
+title: Edge-O-Matic
+---
+<!-- This legacy URL uses the same JSON as Other content > Device settings. -->
+[All device settings](./other-content/settings/)
 
-### Edging Settings 
+{% for device in site.data.settings %}{% if device.id == 'Edge-O-Matic-Configuration.md' %}
+# {{ device.name | escape }}
 
-| Setting name | Value | 
-| --- | --- | 
-|Vibration mode | Depletion |
-| Motor max speed | 125 (49%) |
-| Motor start speed | 15 (5%) |
-| Motor Ramp Time  |  30 (16%) |
-| Edge Delay | 1 (1%) |
-|  Maximum Additional |3 (5%) |
-| Minimum On Time  | 500 (10%) |
-| Arousal Limit | 524 (51%) |
-| Sensor Sensitivity | V 221 (86%) |
+{{ device.description | escape }}
 
-### Edging Orgasm settings
-| Setting name | Value | 
-| --- | --- | 
-|  Edge Duration Minutes |  300 (Max) |
-| Clench Time to orgasm | 100 (Max) |
-| Post orgasm seconds | 10 (3%) |
+{% for section in device.groups %}
+### {{ section.title | escape }}
+
+<table>
+  <thead><tr><th>Setting</th><th>Value</th></tr></thead>
+  <tbody>{% for pair in section.values %}<tr><td>{{ pair[0] | escape }}</td><td>{{ pair[1] | escape }}</td></tr>{% endfor %}</tbody>
+</table>
+{% endfor %}
+{% endif %}{% endfor %}

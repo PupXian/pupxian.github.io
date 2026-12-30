@@ -79,6 +79,20 @@ function validateList(string $file, bool $isShop): void {
             $categories[$fold] = $label;
         }
 
+        if (!$isShop) {
+            foreach (['type', 'description', 'topic', 'section', 'label'] as $field) {
+                if (isset($item->$field) && !is_string($item->$field)) {
+                    invalid("$row.$field", 'Expected a string.');
+                }
+            }
+        }
+
+        if ($file === '_data/links.json' && isset($item->topic) &&
+            (!preg_match('/^[a-z0-9-]+$/D', $item->topic) ||
+             !is_file(__DIR__ . '/../../content-' . $item->topic . '.html'))) {
+            invalid("$row.topic", 'No corresponding content page found.');
+        }
+
         if ($isShop) {
             labels($item->countries ?? null, "$row.countries");
             foreach ($item->countries as $j => $code) {
@@ -94,3 +108,96 @@ function validateList(string $file, bool $isShop): void {
 
 validateList('_data/shops.json', true);
 validateList('_data/links.json', false);
+validateList('_data/hypno.json', false);
+
+// New data collections can be appended in any order. Liquid sorts the listings.
+function dataFile(string $key, bool $isList = true): mixed {
+    $file = "_data/$key.json";
+    $text = file_get_contents(__DIR__ . '/../../' . $file);
+    if ($text === false) invalid($file, 'Cannot read file.');
+    try { $json = json_decode($text, false, 512, JSON_THROW_ON_ERROR); }
+    catch (JsonException $e) { invalid($file, $e->getMessage()); }
+    if ($isList ? !is_array($json) : !is_object($json)) invalid($file, 'Unexpected JSON structure.');
+    return $json;
+}
+function required(mixed $row, array $fields, string $where): void {
+    if (!is_object($row)) invalid($where, 'Expected an object.');
+    foreach ($fields as $field) {
+        $s = $row->$field ?? null;
+        if (!is_string($s) || trim($s)==='') invalid("$where.$field",'Text is required.');
+    }
+}
+$pages=dataFile('pages',false);
+foreach (['shops','hypno','other','updates','about'] as $name) {
+    $fields=in_array($name,['shops','hypno','other'],true)?['title','search','description']:['title'];
+    required($pages->$name??null,$fields,"pages.json.$name");
+}
+labels($pages->hypno->formats??null,'pages.json.hypno.formats');
+labels($pages->hypno->notes??null,'pages.json.hypno.notes');
+$topics=[];
+foreach (dataFile('topics') as $i=>$t) {
+    $row="topics.json[$i]";
+    required($t,['topic','title','description','summary'],$row);
+    if (!preg_match('/^[a-z0-9-]+$/D',$t->topic) || isset($topics[$t->topic]) ||
+        !is_file(__DIR__.'/../../content-'.$t->topic.'.html')) invalid($row,'Unknown or duplicate topic.');
+    if (isset($t->sectionOrder)) labels($t->sectionOrder,"$row.sectionOrder");
+    $topics[$t->topic]=true;
+    if ($t->topic==='travel') {
+        labels($t->filters??null,"$row.filters",true);
+        if (count($t->filters)!==3) invalid($row,'Expected titles for events, clubs and stays.');
+    }
+}
+foreach (['travel','diy','settings','community'] as $name) {
+    if (!isset($topics[$name])) invalid('topics.json',"Missing $name topic.");
+}
+$seen=[];
+foreach (['links','events','clubs','recipes'] as $name) {
+    $list=dataFile($name);
+    foreach ($list as $i=>$item) {
+        $row="_data/$name.json[$i]";
+        required($item,['name','url'],$row);
+        $url=addressKey($item->url,"$row.url");
+        if (isset($seen[$url])) invalid($row,'URL already listed at '.$seen[$url]);
+        $seen[$url]=$row;
+        if ($name==='links' && !isset($topics[$item->topic??'community'])) invalid($row,'Topic missing in topics.json.');
+        foreach (['city','description','series','sourceTitle','credit','notice'] as $key) {
+            if (isset($item->$key)) required($item,[$key],$row);
+        }
+        if (isset($item->aliases)) labels($item->aliases,"$row.aliases");
+        if (isset($item->country) && (!is_string($item->country) || !preg_match('/^[A-Z]{2}$/D',$item->country))) invalid($row,'Use two uppercase country letters or omit country.');
+        if ($name==='recipes') {
+            required($item,['author','description','section'],$row);
+            if (!is_array($item->ingredients??null) || !$item->ingredients) invalid($row,'At least one ingredient required.');
+            foreach ($item->ingredients as $j=>$part) required($part,['name','amount'],"$row.ingredients[$j]");
+            labels($item->steps??null,"$row.steps",true);
+        }
+    }
+    if ($name!=='links') printf("OK. %s — %d items.\n",$name,count($list));
+}
+$ids=[];
+foreach (dataFile('settings') as $i=>$device) {
+    $row="settings.json[$i]";
+    required($device,['id','name','description'],$row);
+    if (isset($ids[$device->id])) invalid($row,'Duplicate preset ID.');
+    $ids[$device->id]=true;
+    if (!is_array($device->groups??null) || !$device->groups) invalid($row,'At least one settings group required.');
+    foreach ($device->groups as $g) {
+        required($g,['title'],$row);
+        if (!is_object($g->values??null) || !(array)$g->values) invalid($row,'Expected named settings.');
+        foreach ($g->values as $label=>$value) if (!is_scalar($value) || trim((string)$label)==='') invalid($row,'Use a name and a single value for each setting.');
+    }
+}
+required($pages->about,['heading','intro'],'pages.json.about');
+foreach ($pages->about->sections as $block) {
+    required($block,['title'],'pages.json.about.sections');
+    labels($block->paragraphs??null,'pages.json.about.sections.paragraphs',true);
+}
+required($pages->contribute,['title','shops','other','report','notice'],'pages.json.contribute');
+$contacts=$pages->contribute->contacts;
+if (!is_array($contacts)) invalid('pages.json','Expected a contacts list.');
+if (isset($pages->about->credit)) $contacts[]=$pages->about->credit;
+foreach ($contacts as $person) {
+    required($person,['name','url'],'pages.json contact');
+    addressKey($person->url,'pages.json contact');
+}
+foreach (dataFile('history') as $record) required($record,['date','text'],'history.json');

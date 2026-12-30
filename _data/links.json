@@ -2,166 +2,604 @@
   {
     "name": "3DSM Store — STL files",
     "url": "https://3dsm.store/product-category/3d-files-only/",
-    "categories": ["3D Printing"]
+    "categories": [
+      "3D Printing"
+    ],
+    "topic": "diy",
+    "description": "Downloadable designs to print on your own machine."
   },
   {
-    "name": "AshDoge TF",
-    "url": "https://ashdogetf.com/",
-    "categories": ["Hypno"]
+    "name": "Awesome Buttplug",
+    "url": "https://awesome.buttplug.io/",
+    "categories": [
+      "Buttplug projects"
+    ],
+    "topic": "diy",
+    "description": "Browse community apps, hardware projects, game integrations and development tools."
   },
   {
     "name": "BDSM Limits",
     "url": "https://www.bdsm-limits.com/",
-    "categories": ["BDSM lists"]
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Checklists",
+    "description": "A checklist to share interests and limits with a partner."
+  },
+  {
+    "name": "BDSM Test",
+    "url": "https://bdsmtest.org/",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Tests",
+    "description": "An online questionnaire about kink preferences."
   },
   {
     "name": "BDSMzaken",
     "url": "https://www.bdsmzaken.nl/",
-    "categories": ["Community & Culture"]
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "community",
+    "section": "Forums & culture",
+    "description": "A Dutch-language BDSM community."
   },
   {
-    "name": "BrainFuel",
-    "url": "https://www.kink-different.com/brain_fuel_mobile",
-    "categories": ["Hypno"]
+    "name": "ble-vibe — ESP32 project",
+    "url": "https://github.com/YamiHirozawa/ble-vibe",
+    "categories": [
+      "Buttplug projects"
+    ],
+    "topic": "diy",
+    "description": "An Arduino and ESP32 firmware example for a Bluetooth device controlled through Intiface."
+  },
+  {
+    "name": "BLUF",
+    "url": "https://www.bluf.com/",
+    "categories": [
+      "Leather & gear"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "An international network for men into leather uniforms, with local groups and events."
+  },
+  {
+    "name": "Buttplug.io — Device protocol",
+    "url": "https://buttplug.io/docs/spec/",
+    "categories": [
+      "Buttplug & Intiface"
+    ],
+    "topic": "diy",
+    "description": "The official protocol specification, including connections, device discovery and messages."
+  },
+  {
+    "name": "Buttplug.io — Example app",
+    "url": "https://buttplug.io/docs/dev-guide/writing-buttplug-applications/application/",
+    "categories": [
+      "Buttplug & Intiface"
+    ],
+    "topic": "diy",
+    "description": "A complete client example in C#, JavaScript, TypeScript, Rust and Python."
+  },
+  {
+    "name": "Carnal Calibration — BDSM test for couples",
+    "url": "https://carnalcalibration.com/bdsm-test/",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Tests",
+    "description": "A questionnaire for two people to compare interests after answering separately."
   },
   {
     "name": "Chaster",
     "url": "https://chaster.app/",
-    "categories": ["Chastity"]
+    "categories": [
+      "Chastity"
+    ],
+    "topic": "community",
+    "section": "Chastity",
+    "description": "An app for managing chastity sessions with a keyholder."
   },
   {
     "name": "Chaster — Extensions",
     "url": "https://docs.chaster.app/extensions/",
-    "categories": ["Chastity"]
+    "categories": [
+      "Chastity"
+    ],
+    "topic": "guides",
+    "section": "App documentation",
+    "description": "Documentation for adding extensions to Chaster."
   },
   {
     "name": "ChastiSafe",
     "url": "https://chastisafe.net/",
-    "categories": ["Chastity"]
+    "categories": [
+      "Chastity"
+    ],
+    "topic": "community",
+    "description": "A platform for remote chastity and keyholding."
   },
   {
     "name": "Chastity Mansion",
     "url": "https://chastitymansion.com/",
-    "categories": ["Chastity"]
+    "categories": [
+      "Chastity"
+    ],
+    "topic": "community",
+    "description": "A discussion forum about chastity."
   },
   {
     "name": "Der Gutshof",
     "url": "https://der-gutshof.de/index.php/en/",
-    "categories": ["BDSM Hotels"]
+    "categories": [
+      "BDSM Hotels"
+    ],
+    "topic": "travel",
+    "section": "Places to stay",
+    "description": "A BDSM hotel in Germany.",
+    "country": "DE"
+  },
+  {
+    "name": "ECMC — Member clubs",
+    "url": "https://ecmc.eu/clubs/",
+    "categories": [
+      "Club directories"
+    ],
+    "topic": "travel",
+    "section": "Group directories",
+    "description": "Find European leather and gear associations by city and follow their local websites."
+  },
+  {
+    "name": "Edge-o-Matic 3000 — User guide",
+    "url": "https://support.maustec.io/hc/en-us/articles/40381998953748-Edge-o-Matic-3000-Manual",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Maus-Tec’s downloadable manual for devices running firmware 2.x."
   },
   {
     "name": "Electrosex and estim electrode positions",
     "url": "https://www.sexmachinereviews.co.uk/advice/electrosex-and-estim-electrode-positions.html",
-    "categories": ["Instructions"]
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "E-stim",
+    "description": "An illustrated article from Sex Machine Reviews."
   },
   {
     "name": "EStim technology guide",
     "url": "https://pleasure-engineering.net",
-    "categories": ["Instructions"]
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "E-stim",
+    "description": "A technical introduction from Pleasure Engineering."
+  },
+  {
+    "name": "FetLife",
+    "url": "https://fetlife.com/",
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "community",
+    "section": "Forums & culture",
+    "description": "A kink social network with local groups, classes and meetups."
+  },
+  {
+    "name": "HowlHub",
+    "url": "https://howlhub.app/",
+    "categories": [
+      "Pup & pet play"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "Find nearby pups and member-run meetups online or in the app."
+  },
+  {
+    "name": "Intiface Central — Quickstart",
+    "url": "https://intiface.com/docs/intiface-central/quickstart/",
+    "categories": [
+      "Buttplug & Intiface"
+    ],
+    "topic": "diy",
+    "description": "Connect supported hardware to apps that use Buttplug. No coding required."
+  },
+  {
+    "name": "IoST Index",
+    "url": "https://iostindex.com/",
+    "categories": [
+      "Device compatibility"
+    ],
+    "topic": "settings",
+    "description": "Look up a model to check its connections and support for Buttplug.io and XToys."
   },
   {
     "name": "KB3D — The 3D Print Lab",
     "url": "https://www.kb3d.co.uk/pages/the-3d-print-lab",
-    "categories": ["3D Printing"]
+    "categories": [
+      "3D Printing"
+    ],
+    "topic": "diy",
+    "description": "Custom 3D-printed gear and design services."
+  },
+  {
+    "name": "Kiiroo Keon — Setup guide",
+    "url": "https://www.kiiroo.com/blogs/articles/how-to-use-the-keon-by-kiiroo",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Compare the controls on Keon 1 and 2 and pair either model with FeelConnect."
+  },
+  {
+    "name": "Kink Negotiation Canada",
+    "url": "https://kinknegotiation.ca/",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Consent & negotiation",
+    "description": "Use the Ms. Phlattered memory aid to structure a conversation before a scene."
   },
   {
     "name": "kinksheet",
     "url": "https://kinksheet.com/",
-    "categories": ["BDSM lists"]
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Checklists",
+    "description": "Make a shareable list of preferences and boundaries."
   },
   {
-    "name": "Learn Hypnokink",
-    "url": "https://www.learnhypnokink.com/",
-    "categories": ["Hypno"]
+    "name": "KinkyMakers — OSSM hardware",
+    "url": "https://github.com/KinkyMakers/OSSM-hardware",
+    "categories": [
+      "3D Printing"
+    ],
+    "topic": "diy",
+    "description": "CAD files, printable parts and controller board designs for the open-source OSSM project."
+  },
+  {
+    "name": "Latex Academy",
+    "url": "https://www.latexacademy.com/english",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "description": "Paid video workshops and downloadable patterns, organised by experience level."
   },
   {
     "name": "Leather Archives & Museum",
     "url": "https://leatherarchives.org/",
-    "categories": ["Community & Culture"]
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "community",
+    "section": "Forums & culture",
+    "description": "Collections on the history of leather and kink."
+  },
+  {
+    "name": "Lovense Remote — App guide",
+    "url": "https://www.lovense.com/guide/remote",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Connect a device, save patterns and organise them into playlists."
   },
   {
     "name": "MakerLove — Free STL library",
     "url": "https://www.makerlove.com/",
-    "categories": ["3D Printing"]
+    "categories": [
+      "3D Printing"
+    ],
+    "topic": "diy",
+    "description": "Free files for 3D printing at home."
   },
   {
     "name": "Master/slave Lifestyle — Podcast",
     "url": "https://masterslavelifestyle.com/master-slave-bdsm-podcast/",
-    "categories": ["Masters & Slaves"]
+    "categories": [
+      "Masters & Slaves"
+    ],
+    "topic": "community",
+    "description": "Interviews about everyday life in M/s relationships."
   },
   {
     "name": "MAsT International — Chapter Locator",
     "url": "https://www.mast.net/chapters.php",
-    "categories": ["Masters & Slaves"]
+    "categories": [
+      "Masters & Slaves"
+    ],
+    "topic": "travel",
+    "section": "Groups & events",
+    "description": "Find a local Masters And slaves Together chapter."
   },
   {
-    "name": "Nimja Hypnosis",
-    "url": "https://hypno.nimja.com/",
-    "categories": ["Hypno"]
+    "name": "Mr. S Leather — Leather care",
+    "url": "https://www.mr-s-leather.com/material-care-information",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Gear care",
+    "description": "How to clean and condition leather clothing and touch up minor scuffs."
+  },
+  {
+    "name": "Mr Doo’s Latex Primer",
+    "url": "https://mrdooslatexprimer.blog/",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "description": "Measurement-based patterns for catsuits, boxer briefs, shorts and leggings."
+  },
+  {
+    "name": "Mx Bliss — Negotiation worksheets",
+    "url": "https://mxbliss.home.blog/negotiation-questions/",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Worksheets",
+    "description": "Download separate worksheets for in-person scenes, online play and rope."
+  },
+  {
+    "name": "NCSF — Consent in kink",
+    "url": "https://ncsfreedom.org/wp-content/uploads/2022/01/Best-Practices-for-Consent-to-Kink.pdf",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Consent & negotiation",
+    "description": "A one-page PDF on setting boundaries, agreeing on signals and withdrawing consent."
+  },
+  {
+    "name": "NCSF — Negotiation guide",
+    "url": "https://ncsfreedom.org/wp-content/uploads/2023/06/Negotiation-Guide.pdf",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Worksheets",
+    "description": "A printable page of questions about experience, stop signals and aftercare."
+  },
+  {
+    "name": "Nogasm",
+    "url": "https://github.com/nogasm/nogasm",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Project documentation",
+    "description": "Source code and hardware documentation for the Arduino project."
   },
   {
     "name": "Obedience — D/s habit tracker",
     "url": "https://obedienceapp.com/",
-    "categories": ["Masters & Slaves"]
+    "categories": [
+      "Masters & Slaves"
+    ],
+    "topic": "community",
+    "description": "A shared routine and habit tracker for D/s relationships."
   },
   {
-    "name": "S10 Boy’s hypno Audio files (Telegram)",
-    "url": "https://t.me/s10boi_hypno",
-    "categories": ["Hypno"]
+    "name": "OSSM — Controller guide",
+    "url": "https://docs.researchanddesire.com/ossm/how-to-use",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Research and Desire’s guide to the wired remote and web controller."
+  },
+  {
+    "name": "Pupspace",
+    "url": "https://www.pupspace.net/",
+    "categories": [
+      "Pup & pet play"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "A social network for pups and handlers, with web and mobile access."
+  },
+  {
+    "name": "Pupspace — Pup play FAQ",
+    "url": "https://www.pupspace.net/en-US/Home/FAQ",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Pup play",
+    "description": "A short introduction to pups, handlers and pup headspace."
+  },
+  {
+    "name": "RADR — Wireless remote",
+    "url": "https://docs.researchanddesire.com/radr/guides/getting-started/quick-start",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Pair the RADR controller with an OSSM or another supported Bluetooth device."
+  },
+  {
+    "name": "Recon",
+    "url": "https://support.recon.com/hc/en-gb/articles/35553245212178-Download-Install-the-Recon-App",
+    "categories": [
+      "Leather & gear"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "A fetish network for men, with official instructions for iPhone and Android users."
+  },
+  {
+    "name": "REGULATION — Latex 101",
+    "url": "https://regulation.co.uk/blogs/articles/latex-101-care-storage-and-dressing-tips",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Gear care",
+    "description": "Tips for putting on latex, washing it and storing it between wears."
+  },
+  {
+    "name": "Rubber Federation — Club directory",
+    "url": "https://www.rubberfederation.org/clubs/directory",
+    "categories": [
+      "Club directories"
+    ],
+    "topic": "travel",
+    "section": "Group directories",
+    "description": "Browse rubber groups worldwide by country and city, with links to local organisers."
+  },
+  {
+    "name": "Se’tyo — Latex creation tutorial",
+    "url": "https://setyo.design/guides/latex-creation-tutorial/",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "description": "A guide to cutting handmade latex sheets, preparing seams and joining panels."
+  },
+  {
+    "name": "SF K9 Unit — Mosh etiquette",
+    "url": "https://www.sfk9unit.org/event-guidelines",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Pup play",
+    "description": "What to expect at the group’s pup moshes, from clothing to personal space."
   },
   {
     "name": "Shibari& Rope bondage Education by The Duchy",
     "url": "https://www.theduchy.com/",
-    "categories": ["Instructions"]
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Rope & shibari",
+    "description": "Rope tutorials and illustrated lessons.",
+    "label": "The Duchy — Rope & shibari"
   },
   {
     "name": "Slave registry",
     "url": "https://slavereg.com",
-    "categories": ["Masters & Slaves"]
-  },
-  {
-    "name": "Spiral Galère",
-    "url": "https://www.spiralgalere.com/",
-    "categories": ["Hypno"]
+    "categories": [
+      "Masters & Slaves"
+    ],
+    "topic": "community",
+    "description": "An online registry for the M/s community."
   },
   {
     "name": "Submissive Guide",
     "url": "https://submissiveguide.com/",
-    "categories": ["Masters & Slaves"]
+    "categories": [
+      "Masters & Slaves"
+    ],
+    "topic": "guides",
+    "section": "D/s relationships",
+    "description": "Articles and personal perspectives on submission."
+  },
+  {
+    "name": "Switched",
+    "url": "https://switchedapp.com/",
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "A mobile app for gay men to find people with shared kinks."
+  },
+  {
+    "name": "Tailspace — Community directory",
+    "url": "https://tailspace.net/directory/",
+    "categories": [
+      "Club directories"
+    ],
+    "topic": "travel",
+    "section": "Group directories",
+    "description": "Search for local pup and handler groups, pet play socials and community organisations."
   },
   {
     "name": "TheDuchy — Experience & Curiosity Checklist",
     "url": "https://www.theduchy.com/blogs/bdsm-checklist",
-    "categories": ["BDSM lists"]
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Checklists",
+    "description": "A checklist that separates experience from curiosity."
   },
   {
-    "name": "The Fox’s Den — YouTube",
-    "url": "https://www.youtube.com/channel/UCmjWAiOL-Do64S7F2lGQCtg",
-    "categories": ["Hypno"]
-  },
-  {
-    "name": "The Tist List",
-    "url": "https://tistlist.com/",
-    "categories": ["Hypno"]
+    "name": "The Handy 2 — Connection settings",
+    "url": "https://intercom.help/ohdoki/en/articles/12161234-connecting-your-handy-2",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Ohdoki’s guide to Bluetooth pairing, changing Wi-Fi networks and startup mode."
   },
   {
     "name": "Tom of Finland Foundation",
     "url": "https://www.tomoffinland.org/programs",
-    "categories": ["Community & Culture"]
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "community",
+    "section": "Forums & culture",
+    "description": "Art, exhibitions and cultural programmes."
+  },
+  {
+    "name": "UK Kink Guide — Planning worksheets",
+    "url": "https://thekinkguide.co.uk/worksheets",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Worksheets",
+    "description": "Conversation prompts for first meetings, accessibility, privacy and follow-up."
+  },
+  {
+    "name": "Vex Latex — Repair tutorial",
+    "url": "https://www.youtube.com/watch?v=OwbWfDHhBrM",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "description": "A short video showing how to patch a tear using a latex repair kit."
   },
   {
     "name": "VSSM — Events in the Netherlands",
     "url": "https://www.vssm.nl/",
-    "categories": ["Community & Culture"]
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "travel",
+    "section": "Groups & events",
+    "description": "Dutch event listings and local meetups.",
+    "country": "NL"
   },
   {
-    "name": "Yall Hypnofox — YouTube",
-    "url": "https://www.youtube.com/@yallhypno",
-    "categories": ["Hypno"]
-  },
-  {
-    "name": "Youtube - You do not choose hypno video",
-    "url": "https://www.youtube.com/watch?v=bwr2jMmK6zQ",
-    "categories": ["Hypno"]
+    "name": "XLube — Mixing guide",
+    "url": "https://xlube.com/pages/how-to-mix-lube-powderlube-video",
+    "categories": [
+      "Lube mixing"
+    ],
+    "topic": "diy",
+    "description": "XLube’s video guide to mixing its powder with water."
   }
 ]

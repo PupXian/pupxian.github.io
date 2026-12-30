@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Berghain",
+    "url": "https://www.berghain.berlin/en/program/",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "The club programme lists each floor separately, including Panorama Bar."
+  },
+  {
+    "name": "Club Church",
+    "url": "https://www.clubchurch.nl/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "Queer club nights on Kerkstraat. Check each party’s dress code and audience."
+  },
+  {
+    "name": "Dirty Dicks Amsterdam",
+    "url": "https://www.dirtydicksamsterdam.com/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "Fetish bar with themed nights including a spandex party."
+  },
+  {
+    "name": "Eagle Amsterdam",
+    "url": "https://www.eagleamsterdam.com/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "The calendar includes SLICK, Sneaky and Puppy Unleashed."
+  },
+  {
+    "name": "Eagle London",
+    "url": "https://www.eaglelondon.com/",
+    "city": "London",
+    "country": "GB",
+    "description": "Vauxhall club and home of the Horse Meat Disco party."
+  },
+  {
+    "name": "Eagle Manchester",
+    "url": "https://www.eaglemanchester.com/",
+    "city": "Manchester",
+    "country": "GB",
+    "description": "Private club for men. Check membership and the event calendar before visiting."
+  },
+  {
+    "name": "Electrowerkz",
+    "url": "https://www.electrowerkz.co.uk/whatson",
+    "city": "London",
+    "country": "GB",
+    "description": "Warehouse club hosting queer parties including ROAST and Riposte."
+  },
+  {
+    "name": "FERRY Rotterdam",
+    "url": "https://www.ferryrotterdam.com/",
+    "city": "Rotterdam",
+    "country": "NL",
+    "description": "Queer dance nights and guest parties on Westblaak."
+  },
+  {
+    "name": "KitKatClub",
+    "url": "https://kitkatclub.org/Community/Eventkalender/Events.html",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "Fetish and electronic music nights. Check the dress code for each event."
+  },
+  {
+    "name": "Lab.oratory",
+    "url": "https://www.lab-oratory.de/",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "Men-only club. Each listing gives the entry window and dress code."
+  },
+  {
+    "name": "New Action",
+    "url": "https://www.newactionberlin.de/",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "A Schöneberg fetish bar for leather, rubber and gear."
+  },
+  {
+    "name": "SLM Copenhagen",
+    "url": "https://slm-cph.dk/",
+    "city": "Copenhagen",
+    "country": "DK",
+    "description": "Members’ fetish club with leather, rubber and sportswear nights."
+  },
+  {
+    "name": "Spijkerbar",
+    "url": "https://www.spijkerbar.nl/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "Long-running gay bar with social events and themed nights."
+  },
+  {
+    "name": "Stammbar",
+    "url": "https://stammbarbxl.com/",
+    "city": "Brussels",
+    "country": "BE",
+    "description": "Cruising bar with themed nights and DJ sets in central Brussels."
+  },
+  {
+    "name": "The Boots",
+    "url": "https://www.the-boots.com/",
+    "city": "Antwerp",
+    "country": "BE",
+    "description": "Multi-floor fetish club with roots in leather, also welcoming rubber, sportswear and pups."
+  }
+]

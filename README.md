@@ -1,50 +1,80 @@
-This page is created to help newcomers to the hobby by providing a curated list of webshops, as these may not always be easily discoverable through search engines. This is a community-driven effort aimed at benefiting everyone interested in the hobby.
+# PupXian
 
-# Disclaimer
+[Webshop list](https://pupxian.github.io/) · [Hypno](https://pupxian.github.io/hypno/) · [Other content](https://pupxian.github.io/other-content/)
 
-You must be 18 years of age or older to use this website. By using this website, you represent and warrant that you are 18 years of age or older. We do not have any control over these external websites and we do not assume responsibility or liability for the accuracy, content, privacy policies, or practices of any third-party webshops. Any actions you take upon the information provided on this website is strictly at your own risk. We are not liable for any losses or damages in connection with the use of our website or the websites we link to. It is your responsibility to verify any information before relying on it and to exercise your own judgement about whether or not to engage in transactions with any third-party webshops. We have no affiliations, sponsorships, partnerships, or any other kind of relationship with the webshops listed on this website.
+This community directory is for adults aged 18 and over. [Report a broken link](https://github.com/PupXian/pupxian.github.io/issues/new) or contact [PupXian on Telegram](https://t.me/pupxian).
 
-## Webshop list and interesting links
+## Installing this update
 
-Browse the [webshop list](https://pupxian.github.io/) or open [interesting links](https://pupxian.github.io/#resources).
+Merge the unzipped files into the root of your existing PupXian repository in one commit. Include the hidden `.github` folder. Keep the existing `_data/shops.json`, fonts, images, flag styles and Pages workflows. This archive is an update for the existing site. The preview HTML runs separately and does not belong in the repository.
 
-- Edit [shops.json](_data/shops.json) for webshops. Include `countries` and use `[]` when the location is unknown.
-- Edit [links.json](_data/links.json) for resources. Each entry needs `name`, `url` and `categories`.
+## Where to edit
 
-Keep each file in alphabetical order by name. Use each URL once per file. A new category appears as soon as you assign it to an entry. Each list has its own categories.
+| File | Content |
+| --- | --- |
+| [events.json](_data/events.json) | Events, recurring parties, festivals and organisers |
+| [clubs.json](_data/clubs.json) | Clubs and bars |
+| [links.json](_data/links.json) | Guides, checklists, tests, DIY links, manuals, travel resources, apps and communities |
+| [recipes.json](_data/recipes.json) | Expandable DIY recipes with author, original link, ingredients and steps |
+| [settings.json](_data/settings.json) | Personal device settings, shared with the legacy Edge-O-Matic page |
+| [topics.json](_data/topics.json) | Six topics, titles, introductions, keywords, section order and travel labels |
+| [pages.json](_data/pages.json) | Menu text, main banners, Hypno formats and notes, About, disclaimer, contacts |
+| [history.json](_data/history.json) | Archived announcements from the original Markdown page |
+| [shops.json](_data/shops.json) | Webshops and country codes |
+| [hypno.json](_data/hypno.json) | Hypno links, formats and descriptions |
 
-With thanks to the following source
+Use a comma between entries in a JSON list. Add each URL just once across Other content. The build checks the files before publishing. Do not edit `_data/updates.json`, which the build generates.
 
-- [Alphabatized merchants](https://airtable.com/appthzRd2Y8zt8xCX/shrxf0b4DMFxPzmQ1/tbl5y9Kqu0Sxo4GWz)
+## Adding an event or club
 
-# Report Broken Links or Suggest New Sites
-If you find a broken link or have additional webshops you would like to suggest for inclusion, please send a message on [Telegram (@pupXian)](https://t.me/pupxian) or open an issue on [this](https://github.com/PupXian/pupxian.github.io) repository. Your contributions are appreciated.
+Append an object like this one to the relevant list. Both lists are sorted by name when the site builds. Only `name` and `url` are required.
 
+```json
+{
+  "name": "Example gathering",
+  "url": "https://example.org/programme/",
+  "city": "Antwerp",
+  "country": "BE",
+  "description": "A social for local gear groups.",
+  "series": "Example network",
+  "aliases": ["EG"]
+}
+```
 
-# Updates
-* 2026-10-24 removed dead webshops: https://www.yourlifestyle.eu/ 
-* 2026-10-20 Added Darkmatter69 (Playroom), Added Vast (gas masks & Hoses, Playroom), Added DLISPA (Electro), Leather collection (Leather), Cheeky Boy harness (Underwear & Clothing), Greedy Cluster (Toys), Slick (Latex and Gas masks), RubberTech Clothing (Rubber), FkMe (Underwear & Clothing), KB3D (Gas masks and specialized), Qianzhik (Specialized), App section with HowlHub, Bump and Pupspace, hypno video - You do not choose
-* 2026-07-08 Added EroTouch (General), added Rope / Shibari section, added ABDLfactory, AB-Versand, Cuddlz (ABDL), My-Steel (Chastity); Mystim, Violet Wand Store (Electro), Barotique, Gaymegastore, Terginum, The Bronx Amsterdam (General), Fetish.dk, House of SXN, Provocateur (Leather),  Fetish Pets Store, Kittens & Kink, Honour Clothing,  Peter Domenie, Rubbella (Rubber / Latex), Dragon Dildo UK, Fera Daemon, Kudu Voodoo, Sinnovator, Twilight Meadow Creations, Uncover Creations (Toys), AD Fetish, BIBO Fashion (underwear and clothing), 
-* 2026-04-28 Added Takedownshop (Sportswear), Kamagra Deals (Poppers & Enhancers), MenAttitude (Underwear & Clothing), TakeMeShop.nl (General)
-* 2026-04-21 Removed Rubber Bunker (website Dead, Removed RB Originals (Closed down), added Swisok under toys 
-* 2026-03-10 Added furrjoi to silicone, added rubconcept to latex, dirtbike xpress to MX gear, Nomad Complex to Underwear & Clothing, Added Pawstar to Pup / pet play
-* 2026-02-20 Added Slave Registry under other reasources, AwruffGear to furry, and blackpaws to pup/petplay
-* 2026-01-13 Added X-man store (general), BDSM Hotel (other resources), Reducktionfan-shop (Specialized), Added Feturax, and new section of Silicone
-* 2025-11-02 Added SM Wholesale (General), KinkyStuffMade (Specialized), E-Stim Emporium (Electro), 0-fox shops (clotrhing), Kink Wear (General), V1MX (MX Gear), Alpine Stars (MX) 
-* 2025-10-28 Added Instructions in the additional interesting kink sites section 
-* 2025-10-23 Added Despair lab (Gas masks & Hoses) 
-* 2025-10-14 Added Poppers kopen (NL) to Poppers section, and added a new section of BDSM Limit lists (With BDSM-Limits and KinkSheet), Removed updates from 2024 to keep the page shorter, Added Nomad Complex (Furry), Sneakermask (SportsWear), Added Indecent (General), Saxos (Leather) Fixed Table of contents
-* 2025-09-16 Added Attire Invention (DE) to tactical and tech gear 
-* 2025-09-06 Added new section of interesting kink sites: Chaster (Chastity) & Brainfuel (Hypno) 
-* 2025-09-06 Added KinkFox (latex), AssTricks (clothing), Villain Garcon (Rubber)
-* 2025-08-04 removed slingking (closed) added fabric of the universe (us) 
-* 2025-07-21 Pup sitter shop (US), Adidas Wrestling
-* 2025-07-20 House Of Denial (UK)
-* 2025-07-01 Weredog
-* 2025-07-01 Added UF PRO 
-* 2025-07-01 Added EOD Gear, Airsoft Legends (Tactical), Kink Star (MX gear), Kenze Vacbeds (Specialized) , utdisguisemastermask (Specialized masks)
-* 2025-05-05 Added Neosteel and Steelworxx (chastity)
-* 2025-03-30 Added Gags section with SilenCilicone and MoanSpeak (Gags)
-* 2025-03-05 Added screamlabs (Electro)
+Link directly to the organiser’s programme or venue. Dates live there. Use a two-letter code such as `NL`, `DE` or `GB`. Omit the country for a travelling series. The filters and counts update automatically. Use `series` to connect related events in search. To add a hotel or group locator, set `topic` to `travel` in `links.json`.
 
+## Adding a link or category
 
+Keep `links.json`, `shops.json` and `hypno.json` in alphabetical order by name. Each list has its own categories.
+
+```json
+{
+  "name": "Example project",
+  "url": "https://example.org/project/",
+  "categories": ["Electronics"],
+  "topic": "diy",
+  "description": "Open hardware files for makers."
+}
+```
+
+Set `topic` to `guides`, `lists`, `diy`, `settings`, `travel` or `community`. An entry without a topic goes to Community & apps. The first category becomes the heading, unless you set `section`. Each new heading appears automatically without adding a menu item. To adjust display order use `sectionOrder` in `topics.json`. Change the order of the topic objects to rearrange the overview. Keep the existing topic identifiers because each has its own permanent page.
+
+A shop also needs `countries`. Use an empty array when the country is unknown. A Hypno entry can include `type` and `description`. New formats appear when assigned to an entry.
+
+## Adding recipes and settings
+
+Copy an existing recipe and keep the author and original source URL visible. Use `section` to place it under a DIY heading. The source credit and any changes you made go in `credit`. Include the original limitations in `notice`. Keep quantities as strings with units.
+
+For device settings, copy a profile in `settings.json`. Give it a unique, stable `id` such as `nogasm-home` and set the name, description and groups. Each group has a title and a `values` object of labels and values. The Edge-O-Matic identifier is retained for existing bookmarks. All settings are public. Keep credentials and device identifiers out of the file.
+
+## Updates
+
+The Pages build reads Git history for shops, Hypno, links, events, clubs and recipes. It groups changes by day in Amsterdam time and generates the update feed in the build directory. This does not create another commit. Changes to personal settings, text and layout stay out of the automatic feed. Older entries live in `history.json`.
+
+Validation and preview from a full checkout with PHP, Python 3 and Jekyll installed
+
+```sh
+php .github/actions/alphabetical.php
+python3 .github/scripts/shop_updates.py
+jekyll serve --safe
+```

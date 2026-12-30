@@ -1,0 +1,89 @@
+[
+  {
+    "topic": "guides",
+    "title": "Guides & instructions",
+    "summary": "Negotiation, pup play, rope and gear care",
+    "description": "Practical guides to communication, gear care and play.",
+    "keywords": "tutorials how to instructions",
+    "sectionOrder": [
+      "Consent & negotiation",
+      "Gear care",
+      "Pup play",
+      "Rope & shibari",
+      "D/s relationships",
+      "E-stim",
+      "App documentation"
+    ]
+  },
+  {
+    "topic": "lists",
+    "title": "BDSM lists & tests",
+    "summary": "Checklists, quizzes and worksheets",
+    "description": "Compare interests, talk about limits or take a test on your own.",
+    "keywords": "bdsm lists tests checklists",
+    "sectionOrder": [
+      "Checklists",
+      "Tests",
+      "Worksheets"
+    ]
+  },
+  {
+    "topic": "diy",
+    "title": "DIY & projects",
+    "summary": "Buttplug.io, 3D printing, latex and lube",
+    "description": "Build a device, try a pattern or mix a latex dressing aid.",
+    "keywords": "hobby projects do it yourself",
+    "sectionOrder": [
+      "Buttplug & Intiface",
+      "Lube mixing",
+      "3D Printing",
+      "Making latex gear",
+      "Buttplug projects"
+    ]
+  },
+  {
+    "topic": "settings",
+    "title": "Device settings",
+    "summary": "Device manuals, settings and compatibility",
+    "description": "Find a manual, check compatibility or view my settings.",
+    "keywords": "system settings configuration configurations",
+    "settingsTitle": "Personal settings",
+    "sectionOrder": [
+      "Device compatibility",
+      "Project documentation",
+      "Device manuals"
+    ]
+  },
+  {
+    "topic": "travel",
+    "title": "Travel & events",
+    "summary": "Events, clubs and places to stay",
+    "description": "Find events, clubs and places to stay.",
+    "keywords": "travel events reizen",
+    "search": "Event, club or city",
+    "filters": [
+      "Events",
+      "Clubs & bars",
+      "Stays & groups"
+    ],
+    "tip": "Follow the links for dates, tickets, entry rules and dress codes.",
+    "sectionOrder": [
+      "Places to stay",
+      "Groups & events",
+      "Group directories"
+    ]
+  },
+  {
+    "topic": "community",
+    "title": "Community & apps",
+    "summary": "Pup and gear networks, forums and apps",
+    "description": "Find a local community, listen to a podcast or try a new app.",
+    "keywords": "community apps culture",
+    "sectionOrder": [
+      "Pup & gear communities",
+      "Forums & culture",
+      "Chastity",
+      "Masters & Slaves"
+    ]
+  }
+]

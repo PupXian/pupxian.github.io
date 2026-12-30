@@ -2,9 +2,9 @@
   The Pages workflow builds _data/updates.json. Only link to current entries.
   Older notes are still rendered from README.md.
 {% endcomment %}
-{% assign shop_urls = site.data.shops | map: 'url' %}
-{% assign link_urls = site.data.links | map: 'url' %}
-{% assign update_lists = 'shops links' | split: ' ' %}
+{% assign update_lists = 'shops links hypno events clubs recipes' | split: ' ' %}
+{% assign update_titles = 'Webshops|Other content|Hypno|Events|Clubs|DIY recipes' | split: '|' %}
+{% assign hypno_urls = site.data.hypno | map: 'url' %}
 {% assign update_kinds = 'added changed removed' | split: ' ' %}
 {% for day in site.data.updates %}
 <section class="update-day">
@@ -12,12 +12,11 @@
   {% for list in update_lists %}
     {% assign changes = day[list] %}
     {% if changes %}
-      {% if list == 'shops' %}
-        {% assign topic = 'Webshops' %}
-        {% assign live_urls = shop_urls %}
-      {% else %}
-        {% assign topic = 'Interesting links' %}
-        {% assign live_urls = link_urls %}
+      {% assign topic = update_titles[forloop.index0] %}
+      {% assign live_urls = site.data[list] | map: 'url' %}
+      {% if list == 'links' %}
+        {% comment %}Older Other content updates may include URLs moved to Hypno.{% endcomment %}
+        {% assign live_urls = live_urls | concat: hypno_urls %}
       {% endif %}
       {% for kind in update_kinds %}
         {% assign items = changes[kind] %}
@@ -33,11 +32,13 @@
             {% endif %}
             <li>
               {% if can_link %}
-                <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ item.name | escape }}</a>
+                <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ item.name | escape }}{% if list == 'recipes' %} (source){% endif %}</a>
               {% else %}
                 <strong>{{ item.name | escape }}</strong>
               {% endif %}
               {% if kind == 'added' and item.categories.size > 0 %}<span> · {{ item.categories | join: ', ' | escape }}</span>{% endif %}
+              {% if kind == 'added' and item.city and item.city != '' %}<span> · {{ item.city | escape }}</span>{% endif %}
+              {% if kind == 'added' and item.country and item.country != '' %}<span> · {{ item.country | escape }}</span>{% endif %}
               {% if kind == 'changed' and item.details.size > 0 %}<span> · {{ item.details | join: ' · ' | escape }}</span>{% endif %}
             </li>
           {% endfor %}

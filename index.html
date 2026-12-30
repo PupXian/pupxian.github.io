@@ -1,139 +1,49 @@
 ---
-layout: null
+layout: pupxian
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#f7f6f2">
-  <title>PupXian — Webshop list</title>
-  <meta name="description" content="A community-curated list of kink and gear shops for adults. Search by shop, category or country.">
-  <link rel="icon" href="assets/px/mark.svg">
-  <link rel="preload" href="assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/px/directory.css?v=5">
-  <link rel="stylesheet" href="assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
-  <script defer src="assets/px/directory.js?v=9"></script>
-</head>
-<body>
-  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 4.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1V21l-7-4.5L5 21Z"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16.1 16.1 5 5"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5h.3M4 12h.3M4 19h.3M9 5h11M9 12h11M9 19h11"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
-  </svg>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="#home" aria-label="PupXian home"><img width="38" height="38" src="assets/px/mark.svg" alt=""><b>PupXian</b></a>
-      <nav class="enhanced" id="nav" aria-label="Main">
-        <a href="#home" id="home-link" aria-current="page">Webshop list</a>
-        <a href="#resources">Interesting links</a>
-        <a href="#updates">Updates</a>
-        <a href="#about">About</a>
-        <a href="#contribute" class="mobile-only">Suggest a shop</a>
-      </nav>
-      <div class="actions enhanced">
-        <button type="button" class="saved-btn" id="saved" aria-pressed="false"><svg class="icon"><use href="#i-bookmark"/></svg> Saved<span id="saved-num"></span></button>
-        <a class="suggest" href="#contribute"><svg class="icon"><use href="#i-plus"/></svg>Suggest a shop</a>
-        <button type="button" id="menu" class="mobile-only" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap banner">
+    <img class="tag" src="assets/px/tag.webp" width="1672" height="760" alt="" fetchpriority="high">
+    <div class="lead">
+      <h1 id="headline">{{ site.data.pages.shops.title | escape }}</h1>
+      <a class="age" href="#disclaimer" aria-label="Adults only. Read disclaimer">18+</a>
+    </div>
+    <p id="subtitle">{{ site.data.pages.shops.description | escape }}</p>
+    <form class="search enhanced" role="search" autocomplete="off">
+      <label for="q" class="sr">Search shops, product types, categories or countries</label>
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="q" type="search" placeholder="{{ site.data.pages.shops.search | escape }}" spellcheck="false" autocapitalize="off" enterkeyhint="search">
+      <button id="clear" type="button" aria-label="Clear search" hidden><svg class="icon"><use href="#i-close"/></svg></button>
+      <kbd id="shortcut" aria-hidden="true">/</kbd>
+    </form>
+  </div>
+</section>
+<div id="app" class="wrap enhanced">
+  <section id="browse" aria-labelledby="browse-title">
+    <h2 id="browse-title">Categories</h2>
+    <button id="all-cats" type="button" class="cat"><span>All categories</span><small></small></button>
+    <div id="extras"></div>
+  </section>
+  <section id="results" aria-labelledby="heading" tabindex="-1">
+    <div class="row tools">
+      <div class="title"><h2 id="heading">All shops</h2><span id="count" aria-live="polite" aria-atomic="true"></span></div>
+      <div class="filters">
+        <label class="picker mobile-category"><select id="mobile-category" aria-label="Category"><option value="">All categories</option></select><svg class="icon"><use href="#i-down"/></svg></label>
+        <label class="picker"><svg class="icon"><use href="#i-globe"/></svg><select id="region" aria-label="Country or region"><option value="">All countries</option></select><svg class="icon"><use href="#i-down"/></svg></label>
+        <label class="picker"><select id="order" aria-label="Order by name"><option value="az">A–Z</option><option value="za">Z–A</option></select><svg class="icon"><use href="#i-down"/></svg></label>
+        <div class="switch" role="group" aria-label="View">
+          <button id="grid" type="button" aria-label="Grid" aria-pressed="false"><svg class="icon"><use href="#i-grid"/></svg></button>
+          <button id="list" type="button" aria-label="List" aria-pressed="true"><svg class="icon"><use href="#i-list"/></svg></button>
+        </div>
       </div>
     </div>
-  </header>
-  <main>
-    <section class="hero" aria-labelledby="headline">
-      <div class="wrap banner">
-        <img class="tag" src="assets/px/tag.webp" width="1672" height="760" alt="" fetchpriority="high">
-        <div class="lead">
-          <h1 id="headline">Webshop list</h1>
-          <a class="age" href="#disclaimer" aria-label="Adults only. Read disclaimer">18+</a>
-        </div>
-        <p id="subtitle">An independent list of kink shops for adults.</p>
-        <form class="search enhanced" role="search" autocomplete="off">
-          <label for="q" class="sr">Search shops, product types, categories or countries</label>
-          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-          <input id="q" type="search" placeholder="Search by shop, product type or country…" spellcheck="false" autocapitalize="off" enterkeyhint="search">
-          <button id="clear" type="button" aria-label="Clear search" hidden><svg class="icon"><use href="#i-close"/></svg></button>
-          <kbd id="shortcut" aria-hidden="true">/</kbd>
-        </form>
-      </div>
-    </section>
-    <div id="app" class="wrap enhanced">
-      <section id="browse" aria-labelledby="browse-title">
-        <h2 id="browse-title">Categories</h2>
-        <button id="all-cats" type="button" class="cat"><span>All categories</span><small></small></button>
-        <div id="extras"></div>
-      </section>
-      <section id="results" aria-labelledby="heading" tabindex="-1">
-        <div class="row tools">
-          <div class="title"><h2 id="heading">All shops</h2><span id="count" aria-live="polite" aria-atomic="true"></span></div>
-          <div class="filters">
-            <label class="picker mobile-category"><select id="mobile-category" aria-label="Category"><option value="">All categories</option></select><svg class="icon"><use href="#i-down"/></svg></label>
-            <label class="picker"><svg class="icon"><use href="#i-globe"/></svg><select id="region" aria-label="Country or region"><option value="">All countries</option></select><svg class="icon"><use href="#i-down"/></svg></label>
-            <label class="picker"><select id="order" aria-label="Order by name"><option value="az">A–Z</option><option value="za">Z–A</option></select><svg class="icon"><use href="#i-down"/></svg></label>
-            <div class="switch" role="group" aria-label="View">
-              <button id="grid" type="button" aria-label="Grid" aria-pressed="false"><svg class="icon"><use href="#i-grid"/></svg></button>
-              <button id="list" type="button" aria-label="List" aria-pressed="true"><svg class="icon"><use href="#i-list"/></svg></button>
-            </div>
-          </div>
-        </div>
-        <div id="active" hidden></div>
-        <div id="saved-info" hidden>Saved in this browser only. <button class="accent" id="clear-saved" type="button">Clear saved shops</button></div>
-        <div id="columns" class="columns" aria-hidden="true"><span>Shop</span><span>Category</span><span>Country</span></div>
-        <div id="shops" class="list"></div>
-        <div class="empty" id="empty" hidden><h3></h3><p></p><button class="solid" type="button">Browse all shops</button> <a href="#resources">Interesting links</a></div>
-        <button type="button" id="more" hidden>Show more shops</button>
-      </section>
-    </div>
-    <!-- Jekyll embeds the data once for local search. Escape it as HTML text. -->
-    <div hidden id="shop-data">{{ site.data.shops | jsonify | escape }}</div>
-    <article id="source" class="wrap">
-      {% if site.data.updates.size > 0 %}
-      <section id="shop-updates">
-        <h2>Latest updates</h2>
-        <div id="automatic-updates">{% include shop-updates.html %}</div>
-      </section>
-      {% endif %}
-      <div id="editorial">
-        {% capture editorial %}{% include_relative README.md %}{% endcapture %}
-        {{ editorial | markdownify }}
-      </div>
-      <section id="resources">
-        <h2>Interesting links</h2>
-        <div id="resource-groups">{% include interesting-links.html %}</div>
-      </section>
-      <!-- Standard links for browsers without the interactive directory. -->
-      <section id="kink--gear-shops">
-        <h2>All shops</h2>
-        <ul>
-        {% for shop in site.data.shops %}
-          {% assign https = shop.url | slice: 0, 8 | downcase %}
-          {% assign http = shop.url | slice: 0, 7 | downcase %}
-          {% if https == "https://" or http == "http://" %}
-            <li><a href="{{ shop.url | escape }}" rel="noreferrer nofollow">{{ shop.name | escape }}</a>{% if shop.aliases.size > 0 %} ({{ shop.aliases | join: " / " | escape }}){% endif %} · {{ shop.categories | join: ", " | escape }}{% if shop.countries.size > 0 %} · {{ shop.countries | join: " / " | escape }}{% endif %}</li>
-          {% endif %}
-        {% endfor %}
-        </ul>
-      </section>
-    </article>
-  </main>
-  <footer class="wrap enhanced">
-    <span>PupXian &nbsp;·&nbsp; Adults only (18+)</span>
-    <a href="#contribute">Suggest a shop or report a link</a>
-    <a href="#disclaimer">Disclaimer &amp; privacy</a>
-    <button id="top" type="button">Back to top</button>
-  </footer>
-  <dialog id="panel" aria-labelledby="panel-title">
-    <div class="modal-head"><h2 id="panel-title"></h2><button type="button" aria-label="Close" id="close" autofocus><svg class="icon"><use href="#i-close"/></svg></button></div>
-    <div id="panel-body"></div>
-  </dialog>
-  <div id="notice" role="status"></div>
-</body>
-</html>
+    <div id="active" hidden></div>
+    <div id="saved-info" hidden>Saved in this browser only. <button class="accent" id="clear-saved" type="button">Clear saved shops</button></div>
+    <div id="columns" class="columns" aria-hidden="true"><span>Shop</span><span>Category</span><span>Country</span></div>
+    <div id="shops" class="list"></div>
+    <div class="empty" id="empty" hidden><h3></h3><p></p><button class="solid" type="button">Browse all shops</button> <a href="other-content/">Other content</a></div>
+    <button type="button" id="more" hidden>Show more shops</button>
+  </section>
+</div>
+<!-- Jekyll embeds the data once for local search. Escape it as HTML text. -->
+<div hidden id="shop-data">{{ site.data.shops | jsonify | escape }}</div>

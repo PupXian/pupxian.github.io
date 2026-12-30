@@ -1,0 +1,38 @@
+{% comment %}Evergreen directory. Programme dates stay with the organiser.{% endcomment %}
+{% if page.topic == 'travel' %}
+<div class="tr-bar" id="tr-bar" hidden>
+  <div class="tr-modes" role="group" aria-label="Travel categories">
+    {% assign modes = 'events clubs stays' | split: ' ' %}
+    {% for kind in modes %}
+      <button type="button" data-mode="{{ kind }}" aria-pressed="false">{{ t.filters[forloop.index0] | escape }}<small></small></button>
+    {% endfor %}
+  </div>
+  <label class="picker tr-country">
+    <select id="tr-country" aria-label="Filter by country"><option value="">All countries</option></select>
+    <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+  </label>
+</div>
+<div class="tr-empty" hidden><p>No matches in this selection.</p><button class="accent" type="button">Clear filters</button></div>
+<span id="tr-status" class="sr" role="status"></span>
+{% endif %}
+{% assign lists = "events clubs" | split: " " %}
+{% for kind in lists %}
+  <section class="oc-sub tr-list" data-kind="{{ kind }}">
+    <h2>{{ t.filters[forloop.index0] | escape }}</h2>
+    {% assign places = site.data[kind] | sort_natural: 'name' %}
+    {% for place in places %}
+      <div class="oc-row tr-row" data-id="{{ place.url | escape }}" data-country="{{ place.country | escape }}" data-tags="{{ place.aliases | join: ' ' | escape }} {{ place.series | escape }} {{ kind }}">
+        <a href="{{ place.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">
+          <span class="tr-main">
+            <span class="oc-name">{{ place.name | escape }}<svg class="icon" aria-hidden="true"><use href="#oc-ext"/></svg></span>
+            {% if place.description %}<span class="oc-desc">{{ place.description | escape }}</span>{% endif %}
+          </span>
+          <span class="tr-details">
+            <span class="tr-location">{% if place.city %}{{ place.city | escape }}{% if place.country %}, {% endif %}{% endif %}{% if place.country %}{{ place.country | escape }}{% elsif place.city == nil %}Multiple locations{% endif %}</span>
+            {% if place.series %}<span class="tr-series">{{ place.series | escape }}</span>{% endif %}
+          </span>
+        </a>
+      </div>
+    {% endfor %}
+  </section>
+{% endfor %}

@@ -1,0 +1,19 @@
+<div class="oc-row oc-recipe" data-id="{{ recipe.url | escape }}" data-tags="recipe {{ recipe.section | escape }}">
+  <details>
+    <summary>
+      <span class="oc-name">{{ recipe.name | escape }}<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span>
+      <span class="oc-desc">{{ recipe.description | escape }}</span>
+      <span class="oc-byline">Recipe by {{ recipe.author | escape }}</span>
+    </summary>
+    <div class="oc-note">
+      {% if recipe.notice %}<p class="oc-caution">{{ recipe.notice | escape }}</p>{% endif %}
+      <table>
+        <thead><tr><th scope="col">Ingredient</th><th scope="col">Amount</th></tr></thead>
+        <tbody>{% for part in recipe.ingredients %}<tr><td>{{ part.name | escape }}</td><td>{{ part.amount | escape }}</td></tr>{% endfor %}</tbody>
+      </table>
+      <ol>{% for step in recipe.steps %}<li>{{ step | escape }}</li>{% endfor %}</ol>
+      <p class="oc-credit">Source · <a href="{{ recipe.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ recipe.sourceTitle | default: recipe.name | escape }} <svg class="icon" aria-hidden="true" style="display:inline-block;width:.82rem;height:.82rem;vertical-align:-.06em"><use href="#oc-ext"/></svg></a>
+      by {{ recipe.author | escape }}.{% if recipe.credit %} {{ recipe.credit | escape }}{% endif %}</p>
+    </div>
+  </details>
+</div>

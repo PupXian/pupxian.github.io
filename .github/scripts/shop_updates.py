@@ -1,4 +1,4 @@
-"""Generate _data/updates.json for Jekyll from the two independent lists on the main line."""
+"""Generate _data/updates.json for Jekyll from the directory lists on the main line."""
 
 import json
 import subprocess
@@ -11,6 +11,13 @@ from zoneinfo import ZoneInfo
 
 SHOPS = "_data/shops.json"
 LINKS = "_data/links.json"
+HYPNO = "_data/hypno.json"
+DIRECTORIES = {
+    "events": "_data/events.json",
+    "clubs": "_data/clubs.json",
+    "recipes": "_data/recipes.json",
+}
+SOURCES = {"shops": SHOPS, "links": LINKS, "hypno": HYPNO, **DIRECTORIES}
 OUTPUT = Path("_data/updates.json")
 ZONE = ZoneInfo("Europe/Amsterdam")
 
@@ -36,7 +43,11 @@ def snapshot(raw, source):
     rows = json.loads(raw.decode("utf-8-sig"))
     if not isinstance(rows, list) or (source == SHOPS and not rows):
         raise ValueError(f"Invalid list in {source}")
+    directory = source in DIRECTORIES.values()
     fields = ("categories", "countries", "aliases") if source == SHOPS else ("categories",)
+    if directory:
+        fields = ()
+    optional = ("type", "description") if source == HYPNO else ()
     records = {}
     for row in rows:
         if not isinstance(row, dict):
@@ -48,10 +59,22 @@ def snapshot(raw, source):
             labels = row.get(field, [] if field == "aliases" else None)
             if not isinstance(labels, list) or any(not isinstance(s, str) or not s.strip() for s in labels):
                 raise ValueError(f"Invalid {field}")
+        for field in optional:
+            if field in row and not isinstance(row[field], str):
+                raise ValueError(f"Invalid {field}")
         address = key(row["url"])
-        if address in records or not row["categories"]:
-            raise ValueError("Duplicate address or missing category")
-        records[address] = {field: row[field] for field in ("name", "url", *fields) if field in row}
+        if address in records:
+            raise ValueError("Duplicate address")
+        if directory:
+            # Keep list-specific fields for comparisons only, never copy them to the feed.
+            public = ("name", "url", "city", "country", "description")
+            record = {field: row[field] for field in public if field in row}
+            record["extra"] = {k: v for k, v in row.items() if k not in public}
+            records[address] = record
+        else:
+            if not row["categories"]:
+                raise ValueError("Missing category")
+            records[address] = {field: row[field] for field in ("name", "url", *fields, *optional) if field in row}
     return records
 
 
@@ -61,7 +84,7 @@ def unique_names(records):
             if counts[s["name"].casefold()] == 1}
 
 
-def changes(day, before, after):
+def changes(before, after):
     """Match addresses first. Only use names if unique in both snapshots."""
     pairs = {address: address for address in before.keys() & after.keys()}
     old_names, new_names = unique_names(before), unique_names(after)
@@ -70,7 +93,7 @@ def changes(day, before, after):
         if old not in after and new not in before:
             pairs[old] = new
 
-    added = [{k: after[a][k] for k in ("name", "url", "categories")}
+    added = [{k: after[a][k] for k in ("name", "url", "categories", "city", "country") if k in after[a]}
              for a in after.keys() - set(pairs.values())]
     removed = [{"name": before[a]["name"]} for a in before.keys() - pairs.keys()]
     changed = []
@@ -85,16 +108,22 @@ def changes(day, before, after):
             left, right = set(a.get(field, [])), set(b.get(field, []))
             details.extend(f"Added {label} {s}" for s in sorted(right - left))
             details.extend(f"Removed {label} {s}" for s in sorted(left - right))
+        for field in ("type", "city", "country", "description"):
+            if a.get(field, "") != b.get(field, ""):
+                details.append(f"Updated {field}")
+        if a.get("extra") != b.get("extra"):
+            details.append("Updated entry")
         if details:
             changed.append({"name": b["name"], "url": b["url"], "details": details})
 
     for group in (added, removed, changed):
         group.sort(key=lambda s: (s["name"].casefold(), s["name"], s.get("url", "")))
     if added or removed or changed:
-        return {"date": day, "added": added, "removed": removed, "changed": changed}
+        return {"added": added, "removed": removed, "changed": changed}
 
 
 def history(source):
+    """Yield the start and end snapshots of each edit day, oldest first."""
     # Validate HEAD explicitly, even if a later commit deleted the entire file.
     current = snapshot(git("show", f"HEAD:{source}"), source)
     log = git("log", "--first-parent", "--reverse", "--format=%H %ct",
@@ -103,7 +132,6 @@ def history(source):
         raise SystemExit(f"No Git history found for {source}")
 
     baseline = last = day = None
-    updates = []
     for index, line in enumerate(log):
         revision, timestamp = line.split()
         try:
@@ -115,25 +143,51 @@ def history(source):
         # Follow Git order even if a commit clock runs backwards.
         date = max(date, day or date)
         if baseline is None:
-            baseline = records  # The initial import is silent, later edits that day still count.
+            # Only the original two imports are silent. Include the first
+            # published entries in each of the newer directories.
+            baseline = records if source in (SHOPS, LINKS) else {}
         elif date != day:
-            updates.append(changes(day, baseline, last))
+            yield day, baseline, last
             baseline = last
         day, last = date, records
-    updates.append(changes(day, baseline, last))
-    return [entry for entry in reversed(updates) if entry]
+    yield day, baseline, last
+
+
+def merge_moves(snapshots):
+    """Moving an existing Hypno URL between lists is neither a deletion nor an addition."""
+    if "links" not in snapshots or "hypno" not in snapshots:
+        return
+    old_links, links = snapshots["links"]
+    old_hypno, hypno = snapshots["hypno"]
+    moved = (old_links.keys() - links.keys()) & (hypno.keys() - old_hypno.keys())
+    moved = {k for k in moved if "Hypno" in old_links[k]["categories"]}
+    if moved:
+        # Filter copies only. Today's start snapshot is also yesterday's end.
+        snapshots["links"] = ({k: v for k, v in old_links.items() if k not in moved}, links)
+        snapshots["hypno"] = ({**old_hypno, **{k: hypno[k] for k in moved}}, hypno)
 
 
 if __name__ == "__main__":
     if git("rev-parse", "--is-shallow-repository").strip() == b"true":
         raise SystemExit("Full Git history required. Set fetch-depth to 0 in actions/checkout.")
 
-    # Each file starts on its own first commit. A later links import must not reset shop history.
+    # Keep each list's independent baseline. Compare only after grouping by day
+    # so a relocation works in a single upload or in separate commits that day.
     days = {}
-    for kind, source in (("shops", SHOPS), ("links", LINKS)):
-        for changeset in history(source):
-            date = changeset.pop("date")
-            days.setdefault(date, {"date": date})[kind] = changeset
-    entries = [days[d] for d in sorted(days, reverse=True)]
+    for kind, source in SOURCES.items():
+        for date, start, end in history(source):
+            days.setdefault(date, {})[kind] = (start, end)
+
+    entries = []
+    for date in sorted(days, reverse=True):
+        snapshots = days[date]
+        merge_moves(snapshots)
+        entry = {"date": date}
+        for kind, (before, after) in snapshots.items():
+            delta = changes(before, after)
+            if delta:
+                entry[kind] = delta
+        if len(entry) > 1:
+            entries.append(entry)
     OUTPUT.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Generated {OUTPUT} with {len(entries)} days of updates.")

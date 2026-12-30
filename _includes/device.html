@@ -1,0 +1,19 @@
+<section class="oc-sub">
+  <h2>{{ t.settingsTitle | default: 'Personal settings' | escape }}</h2>
+  {% for preset in site.data.settings %}
+    <div class="oc-row" data-id="note:{{ preset.id | escape }}">
+      <details>
+        <summary><span class="oc-name">{{ preset.name | escape }}<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span>
+          <span class="oc-desc">{{ preset.description | escape }}</span>
+        </summary>
+        <div class="oc-note">
+          {% for section in preset.groups %}
+          <h3>{{ section.title | escape }}</h3>
+          <table><thead><tr><th scope="col">Setting</th><th scope="col">Value</th></tr></thead>
+          <tbody>{% for pair in section.values %}<tr><td>{{ pair[0] | escape }}</td><td>{{ pair[1] | escape }}</td></tr>{% endfor %}</tbody></table>
+          {% endfor %}
+        </div>
+      </details>
+    </div>
+  {% endfor %}
+</section>

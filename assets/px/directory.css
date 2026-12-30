@@ -264,3 +264,19 @@ dialog::backdrop{background:#20202080}
   .picker .icon{right:.22rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* The five destinations share the same header on both pages. */
+.plain-nav { display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; padding:1rem 0 }
+.plain-nav a { text-decoration:underline; text-underline-offset:3px }
+@media (min-width:941px) and (max-width:1190px) {
+  .bar { gap:clamp(14px,2.1vw,25px) }
+  nav { gap:1.75vw }
+  .actions { gap:1rem }
+}
+@media (min-width:941px) and (max-width:1010px) {
+  .bar { font-size:.9rem; gap:1.45vw }
+  nav { gap:1.35vw }
+  .brand b { font-size:1.52rem }
+  .actions { gap:.7rem }
+  .suggest { padding-inline:.68rem; font-size:.86rem }
+}
