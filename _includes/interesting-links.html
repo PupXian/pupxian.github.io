@@ -1,0 +1,25 @@
+{% comment %}
+  The same HTML supplies the dialog and the non-JavaScript page.
+  A link can appear in several groups without repeating its URL in the data.
+{% endcomment %}
+{% assign groups = '' | split: '' %}
+{% for entry in site.data.links %}
+  {% assign groups = groups | concat: entry.categories %}
+{% endfor %}
+{% assign groups = groups | uniq | sort_natural %}
+{% for group in groups %}
+  <h3 data-link-slug="{{ group | slugify | escape }}">{{ group | escape }}</h3>
+  <ul>
+    {% for entry in site.data.links %}
+      {% if entry.categories contains group %}
+        {% assign https = entry.url | slice: 0, 8 | downcase %}
+        {% assign http = entry.url | slice: 0, 7 | downcase %}
+        {% if https == 'https://' or http == 'http://' %}
+          <li><a href="{{ entry.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ entry.name | escape }}</a></li>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>No links yet.</p>
+{% endfor %}
