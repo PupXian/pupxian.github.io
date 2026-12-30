@@ -1,4 +1,4 @@
-/* Each topic is a real Jekyll page. Only search, bookmarks and the mobile shortcut require JS. */
+/* Each topic is a real Jekyll page. Filtering, search and bookmarks are optional enhancements. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -18,10 +18,12 @@
   };
   const traveling = current==='travel';
   const country=$('tr-country'), bar=$('tr-bar');
-  let activeKind='events';
+  const formats=$('tr-formats');
+  const options=Array.from(results.querySelectorAll('[data-format]'));
+  let activeKind='events', selectedFormat='all';
   const names = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames(['en'],{type:'region'}) : null;
   const fullName = code => code ? names?.of(code) || code : 'Multiple locations';
-  const modes = Array.from(results.querySelectorAll('[data-mode]'));
+  const modes = Array.from(document.querySelectorAll('#tr-bar [data-mode]'));
   const allHint = input.placeholder;
   const rows = Array.from(results.querySelectorAll('.oc-row'), row => {
     const id = row.dataset.id;
@@ -66,12 +68,23 @@
       country.add(new Option(fullName(code),code||'-'));
     }
     country.onchange = () => render();
+    const help=formats.querySelector('.tr-help');
+    const guide=$('tr-guide');
+    help.onclick=()=>{
+      guide.hidden=!guide.hidden;
+      help.setAttribute('aria-expanded',String(!guide.hidden));
+    };
+    for (const option of options) option.onclick=()=>{
+      selectedFormat=option.dataset.format;
+      render(true);
+    };
     for (const button of modes) button.onclick=()=>{
       activeKind=button.dataset.mode;
+      if (activeKind!=='events') selectedFormat='all';
       render(true);
     };
     results.querySelector('.tr-empty button').onclick=()=>{
-      input.value=''; country.value=''; render(); input.focus();
+      input.value=''; country.value=''; selectedFormat='all'; render(); input.focus();
     };
   }
   function render(keepMode=false) {
@@ -91,7 +104,7 @@
     $('shortcut').hidden = Boolean(input.value);
     $('saved-num').textContent = saved.size ? saved.size : '';
     savedButton.setAttribute('aria-pressed',String(savedOnly));
-    const counts = {events:0,clubs:0,stays:0};
+    const counts = {events:0,clubs:0};
     const exact = !!query && !localTravel && !rows.some(r => r.kind==='events' && r.name===query) && rows.some(r => r.name===query && (!savedOnly || saved.has(r.id)));
     let count=0;
     for (const {row,id,mark,text,name,local,kind,code} of rows) {
@@ -99,13 +112,15 @@
       const haystack=localTravel ? local : text;
       const compact=haystack.replace(/ /g,'');
       const match = (!localTravel || kind && (!country.value || (code||'-')===country.value)) &&
+        (!localTravel || kind!=='events' || selectedFormat==='all' || row.dataset.eventFormat===selectedFormat) &&
         (!savedOnly || saved.has(id)) && (!exact || name===query) &&
         words.every(word=>haystack.includes(word) || (word.length>=3 && compact.includes(word)));
       row.hidden = !match;
       if (match) { count++; if(kind) counts[kind]++; }
     }
     if (localTravel) {
-      if (!keepMode && !counts[activeKind] && count) activeKind=Object.keys(counts).find(k=>counts[k]);
+      if (!keepMode && selectedFormat==='all' && !counts[activeKind] && count) activeKind=Object.keys(counts).find(k=>counts[k]);
+      for (const option of options) option.setAttribute('aria-pressed',String(selectedFormat===option.dataset.format));
       for (const button of modes) {
         const key=button.dataset.mode;
         button.setAttribute('aria-pressed',String(activeKind===key));
@@ -114,13 +129,14 @@
       results.querySelector('.tr-empty').hidden=!!counts[activeKind];
       $('tr-status').textContent=counts[activeKind]+' matching '+activeKind;
     } else if (bar) results.querySelector('.tr-empty').hidden=true;
+    if (formats) formats.hidden=!localTravel || activeKind!=='events';
     for (const group of groups) {
       group.hidden = searching ? !group.querySelector('.oc-row:not([hidden])') : current!==group.dataset.topic;
       group.querySelector('.oc-tname').hidden = !searching;
       for (const section of group.querySelectorAll('.oc-sub')) {
         const kind=section.dataset.kind;
         section.hidden = !section.querySelector('.oc-row:not([hidden])') || (localTravel && !!kind && activeKind!==kind);
-        section.querySelector('h2').hidden = searching || (localTravel && (kind==='clubs' || kind==='events'));
+        section.querySelector('h2').hidden = searching || (localTravel && kind==='events');
       }
     }
     results.querySelector('.oc-result-head').hidden=!searching;

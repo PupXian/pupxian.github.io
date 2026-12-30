@@ -20,9 +20,38 @@
       "Some visuals flash or move quickly. Nothing plays on this page."
     ]
   },
+  "travel": {
+    "topic": "travel",
+    "title": "Travel & events",
+    "summary": "Events, clubs and bars",
+    "description": "Find gear nights, festivals and clubs by city or country.",
+    "keywords": "travel events reizen",
+    "search": "Event, club, city or country",
+    "filters": [
+      "Events",
+      "Clubs & bars"
+    ],
+    "tip": "Follow the links for dates, tickets, entry rules and dress codes.",
+    "eventFilters": {
+      "all": "All",
+      "social": "Social",
+      "both": "Social + NSFW",
+      "nsfw": "NSFW"
+    },
+    "labelTitle": "About labels",
+    "labelGuide": {
+      "social": "Meetups, contests or dancing without advertised adult play.",
+      "both": "Social activities alongside separate play areas, parties or sessions.",
+      "nsfw": "Adult play or nudity is a focus of the event or part of the shared space."
+    },
+    "labelNote": "These labels describe the events. Linked sites may contain adult material. Check the organiser’s rules for each edition.",
+    "browse": "Browse",
+    "country": "Country",
+    "allCountries": "All countries"
+  },
   "other": {
     "title": "Other content",
-    "description": "Guides, projects, device settings and places to go.",
+    "description": "Guides, projects, device settings, stays and groups.",
     "search": "Search all topics"
   },
   "updates": {
@@ -48,9 +77,15 @@
         ]
       },
       {
+        "title": "Travel & events",
+        "paragraphs": [
+          "Look up an event, club or bar by city or country. Use the event labels to narrow your search. Check the organiser’s site for dates, tickets and entry rules."
+        ]
+      },
+      {
         "title": "Other content",
         "paragraphs": [
-          "Search across all topics from the overview. Travel & events has its own search and country filter. The arrow pointing up and right marks an external link."
+          "Find guides, projects, device settings, stays and groups here. Search across topics from the overview. An arrow pointing up and right marks an external link."
         ]
       },
       {
@@ -62,7 +97,7 @@
       {
         "title": "Privacy",
         "paragraphs": [
-          "Filtering runs in your browser. Searches stay on this device. Saving a shop or link stores the address in this browser, visible to anyone using the same profile. Webshop list, Hypno and Other content each have their own Saved list. Select a filled bookmark to remove it. Hosting and external websites have their own privacy policies."
+          "Filtering runs in your browser. Searches stay on this device. Saving a shop or link stores the address in this browser, visible to anyone using the same profile. Travel & events and Other content share one Saved list. Webshop list and Hypno each have their own. Select a filled bookmark to remove it. Hosting and external websites have their own privacy policies."
         ]
       }
     ],

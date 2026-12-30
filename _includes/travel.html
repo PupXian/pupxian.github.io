@@ -1,16 +1,22 @@
 {% comment %}Evergreen directory. Programme dates stay with the organiser.{% endcomment %}
 {% if page.topic == 'travel' %}
-<div class="tr-bar" id="tr-bar" hidden>
-  <div class="tr-modes" role="group" aria-label="Travel categories">
-    {% assign modes = 'events clubs stays' | split: ' ' %}
-    {% for kind in modes %}
-      <button type="button" data-mode="{{ kind }}" aria-pressed="false">{{ t.filters[forloop.index0] | escape }}<small></small></button>
+<div id="tr-formats" class="tr-formats" hidden>
+  <h2 class="tr-title">{{ t.filters[0] | escape }}</h2>
+  <div class="tr-options" role="group" aria-label="Filter by event label">
+    {% for option in t.eventFilters %}
+      <button type="button" data-format="{{ option[0] | escape }}" aria-pressed="false">{{ option[1] | escape }}</button>
     {% endfor %}
   </div>
-  <label class="picker tr-country">
-    <select id="tr-country" aria-label="Filter by country"><option value="">All countries</option></select>
-    <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-  </label>
+  <button type="button" class="tr-help" aria-controls="tr-guide" aria-expanded="false" aria-label="{{ t.labelTitle | escape }}">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></svg>
+    <span>{{ t.labelTitle | escape }}</span>
+  </button>
+  <div id="tr-guide" hidden>
+    <dl>{% for point in t.labelGuide %}{% assign value = point[0] %}
+      <dt>{{ t.eventFilters[value] | escape }}</dt><dd>{{ point[1] | escape }}</dd>
+    {% endfor %}</dl>
+    <p>{{ t.labelNote | escape }}</p>
+  </div>
 </div>
 <div class="tr-empty" hidden><p>No matches in this selection.</p><button class="accent" type="button">Clear filters</button></div>
 <span id="tr-status" class="sr" role="status"></span>
@@ -21,7 +27,13 @@
     <h2>{{ t.filters[forloop.index0] | escape }}</h2>
     {% assign places = site.data[kind] | sort_natural: 'name' %}
     {% for place in places %}
-      <div class="oc-row tr-row" data-id="{{ place.url | escape }}" data-country="{{ place.country | escape }}" data-tags="{{ place.aliases | join: ' ' | escape }} {{ place.series | escape }} {{ kind }}">
+      {% assign format = '' %}
+      {% if kind == 'events' %}
+        {% if place.labels contains 'Social' and place.labels contains 'NSFW' %}{% assign format = 'both' %}
+        {% elsif place.labels contains 'Social' %}{% assign format = 'social' %}
+        {% elsif place.labels contains 'NSFW' %}{% assign format = 'nsfw' %}{% endif %}
+      {% endif %}
+      <div class="oc-row tr-row" data-id="{{ place.url | escape }}" data-country="{{ place.country | escape }}" data-tags="{{ place.aliases | join: ' ' | escape }} {{ place.series | escape }} {{ kind }}"{% if format != '' %} data-event-format="{{ format }}"{% endif %}>
         <a href="{{ place.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">
           <span class="tr-main">
             <span class="oc-name">{{ place.name | escape }}<svg class="icon" aria-hidden="true"><use href="#oc-ext"/></svg></span>
@@ -30,6 +42,7 @@
           <span class="tr-details">
             <span class="tr-location">{% if place.city %}{{ place.city | escape }}{% if place.country %}, {% endif %}{% endif %}{% if place.country %}{{ place.country | escape }}{% elsif place.city == nil %}Multiple locations{% endif %}</span>
             {% if place.series %}<span class="tr-series">{{ place.series | escape }}</span>{% endif %}
+            {% if format != '' %}<span class="tr-label">{{ t.eventFilters[format] | escape }}</span>{% endif %}
           </span>
         </a>
       </div>

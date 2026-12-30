@@ -55,18 +55,11 @@
     ]
   },
   {
-    "topic": "travel",
-    "title": "Travel & events",
-    "summary": "Events, clubs and places to stay",
-    "description": "Find events, clubs and places to stay.",
-    "keywords": "travel events reizen",
-    "search": "Event, club or city",
-    "filters": [
-      "Events",
-      "Clubs & bars",
-      "Stays & groups"
-    ],
-    "tip": "Follow the links for dates, tickets, entry rules and dress codes.",
+    "topic": "stays",
+    "title": "Stays & groups",
+    "summary": "Places to stay and local groups",
+    "description": "Find a place to stay or meet a local group.",
+    "keywords": "travel hotels accommodation groups directories reizen verblijf groepen",
     "sectionOrder": [
       "Places to stay",
       "Groups & events",

@@ -138,7 +138,7 @@
     "categories": [
       "BDSM Hotels"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Places to stay",
     "description": "A BDSM hotel in Germany.",
     "country": "DE"
@@ -149,7 +149,7 @@
     "categories": [
       "Club directories"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Group directories",
     "description": "Find European leather and gear associations by city and follow their local websites."
   },
@@ -322,7 +322,7 @@
     "categories": [
       "Masters & Slaves"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Groups & events",
     "description": "Find a local Masters And slaves Together chapter."
   },
@@ -460,7 +460,7 @@
     "categories": [
       "Club directories"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Group directories",
     "description": "Browse rubber groups worldwide by country and city, with links to local organisers."
   },
@@ -529,7 +529,7 @@
     "categories": [
       "Club directories"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Group directories",
     "description": "Search for local pup and handler groups, pet play socials and community organisations."
   },
@@ -588,7 +588,7 @@
     "categories": [
       "Community & Culture"
     ],
-    "topic": "travel",
+    "topic": "stays",
     "section": "Groups & events",
     "description": "Dutch event listings and local meetups.",
     "country": "NL"

@@ -1,6 +1,6 @@
 # PupXian
 
-[Webshop list](https://pupxian.github.io/) · [Hypno](https://pupxian.github.io/hypno/) · [Other content](https://pupxian.github.io/other-content/)
+[Webshop list](https://pupxian.github.io/) · [Hypno](https://pupxian.github.io/hypno/) · [Travel & events](https://pupxian.github.io/travel-events/) · [Other content](https://pupxian.github.io/other-content/)
 
 This community directory is for adults aged 18 and over. [Report a broken link](https://github.com/PupXian/pupxian.github.io/issues/new) or contact [PupXian on Telegram](https://t.me/pupxian).
 
@@ -8,22 +8,26 @@ This community directory is for adults aged 18 and over. [Report a broken link](
 
 Merge the unzipped files into the root of your existing PupXian repository in one commit. Include the hidden `.github` folder. Keep the existing `_data/shops.json`, fonts, images, flag styles and Pages workflows. This archive is an update for the existing site. The preview HTML runs separately and does not belong in the repository.
 
+## Navigation
+
+Travel & events has its own page at `/travel-events/` with Events and Clubs & bars. The old `/other-content/travel/` address redirects there. For hotels and group directories use [Other content → Stays & groups](https://pupxian.github.io/other-content/stays/). Travel & events and Other content share saved links.
+
 ## Where to edit
 
 | File | Content |
 | --- | --- |
 | [events.json](_data/events.json) | Events, recurring parties, festivals and organisers |
 | [clubs.json](_data/clubs.json) | Clubs and bars |
-| [links.json](_data/links.json) | Guides, checklists, tests, DIY links, manuals, travel resources, apps and communities |
+| [links.json](_data/links.json) | Guides, checklists, tests, DIY links, manuals, stays and groups, apps and communities |
 | [recipes.json](_data/recipes.json) | Expandable DIY recipes with author, original link, ingredients and steps |
 | [settings.json](_data/settings.json) | Personal device settings, shared with the legacy Edge-O-Matic page |
-| [topics.json](_data/topics.json) | Six topics, titles, introductions, keywords, section order and travel labels |
-| [pages.json](_data/pages.json) | Menu text, main banners, Hypno formats and notes, About, disclaimer, contacts |
+| [topics.json](_data/topics.json) | Six Other content topics, introductions, search terms and section order |
+| [pages.json](_data/pages.json) | Menu text, main banners, Travel & events filters and labels, Hypno formats and notes, About, disclaimer, contacts |
 | [history.json](_data/history.json) | Archived announcements from the original Markdown page |
 | [shops.json](_data/shops.json) | Webshops and country codes |
 | [hypno.json](_data/hypno.json) | Hypno links, formats and descriptions |
 
-Use a comma between entries in a JSON list. Add each URL just once across Other content. The build checks the files before publishing. Do not edit `_data/updates.json`, which the build generates.
+Use a comma between entries in a JSON list. Add each URL just once across Other content and Travel & events. The build checks the files before publishing. Do not edit `_data/updates.json`, which the build generates.
 
 ## Adding an event or club
 
@@ -36,12 +40,25 @@ Append an object like this one to the relevant list. Both lists are sorted by na
   "city": "Antwerp",
   "country": "BE",
   "description": "A social for local gear groups.",
+  "labels": ["Social"],
   "series": "Example network",
   "aliases": ["EG"]
 }
 ```
 
-Link directly to the organiser’s programme or venue. Dates live there. Use a two-letter code such as `NL`, `DE` or `GB`. Omit the country for a travelling series. The filters and counts update automatically. Use `series` to connect related events in search. To add a hotel or group locator, set `topic` to `travel` in `links.json`.
+Link directly to the organiser’s programme or venue. Dates live there. Use a two-letter code such as `NL`, `DE` or `GB`. Omit the country for a travelling series. The filters and counts update automatically. Use `series` to connect related events in search. To add a hotel or group locator, set `topic` to `stays` in `links.json`.
+
+### Event labels
+
+Set `labels` on each entry in `_data/events.json`. The three filters are separate. A combined event appears under **All** and **Social + NSFW**. An event without labels appears only under **All**.
+
+| JSON value | Programme |
+| --- | --- |
+| `["Social"]` | Meetups, contests or dancing without advertised adult play |
+| `["Social", "NSFW"]` | Social activities with a separate play space, party or session |
+| `["NSFW"]` | Adult play or nudity is a focus of the event or part of the shared space |
+
+Use the organiser’s programme to choose a label. Leave it out if in doubt. Event labels describe the activities. External sites may contain adult material. To edit the filter titles and explanation, see the `travel` entry in `_data/pages.json`.
 
 ## Adding a link or category
 
@@ -57,7 +74,7 @@ Keep `links.json`, `shops.json` and `hypno.json` in alphabetical order by name. 
 }
 ```
 
-Set `topic` to `guides`, `lists`, `diy`, `settings`, `travel` or `community`. An entry without a topic goes to Community & apps. The first category becomes the heading, unless you set `section`. Each new heading appears automatically without adding a menu item. To adjust display order use `sectionOrder` in `topics.json`. Change the order of the topic objects to rearrange the overview. Keep the existing topic identifiers because each has its own permanent page.
+Set `topic` to `guides`, `lists`, `diy`, `settings`, `stays` or `community`. An entry without a topic goes to Community & apps. The first category becomes the heading, unless you set `section`. Each new heading appears automatically without adding a menu item. To adjust display order use `sectionOrder` in `topics.json`. Change the order of the topic objects to rearrange the overview. Keep the existing topic identifiers because each has its own permanent page.
 
 A shop also needs `countries`. Use an empty array when the country is unknown. A Hypno entry can include `type` and `description`. New formats appear when assigned to an entry.
 

@@ -1,6 +1,7 @@
 {% assign topics = site.data.topics %}
+{% assign all_topics = topics | push: site.data.pages.travel %}
 {% assign recipes = site.data.recipes | sort_natural: 'name' %}
-{% if page.topic %}{% assign current_topic = topics | where: "topic", page.topic | first %}{% else %}{% assign current_topic = site.data.pages.other %}{% endif %}
+{% if page.topic %}{% assign current_topic = all_topics | where: "topic", page.topic | first %}{% else %}{% assign current_topic = site.data.pages.other %}{% endif %}
 {% assign search_hint = current_topic.search | default: site.data.pages.other.search %}
 {% assign hub = page.prefix | append: "other-content/" %}
 <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -10,12 +11,14 @@
   <symbol id="oc-lists" viewBox="0 0 32 32"><rect x="5" y="4" width="22" height="25" rx="3"/><path d="M16 12h6m-6 7h6"/><path stroke="var(--orange)" d="m9 11 1.5 1.5L13 9m-4 10 1.5 1.5L13 17"/></symbol>
   <symbol id="oc-diy" viewBox="0 0 32 32"><path d="m3 9 13-6.5L29 9v14l-13 6.5L3 23Z M3 9l13 6.5L29 9 M16 15.5v14"/><path stroke="var(--orange)" d="m10 5.5 12.9 6.6v6"/></symbol>
   <symbol id="oc-settings" viewBox="0 0 32 32"><path d="M3 7h5m6 0h15M3 16h15m6 0h5M3 25h8m6 0h12"/><circle cx="11" cy="7" r="3"/><circle stroke="var(--orange)" cx="21" cy="16" r="3"/><circle cx="14" cy="25" r="3"/></symbol>
-  <symbol id="oc-travel" viewBox="0 0 32 32"><path d="M26.5 13C26.5 21 16 29 16 29S5.5 21 5.5 13a10.5 10.5 0 0 1 21 0Z"/><circle stroke="var(--orange)" cx="16" cy="13" r="4"/></symbol>
+  <symbol id="oc-stays" viewBox="0 0 32 32"><path d="M26.5 13C26.5 21 16 29 16 29S5.5 21 5.5 13a10.5 10.5 0 0 1 21 0Z"/><circle stroke="var(--orange)" cx="16" cy="13" r="4"/></symbol>
   <symbol id="oc-community" viewBox="0 0 32 32"><path d="M17 20H9l-6 4V8q0-4 4-4h13q4 0 4 4v3"/><path d="M14 16a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v13l-5-3h-7a3 3 0 0 1-3-3Z" fill="white"/><path stroke="var(--orange)" d="M8 10h10m-10 4h3"/></symbol>
 </svg>
 <div class="hero">
-  <div class="wrap banner{% if page.topic %} oc-inner{% endif %}">
-    {% if page.topic %}
+  <div class="wrap banner{% if page.topic and page.topic != 'travel' %} oc-inner{% endif %}">
+    {% if page.topic == 'travel' %}
+      {% include travel-ticket.html %}
+    {% elsif page.topic %}
     <a class="oc-back" href="{{ hub }}"><svg class="icon" aria-hidden="true"><use href="#oc-arrow"/></svg>{{ site.data.pages.other.title | escape }}</a>
     {% else %}
     {% include other-folder.html %}
@@ -42,7 +45,9 @@
       {% endfor %}
     </div>
   {% endunless %}
-  {% if page.topic %}
+  {% if page.topic == 'travel' %}
+    {% include travel-controls.html %}
+  {% elsif page.topic %}
     <div class="oc-side" role="navigation" aria-label="Topics">
       <h2>Topics</h2>
       {% for t in topics %}
@@ -68,10 +73,13 @@
     </div>
     <p id="oc-empty" hidden></p>
     {% comment %}One group per topic. Search and Saved can show results across all topics without loading any remote data.{% endcomment %}
-    {% for t in topics %}
+    {% for t in all_topics %}
+    {% if t.topic == 'travel' %}{% assign target = page.prefix | append: 'travel-events/' %}{% else %}{% assign target = hub | append: t.topic | append: '/' %}{% endif %}
     <section class="oc-group" data-topic="{{ t.topic }}" data-keywords="{{ t.keywords | escape }}"{% unless t.topic == page.topic %} hidden{% endunless %}>
-      <h2 class="oc-tname" hidden><a href="{{ hub }}{{ t.topic }}/">{{ t.title | escape }} <svg class="icon" aria-hidden="true"><use href="#oc-arrow"/></svg></a></h2>
-      {% if t.topic == 'travel' %}{% include travel.html %}{% endif %}
+      <h2 class="oc-tname" hidden><a href="{{ target }}">{{ t.title | escape }} <svg class="icon" aria-hidden="true"><use href="#oc-arrow"/></svg></a></h2>
+      {% if t.topic == 'travel' %}
+      {% include travel.html %}
+      {% else %}
       {% if t.topic == 'settings' and site.data.settings.size > 0 %}{% include device.html %}{% endif %}
       {% assign sections = '' | split: '' %}
       {% for item in site.data.links %}
@@ -90,7 +98,7 @@
       {% if t.sectionOrder %}{% assign ordered_sections = t.sectionOrder | concat: sections | uniq %}{% endif %}
       {% for sub in ordered_sections %}
         {% unless sections contains sub %}{% continue %}{% endunless %}
-        <section class="oc-sub"{% if t.topic == "travel" %} data-kind="stays"{% endif %}>
+        <section class="oc-sub">
           <h2>{{ sub | escape }}</h2>
           {% if t.topic == 'diy' %}{% for recipe in recipes %}{% if recipe.section == sub %}
             {% include recipe.html %}
@@ -113,6 +121,7 @@
           {% endfor %}
         </section>
       {% endfor %}
+      {% endif %}
     </section>
     {% endfor %}
   </div>

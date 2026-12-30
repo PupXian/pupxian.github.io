@@ -68,6 +68,8 @@ def snapshot(raw, source):
         if directory:
             # Keep list-specific fields for comparisons only, never copy them to the feed.
             public = ("name", "url", "city", "country", "description")
+            if source == DIRECTORIES["events"]:
+                public += ("labels",)
             record = {field: row[field] for field in public if field in row}
             record["extra"] = {k: v for k, v in row.items() if k not in public}
             records[address] = record
@@ -104,6 +106,9 @@ def changes(before, after):
             details.append(f"Renamed from {a['name']}")
         if old != new:
             details.append("Updated website address")
+        if set(a.get("labels", [])) != set(b.get("labels", [])):
+            label = " + ".join(k for k in ("Social", "NSFW") if k in b.get("labels", []))
+            details.append(f"Event label set to {label}" if label else "Removed event label")
         for field, label in (("categories", "category"), ("countries", "country"), ("aliases", "alias")):
             left, right = set(a.get(field, [])), set(b.get(field, []))
             details.extend(f"Added {label} {s}" for s in sorted(right - left))

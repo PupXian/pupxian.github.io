@@ -128,26 +128,30 @@ function required(mixed $row, array $fields, string $where): void {
     }
 }
 $pages=dataFile('pages',false);
-foreach (['shops','hypno','other','updates','about'] as $name) {
-    $fields=in_array($name,['shops','hypno','other'],true)?['title','search','description']:['title'];
+foreach (['shops','hypno','travel','other','updates','about'] as $name) {
+    $fields=in_array($name,['shops','hypno','travel','other'],true)?['title','search','description']:['title'];
     required($pages->$name??null,$fields,"pages.json.$name");
 }
 labels($pages->hypno->formats??null,'pages.json.hypno.formats');
 labels($pages->hypno->notes??null,'pages.json.hypno.notes');
+$row='pages.json.travel';
+$t=$pages->travel;
+if (($t->topic??null)!=='travel') invalid($row,'Expected topic travel.');
+labels($t->filters??null,"$row.filters",true);
+if (count($t->filters)!==2) invalid($row,'Expected titles for events and clubs.');
+required($t,['browse','country','allCountries','labelTitle','labelNote'],$row);
+required($t->eventFilters??null,['all','social','both','nsfw'],"$row.eventFilters");
+required($t->labelGuide??null,['social','both','nsfw'],"$row.labelGuide");
 $topics=[];
 foreach (dataFile('topics') as $i=>$t) {
     $row="topics.json[$i]";
     required($t,['topic','title','description','summary'],$row);
-    if (!preg_match('/^[a-z0-9-]+$/D',$t->topic) || isset($topics[$t->topic]) ||
+    if ($t->topic==='travel' || !preg_match('/^[a-z0-9-]+$/D',$t->topic) || isset($topics[$t->topic]) ||
         !is_file(__DIR__.'/../../content-'.$t->topic.'.html')) invalid($row,'Unknown or duplicate topic.');
     if (isset($t->sectionOrder)) labels($t->sectionOrder,"$row.sectionOrder");
     $topics[$t->topic]=true;
-    if ($t->topic==='travel') {
-        labels($t->filters??null,"$row.filters",true);
-        if (count($t->filters)!==3) invalid($row,'Expected titles for events, clubs and stays.');
-    }
 }
-foreach (['travel','diy','settings','community'] as $name) {
+foreach (['stays','diy','settings','community'] as $name) {
     if (!isset($topics[$name])) invalid('topics.json',"Missing $name topic.");
 }
 $seen=[];
@@ -164,6 +168,10 @@ foreach (['links','events','clubs','recipes'] as $name) {
             if (isset($item->$key)) required($item,[$key],$row);
         }
         if (isset($item->aliases)) labels($item->aliases,"$row.aliases");
+        if ($name==='events' && property_exists($item,'labels')) {
+            labels($item->labels,"$row.labels");
+            if (array_diff($item->labels,['Social','NSFW'])) invalid("$row.labels",'Use Social, NSFW or both.');
+        }
         if (isset($item->country) && (!is_string($item->country) || !preg_match('/^[A-Z]{2}$/D',$item->country))) invalid($row,'Use two uppercase country letters or omit country.');
         if ($name==='recipes') {
             required($item,['author','description','section'],$row);

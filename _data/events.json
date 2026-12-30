@@ -4,13 +4,21 @@
     "url": "https://rubberweekend.es/en",
     "city": "Barcelona",
     "country": "ES",
-    "description": "Parties and meetups hosted by Rubber Spain, with the Rubber Spain Ambassador contest."
+    "description": "Parties and meetups hosted by Rubber Spain, with the Rubber Spain Ambassador contest.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Belgian Rubbermen",
     "url": "https://www.belgianrubbermen.be/",
     "country": "BE",
-    "description": "Rubber nights in Antwerp, pub crawls in Brussels and meetups at Pride."
+    "description": "Rubber nights in Antwerp, pub crawls in Brussels and meetups at Pride.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Caged",
@@ -18,14 +26,21 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A party for men interested in chastity and power exchange at Eagle Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "Cologne Fetish Pride",
     "url": "https://www.rheinfetisch.de/en-gb/cologne-fetish-pride",
     "city": "Cologne",
     "country": "DE",
-    "description": "Rheinfetisch’s annual gathering with parties, meetups and community events."
+    "description": "Rheinfetisch’s annual gathering with parties, meetups and community events.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Corner Time",
@@ -33,28 +48,43 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A themed party for adults of all genders at Eagle Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "Darklands",
     "url": "https://darklands.be/",
     "city": "Antwerp",
     "country": "BE",
-    "description": "Gear market, workshops, community contests and parties at Waagnatie."
+    "description": "Gear market, workshops, community contests and parties at Waagnatie.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Doggy Weekend Berlin",
     "url": "https://www.doggyweekendberlin.com/",
     "city": "Berlin",
     "country": "DE",
-    "description": "A pup weekend with workshops, a market, parties and a Sunday brunch."
+    "description": "A pup weekend with workshops, a market, parties and a Sunday brunch.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Doggy Weekend Manchester",
     "url": "https://www.doggyweekend.com/",
     "city": "Manchester",
     "country": "GB",
-    "description": "The UK edition of Doggy Weekend brings pups and friends together for socials."
+    "description": "The UK edition of Doggy Weekend brings pups and friends together for socials.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Dutch Puppy Contest",
@@ -63,6 +93,9 @@
     "description": "The official Mx Puppy NL contest, with news about candidates and titleholders.",
     "aliases": [
       "Mx Puppy NL"
+    ],
+    "labels": [
+      "Social"
     ]
   },
   {
@@ -70,35 +103,53 @@
     "url": "https://www.dutchrubbermen.nl/events/",
     "city": "Amsterdam",
     "country": "NL",
-    "description": "The group’s event calendar includes rubber socials at Bears Amsterdam."
+    "description": "The group’s event calendar includes rubber socials at Bears Amsterdam.",
+    "labels": [
+      "Social"
+    ]
   },
   {
     "name": "Easter Berlin",
     "url": "https://blf.de/easterberlin/",
     "city": "Berlin",
     "country": "DE",
-    "description": "Berlin Leder und Fetisch brings leather and gear events together in one Easter programme."
+    "description": "Berlin Leder und Fetisch brings leather and gear events together in one Easter programme.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "European Puppy & Handler Contest",
     "url": "https://epahc.eu/",
     "city": "Antwerp",
     "country": "BE",
-    "description": "Meet the European pup and handler titleholders and find the contest at Darklands."
-  },
-  {
-    "name": "Fetish Weekend London",
-    "url": "https://fetishweekendlondon.com/",
-    "city": "London",
-    "country": "GB",
-    "description": "A London weekend with workshops, nightlife and a fetish market."
+    "description": "Meet the European pup and handler titleholders and find the contest at Darklands.",
+    "labels": [
+      "Social"
+    ]
   },
   {
     "name": "Fetish Week London",
     "url": "https://fetishweek.com/",
     "city": "London",
     "country": "GB",
-    "description": "Recon’s week of gear parties and socials at Electrowerkz and around London."
+    "description": "Recon’s week of gear parties and socials at Electrowerkz and around London.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Fetish Weekend London",
+    "url": "https://fetishweekendlondon.com/",
+    "city": "London",
+    "country": "GB",
+    "description": "A London weekend with workshops, nightlife and a fetish market.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Folsom Europe",
@@ -108,6 +159,10 @@
     "description": "A street fair in Schöneberg with community stands, social events and club nights.",
     "aliases": [
       "Folsom Berlin"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
     ]
   },
   {
@@ -118,6 +173,9 @@
     "description": "A leather and kink street fair with performers, vendors and community groups.",
     "aliases": [
       "Folsom USA"
+    ],
+    "labels": [
+      "NSFW"
     ]
   },
   {
@@ -126,7 +184,26 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A men’s party hosted at Dirty Dicks Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Gear Factory",
+    "url": "https://linktr.ee/gearfactory_",
+    "city": "Venlo",
+    "country": "NL",
+    "description": "A queer gear night at Grenswerk. For a quieter afternoon, the same organisers host Gear Factory Social at the café.",
+    "aliases": [
+      "GearFactory",
+      "GearWorks",
+      "Gear Works",
+      "COC Limburg"
+    ],
+    "labels": [
+      "Social"
+    ]
   },
   {
     "name": "Gear’n’Dance",
@@ -138,6 +215,9 @@
       "Gear & Dance",
       "Gear and Dance",
       "GnD"
+    ],
+    "labels": [
+      "Social"
     ]
   },
   {
@@ -145,7 +225,11 @@
     "url": "https://german-rubberweekend.de/",
     "city": "Berlin",
     "country": "DE",
-    "description": "Berlin weekend for the rubber community, with socials and club events."
+    "description": "Berlin weekend for the rubber community, with socials and club events.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Harsh",
@@ -153,12 +237,19 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A men’s BDSM event for experienced guests with a strict dress code and protocol.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "in GEAR",
     "url": "https://in-gear.de/en/",
-    "description": "A searchable fetish calendar covering German cities and other European destinations."
+    "description": "A searchable fetish calendar covering German cities and other European destinations.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "International Mr. Leather",
@@ -169,6 +260,10 @@
     "aliases": [
       "IML",
       "IMLBB"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
     ]
   },
   {
@@ -176,14 +271,22 @@
     "url": "https://www.lademence.com/",
     "city": "Brussels",
     "country": "BE",
-    "description": "A Brussels dance party series with special editions throughout the year."
+    "description": "A Brussels dance party series with special editions throughout the year.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Leather & Fetish Pride Netherlands",
     "url": "https://www.leatherpride.nl/",
     "city": "Amsterdam",
     "country": "NL",
-    "description": "A weekend of leather and rubber events, title contests and parties around Amsterdam."
+    "description": "A weekend of leather and rubber events, title contests and parties around Amsterdam.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Manchester Rubber Weekend",
@@ -193,6 +296,10 @@
     "description": "Rubber socials and parties in Manchester’s Gay Village.",
     "aliases": [
       "MRW"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
     ]
   },
   {
@@ -203,19 +310,31 @@
     "description": "Centaur MC’s leather weekend with a market, contests and dances.",
     "aliases": [
       "MAL"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
     ]
   },
   {
     "name": "Ministry of Gear (MoG)",
     "url": "https://mogevents.com/",
-    "description": "A travelling series of gear parties in Europe and North America."
+    "description": "A travelling series of gear parties in Europe and North America.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "MLC Starkbierfest",
     "url": "https://www.mlc-munich.de/web/en/starkbierfest/",
     "city": "Munich",
     "country": "DE",
-    "description": "The Münchner Löwen Club brings its leather and fetish community together for strong beer season."
+    "description": "The Münchner Löwen Club brings its leather and fetish community together for strong beer season.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "MoG Soundwaves",
@@ -223,7 +342,11 @@
     "city": "Hamburg",
     "country": "DE",
     "description": "Ministry of Gear takes the party aboard a ship with a full-coverage gear dress code.",
-    "series": "Ministry of Gear"
+    "series": "Ministry of Gear",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Need2Obey",
@@ -231,21 +354,22 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A gathering at Eagle Amsterdam devoted to hypnosis and power exchange.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Prague Fetish Weekend",
     "url": "https://fetishweekend.cz/",
     "city": "Prague",
     "country": "CZ",
-    "description": "A city-centre festival with a fetish market and parties."
-  },
-  {
-    "name": "Puppylicious",
-    "url": "https://puppylicious.de/",
-    "city": "Cologne",
-    "country": "DE",
-    "description": "A dance party for pups, handlers and friends in Cologne."
+    "description": "A city-centre festival with a fetish market and parties.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Puppy Unleashed",
@@ -253,7 +377,38 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A men’s pup party at Eagle Amsterdam for pups, handlers and visitors.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Puppylicious",
+    "url": "https://puppylicious.de/",
+    "city": "Cologne",
+    "country": "DE",
+    "description": "A dance party for pups, handlers and friends in Cologne.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "PuppyPark",
+    "url": "https://www.puppypark.de/",
+    "city": "Mannheim",
+    "country": "DE",
+    "description": "A pup party for all genders with a ball pit, dance floor and a separate cruising area downstairs at JAILS.",
+    "aliases": [
+      "Puppy Park",
+      "MS Connexion Complex",
+      "Pup play"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Ready-2-Play",
@@ -261,7 +416,10 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A men’s BDSM party for newcomers and experienced guests at Eagle Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "Ready2Kink",
@@ -271,6 +429,10 @@
     "description": "All Ready2Kink parties in one place, including Ready-2-Play, Puppy Unleashed and Sneaky.",
     "aliases": [
       "Ready 2 Kink"
+    ],
+    "labels": [
+      "Social",
+      "NSFW"
     ]
   },
   {
@@ -278,7 +440,11 @@
     "url": "https://rubweek.fr/en/",
     "city": "Paris",
     "country": "FR",
-    "description": "French RubberMen’s long weekend of rubber events and community meetups."
+    "description": "French RubberMen’s long weekend of rubber events and community meetups.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
   },
   {
     "name": "Sneaky",
@@ -286,7 +452,10 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A sportswear party at Eagle Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "The Meantime",
@@ -294,21 +463,45 @@
     "city": "Amsterdam",
     "country": "NL",
     "description": "A BDSM party where newcomers and experienced guests meet at Eagle Amsterdam.",
-    "series": "Ready2Kink"
+    "series": "Ready2Kink",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "Up Your Alley",
     "url": "https://www.folsomstreet.org/up-your-alley",
     "city": "San Francisco",
     "country": "US",
-    "description": "The smaller street fair on Dore Alley from the organisers of Folsom Street Fair."
+    "description": "The smaller street fair on Dore Alley from the organisers of Folsom Street Fair.",
+    "labels": [
+      "NSFW"
+    ]
   },
   {
     "name": "VSSM Bark & Play",
     "url": "https://barkandplay.nl/",
     "city": "Nijmegen",
     "country": "NL",
-    "description": "A regular meetup for pups, handlers and anyone curious about pup play."
+    "description": "A regular meetup for pups, handlers and anyone curious about pup play.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
+    "name": "Woof & Wander",
+    "url": "https://woof-wander.nl/index.php?lng=en",
+    "city": "Maastricht",
+    "country": "NL",
+    "description": "An afternoon at Café Rosé for pups, handlers and anyone curious about pet play.",
+    "aliases": [
+      "Woof and Wander",
+      "Woof Wander",
+      "COC Limburg"
+    ],
+    "labels": [
+      "Social"
+    ]
   },
   {
     "name": "XGEAR",
@@ -318,6 +511,9 @@
     "description": "Gear and pup parties for all genders at Motorworld Zeche Ewald.",
     "aliases": [
       "X Gear"
+    ],
+    "labels": [
+      "Social"
     ]
   }
 ]

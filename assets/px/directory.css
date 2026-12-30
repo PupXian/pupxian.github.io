@@ -268,15 +268,29 @@ dialog::backdrop{background:#20202080}
 /* The five destinations share the same header on both pages. */
 .plain-nav { display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; padding:1rem 0 }
 .plain-nav a { text-decoration:underline; text-underline-offset:3px }
-@media (min-width:941px) and (max-width:1190px) {
-  .bar { gap:clamp(14px,2.1vw,25px) }
-  nav { gap:1.75vw }
-  .actions { gap:1rem }
+/* Keep all six primary links on one line. */
+@media(min-width:941px){
+ .bar{gap:clamp(16px,3.8vw,65px)}
+ nav{gap:clamp(14px,2.1vw,34px)}
 }
-@media (min-width:941px) and (max-width:1010px) {
-  .bar { font-size:.9rem; gap:1.45vw }
-  nav { gap:1.35vw }
-  .brand b { font-size:1.52rem }
-  .actions { gap:.7rem }
-  .suggest { padding-inline:.68rem; font-size:.86rem }
+@media(min-width:941px) and (max-width:1220px){
+ .bar{gap:2.1vw;font-size:.945rem}
+ nav{gap:1.68vw}
+ .actions{gap:1rem}
+ .suggest{padding-inline:.8rem}
+}
+@media(min-width:941px) and (max-width:1110px){
+ .bar{font-size:.905rem;gap:1.5vw}
+ .brand b{font-size:1.53rem}
+ nav{gap:1.36vw}
+ .actions{gap:.8rem}
+ .suggest{padding-inline:.65rem;font-size:.86rem}
+}
+@media(min-width:941px) and (max-width:1040px){
+ .suggest{width:40px;height:40px;padding:0;overflow:hidden;font-size:0;gap:0}
+ .suggest .icon{width:1.25rem;height:1.25rem}
+}
+@media(max-width:940px){
+ .ready nav.open.enhanced{max-height:calc(100dvh - 65px);overflow-y:auto}
+ nav a[aria-current]{color:var(--accent)}
 }

@@ -1,5 +1,7 @@
 {% assign prefix = page.prefix | default: '' %}{% if page.hypno %}{% assign prefix = '../' %}{% endif %}
-{% if page.topic %}
+{% if page.topic == 'travel' %}
+  {% assign page_info = site.data.pages.travel %}
+{% elsif page.topic %}
   {% assign page_info = site.data.topics | where: "topic", page.topic | first %}
 {% elsif page.content_page %}
   {% assign page_info = site.data.pages.other %}
@@ -20,19 +22,19 @@
   <meta name="description" content="{{ page_info.description | escape }}">
   <link rel="icon" href="{{ prefix }}assets/px/mark.svg">
   <link rel="preload" href="{{ prefix }}assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=13">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=18">
   {% if page.hypno %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=14">
   <script defer src="{{ prefix }}assets/px/hypno.js?v=13"></script>
   {% elsif page.content_page %}
-  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=16">
-  <script defer src="{{ prefix }}assets/px/other.js?v=16"></script>
+  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=18">
+  <script defer src="{{ prefix }}assets/px/other.js?v=18"></script>
   {% else %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
   {% endif %}
   <script defer src="{{ prefix }}assets/px/directory.js?v=16"></script>
 </head>
-<body{% if page.hypno %} class="hypno"{% elsif page.content_page %} class="content-page"{% endif %}>
+<body{% if page.hypno %} class="hypno"{% elsif page.content_page %} class="content-page{% if page.topic == 'travel' %} travel-page{% endif %}"{% endif %}>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
     <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 4.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1V21l-7-4.5L5 21Z"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
@@ -51,19 +53,20 @@
       <nav class="enhanced" id="nav" aria-label="Main">
         <a href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" id="home-link"{% unless page.hypno or page.content_page %} aria-current="page"{% endunless %}>{{ site.data.pages.shops.title | escape }}</a>
         <a id="hypno-link" href="{% if page.hypno %}./{% else %}{{ prefix }}hypno/{% endif %}"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
-        <a id="content-link" href="{{ prefix }}other-content/"{% if page.content_page %} aria-current="page"{% endif %}>{{ site.data.pages.other.title | escape }}</a>
+        <a id="travel-link" href="{{ prefix }}travel-events/"{% if page.topic == 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.travel.title | escape }}</a>
+        <a id="content-link" href="{{ prefix }}other-content/"{% if page.content_page and page.topic != 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.other.title | escape }}</a>
         <a href="#updates">{{ site.data.pages.updates.title | escape }}</a>
         <a href="#about">{{ site.data.pages.about.title | escape }}</a>
         <a href="#contribute" class="mobile-only">{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
       </nav>
       <div class="actions enhanced">
         <button type="button" class="saved-btn" id="saved" aria-pressed="false"><svg class="icon"><use href="#i-bookmark"/></svg> Saved<span id="saved-num"></span></button>
-        <a class="suggest" href="#contribute"><svg class="icon"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
+        <a class="suggest" href="#contribute" title="{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}"><svg class="icon"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
         <button type="button" id="menu" class="mobile-only" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#i-menu"/></svg></button>
       </div>
     </div>
   </header>
-  <noscript><div class="wrap plain-nav"><a href="{{ prefix }}./">{{ site.data.pages.shops.title | escape }}</a><a href="{{ prefix }}hypno/">{{ site.data.pages.hypno.title | escape }}</a><a href="{{ prefix }}other-content/">{{ site.data.pages.other.title | escape }}</a><a href="#shop-updates">{{ site.data.pages.updates.title | escape }}</a><a href="#editorial">{{ site.data.pages.about.title | escape }}</a></div></noscript>
+  <noscript><div class="wrap plain-nav"><a href="{{ prefix }}./">{{ site.data.pages.shops.title | escape }}</a><a href="{{ prefix }}hypno/">{{ site.data.pages.hypno.title | escape }}</a><a href="{{ prefix }}travel-events/">{{ site.data.pages.travel.title | escape }}</a><a href="{{ prefix }}other-content/">{{ site.data.pages.other.title | escape }}</a><a href="#shop-updates">{{ site.data.pages.updates.title | escape }}</a><a href="#editorial">{{ site.data.pages.about.title | escape }}</a></div></noscript>
   <main>
     {{ content }}
     <article id="source" class="wrap">
