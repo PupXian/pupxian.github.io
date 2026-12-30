@@ -50,7 +50,7 @@
   .h-filter { flex-direction:row; gap:1rem; flex-wrap:wrap; border-bottom:1px solid var(--line); margin-bottom:1.55rem }
   #format-title { display:none }
   .h-filter .cat,.h-filter [data-format=""] { width:auto; margin:0; padding:1.05rem 0 .95rem; gap:.4rem; border-bottom:2px solid transparent; font-size:.903rem }
-  .h-filter .cat[aria-pressed=true]{ border-bottom-color:var(--orange) }
+  .h-filter .cat[aria-pressed=true]{ border-bottom-color:#96e807 }
   .h-filter .cat span::before,.h-filter .cat svg { display:none!important }
   .h-item a {grid-template-columns:minmax(0,1fr) 128px}
   .h-item {gap:.6rem}

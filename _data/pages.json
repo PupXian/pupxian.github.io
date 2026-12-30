@@ -59,11 +59,11 @@
   },
   "about": {
     "title": "About",
-    "heading": "About PupXian",
+    "heading": "About Pup Xian",
     "intro": "This page is created to help newcomers to the hobby by providing a curated list of webshops, as these may not always be easily discoverable through search engines. This is a community-driven effort aimed at benefiting everyone interested in the hobby.",
     "sections": [
       {
-        "title": "Using PupXian",
+        "title": "Using Pup Xian",
         "paragraphs": [
           "Categories show what a shop specializes in. General is for shops with a wide range.",
           "Search also finds shops that carry a product outside their main specialties. Try “pup play US” or “latex NL”. Clear the category filter to search all shops.",
@@ -107,7 +107,7 @@
     }
   },
   "contribute": {
-    "title": "Help improve PupXian",
+    "title": "Help improve Pup Xian",
     "shops": "Know a shop we missed? Share its name, website, category and country if known.",
     "other": "Suggest a link, venue or event with a name, website and topic. For travel listings, include the city and country if known.",
     "report": "To report a broken link, include its name and what went wrong.",
@@ -122,5 +122,43 @@
       }
     ],
     "notice": "GitHub issues are public. Keep personal information out of your report."
-  }
+  },
+  "brand": "Pup Xian",
+  "socials": [
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/pupxian/"
+    },
+    {
+      "name": "Twitter",
+      "icon": "x",
+      "url": "https://x.com/XianPup"
+    },
+    {
+      "name": "Bluesky",
+      "icon": "bluesky",
+      "url": "https://bsky.app/profile/pupxian.bsky.social"
+    },
+    {
+      "name": "Telegram",
+      "icon": "telegram",
+      "url": "https://t.me/pupxian"
+    },
+    {
+      "name": "Bump",
+      "icon": "bump",
+      "url": "https://bump.app/p/pRIuRwJQoA2mR"
+    },
+    {
+      "name": "NGL",
+      "icon": "ngl",
+      "url": "https://ngl.link/pupxian"
+    },
+    {
+      "name": "Linktree",
+      "icon": "linktree",
+      "url": "https://linktr.ee/pupxian"
+    }
+  ]
 }

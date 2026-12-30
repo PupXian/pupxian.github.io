@@ -18,16 +18,16 @@
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f7f6f2">
-  <title>PupXian — {{ page_info.title | escape }}</title>
+  <title>{{ site.data.pages.brand | escape }} — {{ page_info.title | escape }}</title>
   <meta name="description" content="{{ page_info.description | escape }}">
-  <link rel="icon" href="{{ prefix }}assets/px/mark.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23191a18'/%3E%3Cpath d='M6 4h12v16l-6-4-6 4Z' fill='%23b0ff2c'/%3E%3C/svg%3E">
   <link rel="preload" href="{{ prefix }}assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=18">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=22">
   {% if page.hypno %}
-  <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=14">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=21">
   <script defer src="{{ prefix }}assets/px/hypno.js?v=13"></script>
   {% elsif page.content_page %}
-  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=18">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=20">
   <script defer src="{{ prefix }}assets/px/other.js?v=18"></script>
   {% else %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
@@ -49,7 +49,7 @@
   </svg>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" aria-label="PupXian home"><img width="38" height="38" src="{{ prefix }}assets/px/mark.svg" alt=""><b>PupXian</b></a>
+      <a class="brand" href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" aria-label="{{ site.data.pages.brand | escape }} home"><b>{{ site.data.pages.brand | escape }}</b></a>
       <nav class="enhanced" id="nav" aria-label="Main">
         <a href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" id="home-link"{% unless page.hypno or page.content_page %} aria-current="page"{% endunless %}>{{ site.data.pages.shops.title | escape }}</a>
         <a id="hypno-link" href="{% if page.hypno %}./{% else %}{{ prefix }}hypno/{% endif %}"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
@@ -100,11 +100,46 @@
       {% endunless %}
     </article>
   </main>
-  <footer class="wrap enhanced">
-    <span>PupXian &nbsp;·&nbsp; Adults only (18+)</span>
-    <a href="#contribute">Suggest a link or report a problem</a>
-    <a href="#disclaimer">Disclaimer &amp; privacy</a>
-    <button id="top" type="button">Back to top</button>
+  <footer class="wrap">
+    <div class="foot-main">
+      <div class="foot-brand">
+        <b>{{ site.data.pages.brand | escape }}</b>
+      </div>
+      <ul class="socials" aria-label="Pup Xian on social media">
+        {% for social in site.data.pages.socials %}
+        {% assign scheme = social.url | slice: 0, 8 | downcase %}
+        {% if scheme == 'https://' %}
+        <li><a href="{{ social.url | escape }}" target="_blank" rel="noopener noreferrer me" aria-label="{{ social.name | escape }} — {{ site.data.pages.brand | escape }}">
+          {% case social.icon %}
+          {% when 'instagram' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          {% when 'x' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg>
+          {% when 'bluesky' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3 3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3 61.6-9.4 37.5-1.7 21.6 5.5 3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7 3.3-.5 6.6-.9 10-1.4-3.3 .5-6.6 1-10 1.4-93.9 14-177.3 48.2-67.9 169.9 120.3 124.6 164.8-26.7 187.7-103.4 22.9 76.7 49.2 222.5 185.6 103.4 102.4-103.4 28.1-156-65.8-169.9-3.3-.4-6.7-.8-10-1.3 3.4 .4 6.7 .9 10 1.3 64.1 7.1 133.6-15.1 153.2-80.7 5.9-19.9 15-138.9 15-155.5s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8-66.1 46.6-137.1 141.1-163.2 191.8z"/></svg>
+          {% when 'telegram' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M256 8a248 248 0 1 0 0 496 248 248 0 1 0 0-496zM371 176.7c-3.7 39.2-19.9 134.4-28.1 178.3-3.5 18.6-10.3 24.8-16.9 25.4-14.4 1.3-25.3-9.5-39.3-18.7-21.8-14.3-34.2-23.2-55.3-37.2-24.5-16.1-8.6-25 5.3-39.5 3.7-3.8 67.1-61.5 68.3-66.7 .2-.7 .3-3.1-1.2-4.4s-3.6-.8-5.1-.5c-2.2 .5-37.1 23.5-104.6 69.1-9.9 6.8-18.9 10.1-26.9 9.9-8.9-.2-25.9-5-38.6-9.1-15.5-5-27.9-7.7-26.8-16.3 .6-4.5 6.7-9 18.4-13.7 72.3-31.5 120.5-52.3 144.6-62.3 68.9-28.6 83.2-33.6 92.5-33.8 2.1 0 6.6 .5 9.6 2.9 2 1.7 3.2 4.1 3.5 6.7 .5 3.2 .6 6.5 .4 9.8z"/></svg>
+          {% when 'bump' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
+          {% when 'ngl' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M0 352L0 128C0 75 43 32 96 32l320 0c53 0 96 43 96 96l0 224c0 53-43 96-96 96l-120 0c-5.2 0-10.2 1.7-14.4 4.8L166.4 539.2c-4.2 3.1-9.2 4.8-14.4 4.8-13.3 0-24-10.7-24-24l0-72-32 0c-53 0-96-43-96-96z"/></svg>
+          {% when 'linktree' %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M16 173.4l125.8 0-89.4-85.4 49.5-51 85.2 87.8 0-124.8 73.9 0 0 124.8 85.2-87.6 49.4 50.8-89.4 85.2 125.7 0 0 70.5-126.4 0 90 87.6-49.3 49.8-122.2-123-122.2 123-49.5-49.6 90-87.6-126.4 0 0-70.5zM186.9 344.8l73.9 0 0 167.2-73.9 0 0-167.2z"/></svg>
+          {% else %}
+            <svg aria-hidden="true" focusable="false" class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0-201.4 201.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3 448 192c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 96C35.8 96 0 131.8 0 176L0 432c0 44.2 35.8 80 80 80l256 0c44.2 0 80-35.8 80-80l0-80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 80c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l80 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 96z"/></svg>
+          {% endcase %}
+          <span>{{ social.name | escape }}</span>
+        </a></li>
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="foot-links">
+      <span>Adults only (18+)</span>
+      <a class="enhanced" href="#contribute">Suggest a link or report a problem</a>
+      <a class="enhanced" href="#disclaimer">Disclaimer &amp; privacy</a>
+      <button class="enhanced" id="top" type="button">Back to top <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="m5 11 7-7 7 7M12 5v15"/></svg></button>
+    </div>
   </footer>
   <dialog id="panel" aria-labelledby="panel-title">
     <div class="modal-head"><h2 id="panel-title"></h2><button type="button" aria-label="Close" id="close" autofocus><svg class="icon"><use href="#i-close"/></svg></button></div>

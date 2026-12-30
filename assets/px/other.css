@@ -1,6 +1,5 @@
 /* A six-topic index with the same type, colour and spacing as Webshop list and Hypno. */
 .content-page .banner {min-height:clamp(252px,20vw,286px);padding:2.4rem 0 2.6rem}
-.oc-folder {position:absolute;width:clamp(380px,37vw,535px);right:1%;bottom:-1%;z-index:-1;pointer-events:none}
 .oc-main {margin:1.75rem auto 3.8rem}
 .oc-index {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(42px,6.6vw,104px)}
 .oc-entry {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(14px,1.55vw,24px);padding:2.05rem 0;min-height:119px;border-bottom:1px solid var(--line)}
@@ -63,14 +62,12 @@ details[open] .oc-name svg {transform:rotate(180deg)}
   .oc-index {column-gap:4.5vw}
   .oc-entry p {font-size:.94rem}
   .oc-symbol {width:1.88rem;height:1.88rem}
-  .oc-folder {width:42vw;right:0}
 }
 @media(max-width:940px){
   .content-page .banner {padding:1.9rem 0 2.1rem;min-height:0}
   .oc-main:not([data-current=""]) {display:block;margin-top:1.55rem}
   .oc-side {display:none}
   .ready .oc-picker {display:flex;width:min(24rem,100%);margin-bottom:1.8rem}
-  .oc-folder {width:46vw;right:-2%}
   .oc-main {margin:1rem auto 2.5rem}
   .oc-entry {min-height:0;padding:1.6rem 0}
   .oc-entry h2 {font-size:1.27rem}
@@ -83,7 +80,6 @@ details[open] .oc-name svg {transform:rotate(180deg)}
   .oc-entry h2 {font-size:1.32rem}
   .content-page .oc-inner {display:flex;align-items:flex-start}
   .oc-inner .search {margin-top:1.2rem}
-  .oc-folder {width:min(31vw,158px);top:auto;bottom:calc(50px + 2.45rem);right:0;overflow:visible}
   .content-page .banner {padding:1.5rem 0}
   .oc-back {margin-bottom:1rem}
   .content-page #subtitle {max-width:63%;margin-top:.7rem;text-wrap:balance}
@@ -98,7 +94,6 @@ details[open] .oc-name svg {transform:rotate(180deg)}
   .content-page #subtitle {max-width:62%;margin-bottom:1.15rem}
   .oc-inner #headline {font-size:clamp(1.65rem,7.25vw,2.5rem)}
   .oc-inner #subtitle {max-width:100%;margin-bottom:0}
-  .oc-folder {right:-.45rem;bottom:calc(50px + 2.2rem)}
   .content-page .banner {padding:1.45rem 0 1.25rem}
   .oc-main {margin-top:.25rem}
   .oc-entry {gap:.84rem;padding:1.05rem 0}
@@ -113,13 +108,11 @@ details[open] .oc-name svg {transform:rotate(180deg)}
   .oc-note td,.oc-note th {padding:.43rem;font-size:.9rem}
 }
 @media(max-width:370px){
-  .oc-folder {width:27vw}
   .oc-entry {gap:.62rem}
   .oc-entry p {font-size:.86rem}
 }
 
 /* Travel & events */
-.tr-ticket{position:absolute;z-index:-1;pointer-events:none;width:min(37vw,423px);top:50%;right:3.2%;transform:translateY(-50%)}
 .travel-page #headline{font-size:clamp(3.35rem,5.48vw,4.7rem)}
 .travel-page .lead{white-space:nowrap}
 .travel-page #subtitle{text-wrap:balance}
@@ -146,20 +139,18 @@ details[open] .oc-name svg {transform:rotate(180deg)}
  .tr-modes{flex-direction:row;gap:1.7rem}
  .tr-modes button{position:relative;min-height:52px;padding-bottom:.7rem;gap:.4rem;white-space:nowrap}
  .tr-modes button[aria-pressed=true]{color:var(--text)}
- .tr-modes button[aria-pressed=true]::after{content:'';position:absolute;inset:auto 0 -1px;height:3px;background:var(--orange)}
+ .tr-modes button[aria-pressed=true]::after{content:'';position:absolute;inset:auto 0 -1px;height:3px;background:var(--indicator)}
  .tr-location-filter{border:0;margin:0 0 .68rem;padding:0}
  .tr-formats{grid-template-columns:1fr auto;gap:.5rem;padding:.7rem 0}
  .tr-formats .tr-help{margin-left:0}
 }
 @media(max-width:760px){
- .tr-ticket{width:min(30vw,185px);right:0;top:auto;bottom:calc(50px + 1.8rem);transform:none}
  .travel-page #headline{font-size:6.25vw}
  .tr-modes{gap:1.25rem}
  .tr-modes .icon{display:none}
 }
 @media(max-width:600px){
  .travel-page #headline{font-size:7.7vw}
- .tr-ticket{width:28vw;right:-2%;bottom:calc(50px + 2.25rem)}
  .travel-page .oc-main:not([data-current=""]){margin-top:1.1rem}
  .tr-modes{gap:1rem}
  .tr-modes button{font-size:.94rem;min-height:47px;padding:.18rem 0 .55rem;gap:.29rem}
@@ -178,7 +169,6 @@ details[open] .oc-name svg {transform:rotate(180deg)}
  .tr-modes{gap:.6rem}
  .tr-modes button{gap:.23rem;font-size:.855rem}
  .tr-country select{font-size:.8rem}
- .tr-ticket{width:26vw}
 }
 @media(max-width:357px){
  .tr-modes small{display:none}
@@ -197,7 +187,7 @@ details[open] .oc-name svg {transform:rotate(180deg)}
 .oc-filtering .oc-group[data-topic="travel"]>.oc-sub:not([hidden])~.oc-sub:not([hidden]){margin-top:0}
 .oc-group[data-topic="travel"]>.oc-sub>h2{font-size:1.44rem;letter-spacing:-.036em;padding-bottom:.9rem}
 .oc-byline{display:block;color:var(--accent);font-weight:600;margin-top:.48rem;font-size:.92rem}
-.oc-caution{padding:.25rem 0 .25rem .95rem;border-left:3px solid var(--orange);line-height:1.48;font-size:.96rem}
+.oc-caution{padding:.25rem 0 .25rem .95rem;border-left:3px solid var(--pink);line-height:1.48;font-size:.96rem}
 .oc-recipe ol{margin:1rem 0;padding-left:1.35rem}
 .oc-recipe li{padding:.2rem 0 .3rem .28rem}
 .oc-recipe li::marker{font-weight:650}
@@ -224,7 +214,7 @@ details[open] .oc-name svg {transform:rotate(180deg)}
 .tr-options {display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
 .tr-options button {font-size:.902rem;font-weight:600;min-height:36px;padding:0 .88rem;border-radius:6px;white-space:nowrap;color:var(--secondary)}
 .tr-options button:hover {background:var(--soft);color:var(--text)}
-.tr-options button[aria-pressed=true] {background:var(--text);color:white}
+.tr-options button[aria-pressed=true] {background:var(--lime);color:var(--text)}
 .tr-help {gap:.36rem;font-size:.88rem;color:var(--secondary);min-width:36px;min-height:36px}
 .tr-help .icon {width:1.13rem;height:1.13rem;stroke-width:1.8}
 .tr-help[aria-expanded=true] {color:var(--accent)}
