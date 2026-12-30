@@ -9,13 +9,13 @@ layout: null
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f7f6f2">
-  <title>PupXian — Kink &amp; Gear Directory</title>
-  <meta name="description" content="An independent, community-curated directory of kink and gear shops for adults. Search by shop, category or country.">
+  <title>PupXian — Webshop list</title>
+  <meta name="description" content="A community-curated list of kink and gear shops for adults. Search by shop, category or country.">
   <link rel="icon" href="assets/px/mark.svg">
   <link rel="preload" href="assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/px/directory.css">
-  <link rel="stylesheet" href="assets/px/flags.css">
-  <script defer src="assets/px/directory.js?v=3"></script>
+  <link rel="stylesheet" href="assets/px/directory.css?v=5">
+  <link rel="stylesheet" href="assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
+  <script defer src="assets/px/directory.js?v=5"></script>
 </head>
 <body>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -34,8 +34,8 @@ layout: null
     <div class="wrap bar">
       <a class="brand" href="#home" aria-label="PupXian home"><img width="38" height="38" src="assets/px/mark.svg" alt=""><b>PupXian</b></a>
       <nav class="enhanced" id="nav" aria-label="Main">
-        <a href="#home" id="home-link" aria-current="page">Directory</a>
-        <a href="#resources">Resources</a>
+        <a href="#home" id="home-link" aria-current="page">Webshop list</a>
+        <a href="#resources">Interesting links</a>
         <a href="#updates">Updates</a>
         <a href="#about">About</a>
         <a href="#contribute" class="mobile-only">Suggest a shop</a>
@@ -52,10 +52,10 @@ layout: null
       <div class="wrap banner">
         <img class="tag" src="assets/px/tag.webp" width="1672" height="760" alt="" fetchpriority="high">
         <div class="lead">
-          <h1 id="headline">Gear directory</h1>
+          <h1 id="headline">Webshop list</h1>
           <a class="age" href="#disclaimer" aria-label="Adults only. Read disclaimer">18+</a>
         </div>
-        <p id="subtitle">An independent directory of kink shops for adults.</p>
+        <p id="subtitle">An independent list of kink shops for adults.</p>
         <form class="search enhanced" role="search" autocomplete="off">
           <label for="q" class="sr">Search shops, categories or countries</label>
           <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
@@ -88,17 +88,27 @@ layout: null
         <div id="saved-info" hidden>Saved in this browser only. <button class="accent" id="clear-saved" type="button">Clear saved shops</button></div>
         <div id="columns" class="columns" aria-hidden="true"><span>Shop</span><span>Category</span><span>Country</span></div>
         <div id="shops" class="list"></div>
-        <div class="empty" id="empty" hidden><h3></h3><p></p><button class="solid" type="button">Browse all shops</button> <a href="#resources">Browse resources</a></div>
+        <div class="empty" id="empty" hidden><h3></h3><p></p><button class="solid" type="button">Browse all shops</button> <a href="#resources">Interesting links</a></div>
         <button type="button" id="more" hidden>Show more shops</button>
       </section>
     </div>
     <!-- Jekyll embeds the data once for local search. Escape it as HTML text. -->
     <div hidden id="shop-data">{{ site.data.shops | jsonify | escape }}</div>
     <article id="source" class="wrap">
+      {% if site.data.updates.size > 0 %}
+      <section id="shop-updates">
+        <h2>Latest updates</h2>
+        <div id="automatic-updates">{% include shop-updates.html %}</div>
+      </section>
+      {% endif %}
       <div id="editorial">
         {% capture editorial %}{% include_relative README.md %}{% endcapture %}
-        {{ editorial | markdownify | replace: 'id="chastity"', 'id="chastity-1"' }}
+        {{ editorial | markdownify }}
       </div>
+      <section id="resources">
+        <h2>Interesting links</h2>
+        <div id="resource-groups">{% include interesting-links.html %}</div>
+      </section>
       <!-- Standard links for browsers without the interactive directory. -->
       <section id="kink--gear-shops">
         <h2>All shops</h2>

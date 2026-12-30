@@ -4,44 +4,19 @@ This page is created to help newcomers to the hobby by providing a curated list 
 
 You must be 18 years of age or older to use this website. By using this website, you represent and warrant that you are 18 years of age or older. We do not have any control over these external websites and we do not assume responsibility or liability for the accuracy, content, privacy policies, or practices of any third-party webshops. Any actions you take upon the information provided on this website is strictly at your own risk. We are not liable for any losses or damages in connection with the use of our website or the websites we link to. It is your responsibility to verify any information before relying on it and to exercise your own judgement about whether or not to engage in transactions with any third-party webshops. We have no affiliations, sponsorships, partnerships, or any other kind of relationship with the webshops listed on this website.
 
-## Shop directory
+## Webshop list and interesting links
 
-[Browse the directory](https://pupxian.github.io/) or [view the shop data](https://github.com/PupXian/pupxian.github.io/blob/main/_data/shops.json).
-To add a shop, edit `_data/shops.json` and keep the entries in alphabetical order. List each URL once, with all its categories.
-Use an empty list for countries when the location is unknown.
+Browse the [webshop list](https://pupxian.github.io/) or open [interesting links](https://pupxian.github.io/#resources).
 
-With special thanks to additional sources:
+- Edit [shops.json](_data/shops.json) for webshops. Include `countries` and use `[]` when the location is unknown.
+- Edit [links.json](_data/links.json) for resources. Each entry needs `name`, `url` and `categories`.
+
+Keep each file in alphabetical order by name. Use each URL once per file. A new category appears as soon as you assign it to an entry. Each list has its own categories.
+
+With thanks to the following source
+
 - [Alphabatized merchants](https://airtable.com/appthzRd2Y8zt8xCX/shrxf0b4DMFxPzmQ1/tbl5y9Kqu0Sxo4GWz)
 
-
-# Additional interesting kink sites / Channels
-
-## Chastity
-- [Chaster](https://chaster.app/)
-
-## Hypno
-- [BrainFuel](https://www.kink-different.com/brain_fuel_mobile)
-- [Nimja Hypnosis](https://hypno.nimja.com/) 
-- [S10 Boy's hypno Audio files (Telegram)](https://t.me/s10boi_hypno)
-- [Youtube - You do not choose hypno video](https://www.youtube.com/watch?v=bwr2jMmK6zQ) 
-
-## BDSM lists
-- [kinksheet](https://kinksheet.com/)
-- [BDSM Limits](https://www.bdsm-limits.com/)
-
-## BDSM Hotels
-- [Der Gutshof](https://der-gutshof.de/index.php/en/)
-
-
-## Instructions
-- [Electrosex and estim electrode positions](https://www.sexmachinereviews.co.uk/advice/electrosex-and-estim-electrode-positions.html)
-- [EStim technology guide](https://pleasure-engineering.net) 
-- [Shibari& Rope bondage Education by The Duchy](https://www.theduchy.com/)
-
-## Other
-- [Slave registry](https://slavereg.com)
-
-  
 # Report Broken Links or Suggest New Sites
 If you find a broken link or have additional webshops you would like to suggest for inclusion, please send a message on [Telegram (@pupXian)](https://t.me/pupxian) or open an issue on [this](https://github.com/PupXian/pupxian.github.io) repository. Your contributions are appreciated.
 

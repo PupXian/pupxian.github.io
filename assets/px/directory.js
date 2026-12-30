@@ -30,13 +30,14 @@
     .replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
   const collator = new Intl.Collator('en', {sensitivity:'base', numeric:true});
   const byName = (a,b) => collator.compare(a.name,b.name);
-  // CH and SW have been used inconsistently in the source. Never infer a country from a URL.
-  const countries = {
-    AT:'Austria', AU:'Australia', BE:'Belgium', BR:'Brazil', CA:'Canada', CH:'CH', CN:'China',
-    CO:'Colombia', DE:'Germany', DK:'Denmark', ES:'Spain', EU:'European Union',
-    FR:'France', IT:'Italy', JP:'Japan', NL:'Netherlands', PL:'Poland', SE:'Sweden', SK:'Slovakia',
-    SW:'SW', TH:'Thailand', UK:'United Kingdom', US:'United States'
-  };
+  // UK and GB share one filter. Keep historically ambiguous CH and SW labels literal.
+  const regionCode = code => code === 'UK' ? 'GB' : code;
+  const english = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames('en', {type:'region'}) : null;
+  const dutch = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames('nl', {type:'region'}) : null;
+  function labelFor(code, names=english) {
+    if (code==='CH' || code==='SW' || !names || !/^[A-Z]{2}$/.test(code)) return code;
+    return names.of(regionCode(code)) || code;
+  }
   const keywords = {
     'pup--pet-play':'pupplay petplay puppy pups pupgear halsband',
     'rubber--latex':'rubberkleding latexkleding latexwear',
@@ -80,7 +81,10 @@
     item.aliases.add(name);
     for (const alias of labels(shop.aliases)) item.aliases.add(alias);
     for (const tag of labels(shop.tags)) item.tags.add(tag);
-    for (const code of labels(shop.countries)) item.regions.add(code.toUpperCase());
+    for (const code of labels(shop.countries)) {
+      const upper = code.toUpperCase();
+      item.regions.add(upper==='GB' ? 'UK' : upper);
+    }
     for (const label of groups) {
       let id = categoryId(label);
       if (categories.has(id) && categories.get(id).name!==label) id+='-'+encodeURIComponent(label);
@@ -102,14 +106,14 @@
     item.compact = item.index.replaceAll(' ','');
   }
   const query = $('q'), region = $('region'), order = $('order');
-  const labelFor = code => countries[code] || code;
   const countryCodes = [...regions].sort((a,b)=>collator.compare(labelFor(a),labelFor(b)));
   for (const code of countryCodes) region.add(new Option(labelFor(code), code));
   region.add(new Option('Unlabelled','?'));
   const countryWords = new Map();
   for (const code of countryCodes) {
     countryWords.set(code.toLowerCase(),code);
-    countryWords.set(labelFor(code).toLowerCase(),code);
+    countryWords.set(normalize(labelFor(code)),code);
+    countryWords.set(normalize(labelFor(code,dutch)),code);
   }
   for (const [code,words] of Object.entries({
     NL:'nederland nederlands dutch nederlandse holland', DE:'deutschland duitsland german duitse duits',
@@ -118,15 +122,25 @@
     CA:'canadian', DK:'denemarken', SE:'zweden', JP:'japanse', AU:'australian'
   })) for (const word of words.split(' ')) countryWords.set(word,code);
 
+  // Longer country names are matched as phrases before splitting a query into words.
+  const countryPhrases = [...countryWords].filter(([name])=>name.includes(' '))
+    .sort(([a],[b])=>b.length-a.length);
+
   // Local keyword matching. Country codes only match source labels, never a domain suffix.
   const noise = new Set('show find me i am looking for shops shop stores store webshops webshop in the from with and or near please gear kink voor en met op uit zoek naar geef toon ik wil winkels winkel vind het een'.split(' '));
   function predicate(value) {
     const whole = normalize(value);
     if (!whole) return ()=>true;
-    const words = whole.replace(/\bverenigd koninkrijk\b/g,'uk').replace(/\bverenigde staten\b/g,'us').replace(/\bunited kingdom\b/g,'uk').replace(/\bunited states\b/g,'us')
-      .replace(/\beuropean union\b/g,'eu').replace(/\be stim\b/g,'estim')
+    let text = ' '+whole+' ';
+    for (const [phrase,code] of countryPhrases) {
+      text = text.replaceAll(' '+phrase+' ', ' '+code.toLowerCase()+' ');
+    }
+    const words = text.trim().replace(/\be stim\b/g,'estim')
       .replace(/\b(latex|rubber|leer|pup|leather)(?:winkels?|shops?)\b/g,'$1').split(' ');
-    const meaningful = words.filter((w,i)=>!noise.has(w) && (w!=='de' || i===words.length-1 || /\bDE\b/.test(value)));
+    const meaningful = words.filter((w,i)=>{
+      const lastCountry = i===words.length-1 && countryWords.has(w);
+      return (lastCountry || !noise.has(w)) && (w!=='de' || lastCountry || /\bDE\b/.test(value));
+    });
     const tokens = meaningful.length ? meaningful : words;
     const codes = tokens.filter(w=>countryWords.has(w)).map(w=>countryWords.get(w));
     const terms = tokens.filter(w=>!countryWords.has(w));
@@ -186,15 +200,15 @@
       country.title='No country listed';
     } else {
       const codes = [...item.regions];
-      if(codes.length===1 && ['AU','AT','BR','CA','CO','DK','EU','FR','DE','JP','NL','PL','SK','ES','SE','TH','UK','US'].includes(codes[0])) {
-        const flag = el('span',null,'flag f-'+codes[0]);
+      if (codes.length===1 && /^[A-Z]{2}$/.test(codes[0])) {
+        const flag = el('span',null,'flag f-'+regionCode(codes[0]));
         flag.setAttribute('aria-hidden','true');
         country.append(flag);
       }
       const countryName=el('span', codes.length>1 ? codes.join(' / ') : labelFor(codes[0]));
       countryName.dataset.code=codes.join('/');
       country.append(countryName);
-      country.title = codes.map(labelFor).join(' / ');
+      country.title = codes.map(code=>labelFor(code)).join(' / ');
     }
     link.append(brand,cat,country);
     const heart = makeButton(null,()=>{
@@ -356,7 +370,9 @@
     link.rel='noopener noreferrer nofollow';
     return link;
   }
-  const resources = Array.from(source.querySelectorAll('h2')).filter(h=>h.nextElementSibling?.matches('ul,ol'));
+  // Jekyll has already grouped and escaped the links from _data/links.json.
+  const linkGroups = $('resource-groups');
+  const linkSlugs = new Set(Array.from(linkGroups.querySelectorAll('[data-link-slug]'), h=>h.dataset.linkSlug));
   const reportId = 'report-broken-links-or-suggest-new-sites';
   const about = ()=> {
     show('About PupXian');
@@ -366,17 +382,17 @@
       const p=el('p','With thanks to ');
       p.append(external(credit),'.');body.append(p);
     }
-    section('Using the directory');
+    section('Using the webshop list');
     paragraph('Try “latex NL” or “leather UK”. Country labels come from the community. They do not confirm shipping or business locations. CH and SW are shown as supplied. A shop can appear in more than one category.');
     section('Adults only · 18+');
     paragraph($('disclaimer')?.nextElementSibling?.textContent || 'Only for adults aged 18 or older.');
     section('Privacy');
-    paragraph('Filtering runs in your browser. The directory does not send your searches to a search service. Bookmarks save shop URLs in this browser, visible to anyone using the same profile. Remove a bookmark or use Clear saved shops in Saved. Hosting and external websites have their own privacy policies.');
+    paragraph('Filtering runs in your browser. The webshop list does not send your searches to a search service. Bookmarks save shop URLs in this browser, visible to anyone using the same profile. Remove a bookmark or use Clear saved shops in Saved. Hosting and external websites have their own privacy policies.');
   };
   const panels = {
     about, disclaimer:about,
     contribute:()=>{
-      show('Help improve the directory');
+      show('Help improve the webshop list');
       paragraph('Know a shop we missed? Share its name, website, category and country if known. To report a broken link, include the shop name and what went wrong.');
       const contacts = $(reportId)?.nextElementSibling?.querySelectorAll('a') || [];
       for (const a of contacts) {
@@ -388,23 +404,26 @@
       paragraph('GitHub issues are public. Keep personal information out of your report.');
     },
     updates:()=>{
-      show('Directory updates');
-      for (const li of $('updates')?.nextElementSibling?.querySelectorAll('li')||[]) {
+      show('Updates');
+      const automatic = $('automatic-updates');
+      const earlier = $('updates')?.nextElementSibling?.querySelectorAll('li') || [];
+      if (automatic) {
+        for (const day of automatic.children) body.append(day.cloneNode(true));
+        if (earlier.length) section('Earlier updates');
+      } else if (!earlier.length) paragraph('No updates yet.');
+      for (const li of earlier) {
         const row=el('p'), date=li.textContent.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
-        if (date) row.append(el('time',date));
+        if (date) {
+          const time = el('time',date);
+          time.dateTime = date;
+          row.append(time);
+        }
         row.append(li.textContent.slice(date?.length||0).trim());body.append(row);
       }
     },
     resources:()=>{
-      show('Community resources');
-      for (const h of resources) {
-        section(h.textContent);
-        const ul=el('ul');
-        for (const a of h.nextElementSibling.querySelectorAll('a[href]')) {
-          const li=el('li');li.append(external(a));ul.append(li);
-        }
-        body.append(ul);
-      }
+      show('Interesting links');
+      for (const node of linkGroups.children) body.append(node.cloneNode(true));
     }
   };
   $('close').onclick = ()=>modal.close();
@@ -432,7 +451,11 @@
   }
   function route(id) {
     if (id===reportId) id='contribute';
-    if (id==='additional-interesting-kink-sites--channels' || resources.some(h=>h.id===id)) id='resources';
+    if (id==='shop-updates') id='updates';
+    // Keep old README anchors working without shadowing a shop category or a menu item.
+    if (id==='additional-interesting-kink-sites--channels' || id==='chastity-1') id='resources';
+    if (id && linkSlugs.has(id) && !categories.has(id) && !Object.hasOwn(panels,id) &&
+        id!=='home' && id!=='kink--gear-shops') id='resources';
     if (Object.hasOwn(panels,id)) panels[id]();
     else if (categories.has(id)) { reset();choose(categories.get(id));goResults(); }
     else if (id==='home' || id==='kink--gear-shops') home();

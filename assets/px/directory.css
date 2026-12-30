@@ -28,7 +28,7 @@ header{background:#fff;border-bottom:1px solid #e1e2de;position:relative;z-index
 .brand{gap:.42rem;color:#10110f}
 .brand b{font-weight:830;font-size:1.73rem;letter-spacing:-.071em}
 nav{gap:clamp(20px,2.55vw,42px);color:var(--secondary);align-self:stretch}
-nav a{display:flex;align-items:center;position:relative;height:100%}
+nav a{white-space:nowrap;display:flex;align-items:center;position:relative;height:100%}
 nav a[aria-current]{color:var(--text);font-weight:675}
 nav a[aria-current]::after{content:"";position:absolute;bottom:-1px;left:0;right:0;background:var(--orange);height:3px}
 .actions{margin-left:auto;gap:1.7rem;white-space:nowrap}
@@ -95,7 +95,7 @@ nav a[aria-current]::after{content:"";position:absolute;bottom:-1px;left:0;right
 .name span{display:block;font-size:.88rem;color:var(--sub);margin-top:.18rem}
 .kind,.country{color:#484a46;font-size:.96rem;line-height:1.38}
 .country{display:flex;align-items:center;gap:.58rem}
-.flag{display:inline-block;width:19px;height:14px;background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:2px;box-shadow:inset 0 0 0 .65px #0001;flex:none}
+.flag{display:none;width:19px;height:14px;background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:2px;box-shadow:inset 0 0 0 .65px #0001;flex:none}
 .missing{color:#878985}
 .shop button{position:relative;flex:none;width:44px;height:44px;color:#6b6d67;border-radius:6px}
 .shop button:hover,.shop button[aria-pressed=true],.saved-btn[aria-pressed=true]{color:var(--accent)}
@@ -134,6 +134,14 @@ dialog::backdrop{background:#20202080}
 #source td,#source th{padding:.5rem}
 #source :is(h1,h2,h3){margin:1.5rem 0 .75rem}
 #source ul{padding-left:1.5rem}
+.update-day{margin-bottom:1.35rem;padding-bottom:1.15rem;border-bottom:1px solid var(--line)}
+#panel-body .update-day h3{margin:0;font-size:1rem}
+.update-day h4{margin:.85rem 0 .2rem;color:var(--text);font-size:.98rem;font-weight:650}
+#panel-body .update-day ul{padding:0;list-style:none}
+.update-day li{line-height:1.5;margin-top:.32rem}
+.update-day li span{color:var(--secondary);font-size:.94rem}
+.update-day li strong{font-weight:550}
+#panel-body .update-day + h3{margin-bottom:1rem}
 @media(min-width:1500px){.tag{right:-2%}}
 @media(max-width:1110px){
   :root{--gutter:4.4vw}
@@ -148,6 +156,11 @@ dialog::backdrop{background:#20202080}
   .list .shop a,.columns{column-gap:1rem;grid-template-columns:minmax(0,39fr) minmax(0,32fr) minmax(0,29fr)}
   .kind,.country{font-size:.9rem}
   .shop strong{font-size:1.035rem}
+}
+@media(min-width:941px) and (max-width:1070px){
+  .bar{gap:2vw}
+  nav{gap:1.8vw}
+  .actions{gap:1rem}
 }
 @media(max-width:940px){
   .ready nav.enhanced,.suggest{display:none!important}
@@ -204,10 +217,10 @@ dialog::backdrop{background:#20202080}
   .saved-btn .icon{width:1.08rem}
   #menu{width:28px}
   .banner{min-height:0;padding:1.5rem 0 1.25rem}
-  .lead{display:block;width:53%}
+  .lead{display:flex;align-items:flex-start;gap:.45rem;width:64%}
   #headline{font-size:clamp(2.42rem,10vw,3.55rem);line-height:1;letter-spacing:-.069em;width:min-content}
   .tag{height:34vw;right:-29%}
-  .age{position:absolute;left:clamp(5.75rem,23.7vw,8.4rem);top:2.15rem;font-size:.71rem}
+  .age{position:relative;top:.36rem;font-size:.71rem}
   #subtitle{margin:.72rem 0 1.3rem;max-width:96%;font-size:.92rem}
   .search{padding:0 .82rem}
   .search>.icon{width:1.23rem;height:1.23rem}
