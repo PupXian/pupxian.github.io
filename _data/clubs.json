@@ -1,5 +1,12 @@
 [
   {
+    "name": "Bears Amsterdam",
+    "url": "https://bearsamsterdam.com/en_gb/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "A bar for bears and friends on Sint Jacobsstraat, home to community socials."
+  },
+  {
     "name": "Berghain",
     "url": "https://www.berghain.berlin/en/program/",
     "city": "Berlin",
@@ -84,6 +91,13 @@
     "description": "Members’ fetish club with leather, rubber and sportswear nights."
   },
   {
+    "name": "SLM Stockholm",
+    "url": "https://slmstockholm.se/en/",
+    "city": "Stockholm",
+    "country": "SE",
+    "description": "A volunteer-run men’s club for leather, rubber, uniforms, sports gear and workwear."
+  },
+  {
     "name": "Spijkerbar",
     "url": "https://www.spijkerbar.nl/",
     "city": "Amsterdam",
@@ -103,5 +117,12 @@
     "city": "Antwerp",
     "country": "BE",
     "description": "Multi-floor fetish club with roots in leather, also welcoming rubber, sportswear and pups."
+  },
+  {
+    "name": "The Cuckoo’s Nest",
+    "url": "https://www.cuckoosnest.nl/english.html",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "A men’s bar on Nieuwezijds Kolk with a darkroom and visitor information in English."
   }
 ]

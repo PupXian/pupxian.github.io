@@ -1,5 +1,5 @@
 /* PupXian. Jekyll embeds _data/shops.json in #shop-data and pages.json and history.json in #editorial.
-   No API, traffic measurement, remote icons, search logs or client-side Markdown parser. */
+   Search and filtering stay local. The shared layout loads GoatCounter for page visits when enabled. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);

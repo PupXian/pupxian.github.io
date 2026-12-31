@@ -57,6 +57,11 @@
   "updates": {
     "title": "Updates"
   },
+  "analytics": {
+    "enabled": true,
+    "notice": "Pup Xian uses GoatCounter to count visits to each page without tracking cookies.",
+    "privacyLinkText": "GoatCounter privacy policy"
+  },
   "about": {
     "title": "About",
     "heading": "About Pup Xian",
@@ -95,6 +100,7 @@
         ]
       },
       {
+        "id": "privacy",
         "title": "Privacy",
         "paragraphs": [
           "Filtering runs in your browser. Searches stay on this device. Saving a shop or link stores the address in this browser, visible to anyone using the same profile. Travel & events and Other content share one Saved list. Webshop list and Hypno each have their own. Select a filled bookmark to remove it. Hosting and external websites have their own privacy policies."

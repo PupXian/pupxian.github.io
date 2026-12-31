@@ -6,6 +6,9 @@
   {% for block in about.sections %}
     <h3>{{ block.title | escape }}</h3>
     {% for paragraph in block.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
+    {% if block.id == 'privacy' and site.data.pages.analytics.enabled == true %}
+      <p>{{ site.data.pages.analytics.notice | escape }} <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">{{ site.data.pages.analytics.privacyLinkText | escape }}</a></p>
+    {% endif %}
   {% endfor %}
 </div>
 <h2 id="report-broken-links-or-suggest-new-sites">{{ help.title | escape }}</h2>

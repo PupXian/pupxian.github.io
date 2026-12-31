@@ -28,11 +28,25 @@
     "description": "Story-led recordings, including the fictional radio broadcasts of SINK FM. Each post has its own tags."
   },
   {
+    "name": "Hypno FYI — Nix’s Intro to Hypnosis",
+    "url": "https://hypno.fyi/",
+    "categories": ["Guides & community"],
+    "type": "Partner guide",
+    "description": "Nix walks through a first session from negotiation to aftercare and explains what to check before trying a recording."
+  },
+  {
     "name": "Hypnoviz",
     "url": "https://hypnoviz.com/scenes/spiral",
     "categories": ["Generators & tools"],
     "type": "Audio visualizer",
     "description": "Pair your own audio with a spiral that changes shape and colour in time with the beat."
+  },
+  {
+    "name": "HypnoX",
+    "url": "https://hypnox.org/",
+    "categories": ["Generators & tools"],
+    "type": "Browser video editor",
+    "description": "Layer your own audio, text and spiral graphics on a timeline, then export to MP4 or WebM where supported."
   },
   {
     "name": "Learn Hypnokink",
@@ -70,6 +84,13 @@
     "description": "S10 Boy’s channel for audio files. The link opens Telegram, where a sign-in may be required."
   },
   {
+    "name": "S10 Boy — Dynamic Hypno Generator",
+    "url": "https://github.com/s10boi/dynamic_hypno_generator",
+    "categories": ["Generators & tools"],
+    "type": "Live audio tool",
+    "description": "Edit a text file while the program reads it aloud. A JSON file controls the playback order, background sound and effects."
+  },
+  {
     "name": "Spiral Galère",
     "url": "https://www.spiralgalere.com/",
     "categories": ["Guides & community"],
@@ -82,6 +103,13 @@
     "categories": ["Generators & tools"],
     "type": "Visual editor",
     "description": "Set the colours, speed and number of arms. Export a still PNG or a loop as a GIF or MP4."
+  },
+  {
+    "name": "Subject’s Guide",
+    "url": "https://yourinductionsucks.fyi/subjects",
+    "categories": ["Guides & community"],
+    "type": "Listener’s guide",
+    "description": "A guide for the person being hypnotised, with sections on agency, safewords, pre-talks and red flags in recordings."
   },
   {
     "name": "Tennfan Hypnosis",

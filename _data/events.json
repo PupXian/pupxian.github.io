@@ -32,6 +32,16 @@
     ]
   },
   {
+    "name": "Club Scritches",
+    "url": "https://clubscritcheswp.wixsite.com/home",
+    "city": "Birmingham",
+    "country": "GB",
+    "description": "An LGBTQ+ run pup social with play mats, toys and a ball pit.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
     "name": "Cologne Fetish Pride",
     "url": "https://www.rheinfetisch.de/en-gb/cologne-fetish-pride",
     "city": "Cologne",
@@ -50,6 +60,17 @@
     "description": "A themed party for adults of all genders at Eagle Amsterdam.",
     "series": "Ready2Kink",
     "labels": [
+      "NSFW"
+    ]
+  },
+  {
+    "name": "DAMAGE",
+    "url": "https://www.damageparty.com/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "An Amsterdam fetish party with progressive house, techno and dedicated cruising and play spaces.",
+    "labels": [
+      "Social",
       "NSFW"
     ]
   },
@@ -130,22 +151,22 @@
     ]
   },
   {
-    "name": "Fetish Week London",
-    "url": "https://fetishweek.com/",
+    "name": "Fetish Weekend London",
+    "url": "https://fetishweekendlondon.com/",
     "city": "London",
     "country": "GB",
-    "description": "Recon’s week of gear parties and socials at Electrowerkz and around London.",
+    "description": "A London weekend with workshops, nightlife and a fetish market.",
     "labels": [
       "Social",
       "NSFW"
     ]
   },
   {
-    "name": "Fetish Weekend London",
-    "url": "https://fetishweekendlondon.com/",
+    "name": "Fetish Week London",
+    "url": "https://fetishweek.com/",
     "city": "London",
     "country": "GB",
-    "description": "A London weekend with workshops, nightlife and a fetish market.",
+    "description": "Recon’s week of gear parties and socials at Electrowerkz and around London.",
     "labels": [
       "Social",
       "NSFW"
@@ -186,6 +207,27 @@
     "description": "A men’s party hosted at Dirty Dicks Amsterdam.",
     "series": "Ready2Kink",
     "labels": [
+      "NSFW"
+    ]
+  },
+  {
+    "name": "GEAR & FRIENDS",
+    "url": "https://puppy.nrw/events/gearandfriends",
+    "city": "Düsseldorf",
+    "country": "DE",
+    "description": "A monthly meetup in Düsseldorf for gear enthusiasts, pups and furries of all genders.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
+    "name": "GearBlast:EU",
+    "url": "https://eu.gearblast.com/",
+    "city": "Rheinbach",
+    "country": "DE",
+    "description": "A weekend for gear enthusiasts to meet, relax and play near Bonn.",
+    "labels": [
+      "Social",
       "NSFW"
     ]
   },
@@ -267,6 +309,28 @@
     ]
   },
   {
+    "name": "Kennel Klub",
+    "url": "https://kennelklub.co.uk/",
+    "city": "Manchester",
+    "country": "GB",
+    "description": "A daytime pup meet in Manchester with a separate After Dark dance and play party.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Kink Fest Rotterdam",
+    "url": "https://kinky.pink/kinkfest-rotterdam/",
+    "city": "Rotterdam",
+    "country": "NL",
+    "description": "A techno night with workshops, social games, live performances and a separate darkroom at Now&Wow.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
     "name": "La Demence",
     "url": "https://www.lademence.com/",
     "city": "Brussels",
@@ -297,6 +361,17 @@
     "aliases": [
       "MRW"
     ],
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Maspalomas Fetish Pride",
+    "url": "https://maspalomasfetishpride.es/",
+    "city": "Maspalomas",
+    "country": "ES",
+    "description": "A Gran Canaria programme with pup and rubber pool socials, uniform events and fetish club nights.",
     "labels": [
       "Social",
       "NSFW"
@@ -349,6 +424,16 @@
     ]
   },
   {
+    "name": "MSC Belgium — After Work Fetish Social",
+    "url": "https://www.mscbelgium.be/events",
+    "city": "Brussels",
+    "country": "BE",
+    "description": "MSC Belgium hosts a monthly after-work drink at La Réserve in central Brussels.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
     "name": "Need2Obey",
     "url": "https://need2obey.com/en/ams/",
     "city": "Amsterdam",
@@ -357,6 +442,26 @@
     "series": "Ready2Kink",
     "labels": [
       "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Paws & Friends",
+    "url": "https://puppy.nrw/events/pawsandfriends",
+    "city": "Essen",
+    "country": "DE",
+    "description": "A relaxed meet for pups and friends in Essen. Rubber, MX gear and everyday clothes are welcome.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
+    "name": "PiG Berlin",
+    "url": "https://pigberlin.de/?lang=en",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "A men-only fetish party during Easter Berlin and Folsom Europe, with extra play equipment.",
+    "labels": [
       "NSFW"
     ]
   },
@@ -372,15 +477,32 @@
     ]
   },
   {
-    "name": "Puppy Unleashed",
-    "url": "https://www.puppyunleashed.nl/",
-    "city": "Amsterdam",
-    "country": "NL",
-    "description": "A men’s pup party at Eagle Amsterdam for pups, handlers and visitors.",
-    "series": "Ready2Kink",
+    "name": "Pup Out London",
+    "url": "https://pup-out-london.puppypride.social/",
+    "city": "London",
+    "country": "GB",
+    "description": "A daytime pup meet with padded mats, a ball pit and a raffle.",
     "labels": [
-      "Social",
-      "NSFW"
+      "Social"
+    ]
+  },
+  {
+    "name": "Pup Pub Crawl Cologne",
+    "url": "https://puppycologne.de/events/",
+    "city": "Cologne",
+    "country": "DE",
+    "description": "Join PuppyCologne for a group tour of queer bars around the old town and Schaafenstraße.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
+    "name": "Puppy & Handler Belgium",
+    "url": "https://www.puppyhandlerbelgium.be/",
+    "country": "BE",
+    "description": "The Belgian pup and handler elections, with separate information for both titles.",
+    "labels": [
+      "Social"
     ]
   },
   {
@@ -405,6 +527,18 @@
       "MS Connexion Complex",
       "Pup play"
     ],
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Puppy Unleashed",
+    "url": "https://www.puppyunleashed.nl/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "A men’s pup party at Eagle Amsterdam for pups, handlers and visitors.",
+    "series": "Ready2Kink",
     "labels": [
       "Social",
       "NSFW"
@@ -436,6 +570,17 @@
     ]
   },
   {
+    "name": "Rubber Underground",
+    "url": "https://www.rubber-underground.london/",
+    "city": "London",
+    "country": "GB",
+    "description": "A rubber-only night at the Underground Club near King’s Cross, with time to meet and play.",
+    "labels": [
+      "Social",
+      "NSFW"
+    ]
+  },
+  {
     "name": "Rub’Week",
     "url": "https://rubweek.fr/en/",
     "city": "Paris",
@@ -443,6 +588,16 @@
     "description": "French RubberMen’s long weekend of rubber events and community meetups.",
     "labels": [
       "Social",
+      "NSFW"
+    ]
+  },
+  {
+    "name": "Sneakfreaxx SPORT-Club",
+    "url": "https://www.boese-buben-berlin.de/readmore/sport-club-2.html",
+    "city": "Berlin",
+    "country": "DE",
+    "description": "A monthly sneaker and sportswear play party at Böse Buben with a gym-themed play space.",
+    "labels": [
       "NSFW"
     ]
   },
@@ -458,6 +613,16 @@
     ]
   },
   {
+    "name": "Spandex & Lycra Party NL",
+    "url": "https://www.dirtydicksamsterdam.com/spandex-party/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "A men’s spandex afternoon at Dirty Dicks with a strict dress code covering cycling kit, wrestling singlets and full suits.",
+    "labels": [
+      "NSFW"
+    ]
+  },
+  {
     "name": "The Meantime",
     "url": "https://www.themeantime.nl/",
     "city": "Amsterdam",
@@ -466,6 +631,16 @@
     "series": "Ready2Kink",
     "labels": [
       "NSFW"
+    ]
+  },
+  {
+    "name": "Time to Play Antwerp",
+    "url": "https://www.waf-dis.be/socials",
+    "city": "Antwerp",
+    "country": "BE",
+    "description": "A pup social at Fetish Café with wristbands to show whether you’re open to meeting others.",
+    "labels": [
+      "Social"
     ]
   },
   {
@@ -484,6 +659,16 @@
     "city": "Nijmegen",
     "country": "NL",
     "description": "A regular meetup for pups, handlers and anyone curious about pup play.",
+    "labels": [
+      "Social"
+    ]
+  },
+  {
+    "name": "Wasteland Summerfest",
+    "url": "https://www.wasteland.nl/wasteland-summerfest/",
+    "city": "Amsterdam",
+    "country": "NL",
+    "description": "An outdoor festival at Kaap Amsterdam with themed outfits, DJ stages, circus acts and a clothing market.",
     "labels": [
       "Social"
     ]

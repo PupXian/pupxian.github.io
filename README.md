@@ -6,7 +6,15 @@ This community directory is for adults aged 18 and over. [Report a broken link](
 
 ## Installing this update
 
-Merge the unzipped files into the root of your existing PupXian repository in one commit. Include the hidden `.github` folder. Keep the existing `_data/shops.json`, fonts, images, flag styles and Pages workflows. This archive is an update for the existing site. The preview HTML runs separately and does not belong in the repository.
+Merge the contents of the v25 archive into the root of the existing repository. Replace the matching files, including all five reviewed lists, in one commit. Keep other files and the existing GitHub Pages workflows in place.
+
+## Visit statistics
+
+The shared layout loads the GoatCounter script once per page. The old travel redirect skips it. The site does not send search terms, filter selections, saved items or outbound clicks as analytics events.
+
+Set `analytics.enabled` in `_data/pages.json` to `false` and deploy to turn off both the script and the analytics paragraph under Privacy. Set it back to `true` to enable them again. The public counter address is in `_layouts/pupxian.html`.
+
+To exclude your own visits after deployment, open `https://pupxian.github.io/#toggle-goatcounter` in a new tab in each browser profile you use. Check that the message says tracking is disabled. Opening that address again toggles it back on.
 
 ## Navigation
 
@@ -22,7 +30,7 @@ Travel & events has its own page at `/travel-events/` with Events and Clubs & ba
 | [recipes.json](_data/recipes.json) | Expandable DIY recipes with author, original link, ingredients and steps |
 | [settings.json](_data/settings.json) | Personal device settings, shared with the legacy Edge-O-Matic page |
 | [topics.json](_data/topics.json) | Six Other content topics, introductions, search terms and section order |
-| [pages.json](_data/pages.json) | Menu text, main banners, Travel & events filters and labels, Hypno formats and notes, About, disclaimer, contacts |
+| [pages.json](_data/pages.json) | Menu text, main banners, Travel & events filters and labels, Hypno formats and notes, About, disclaimer, contacts and the analytics switch |
 | [history.json](_data/history.json) | Archived announcements from the original Markdown page |
 | [shops.json](_data/shops.json) | Webshops and country codes |
 | [hypno.json](_data/hypno.json) | Hypno links, formats and descriptions |

@@ -18,6 +18,17 @@
     "description": "Browse community apps, hardware projects, game integrations and development tools."
   },
   {
+    "name": "Basement Studios — Gran Canaria",
+    "url": "https://basementstudios.eu/basement-studios/rooms",
+    "categories": [
+      "BDSM Hotels"
+    ],
+    "topic": "stays",
+    "section": "Places to stay",
+    "country": "ES",
+    "description": "An adults-only gay resort for men in Playa del Inglés with studios, a pool and cruising areas."
+  },
+  {
     "name": "BDSM Limits",
     "url": "https://www.bdsm-limits.com/",
     "categories": [
@@ -144,6 +155,16 @@
     "country": "DE"
   },
   {
+    "name": "E-Stim Systems — Manual library",
+    "url": "https://e-stim.info/manuals/",
+    "categories": [
+      "Device settings"
+    ],
+    "topic": "settings",
+    "section": "Device manuals",
+    "description": "Find the manufacturer’s manuals for individual power boxes and electrodes."
+  },
+  {
     "name": "ECMC — Member clubs",
     "url": "https://ecmc.eu/clubs/",
     "categories": [
@@ -231,6 +252,16 @@
     "description": "Custom 3D-printed gear and design services."
   },
   {
+    "name": "Kig Yui — Inflatable latex shorts",
+    "url": "https://kigyui.com/latexpatterns-inflatablehips/",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "section": "Making latex gear",
+    "description": "Download the Seamly2D pattern and PDF instructions for custom-fit inflatable latex hip shorts."
+  },
+  {
     "name": "Kiiroo Keon — Setup guide",
     "url": "https://www.kiiroo.com/blogs/articles/how-to-use-the-keon-by-kiiroo",
     "categories": [
@@ -239,6 +270,16 @@
     "topic": "settings",
     "section": "Device manuals",
     "description": "Compare the controls on Keon 1 and 2 and pair either model with FeelConnect."
+  },
+  {
+    "name": "Kink Checklist for Couples",
+    "url": "https://kinkchecklist.com/",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Checklists",
+    "description": "Rate activities separately, compare answers and choose whether to share your no answers."
   },
   {
     "name": "Kink Negotiation Canada",
@@ -270,6 +311,16 @@
     "description": "CAD files, printable parts and controller board designs for the open-source OSSM project."
   },
   {
+    "name": "Lascivity — Editable checklists",
+    "url": "https://www.lascivity.co.uk/bdsm-checklists/",
+    "categories": [
+      "BDSM lists"
+    ],
+    "topic": "lists",
+    "section": "Checklists",
+    "description": "Two editable Word documents for a quick pre-scene check and a longer inventory of interests."
+  },
+  {
     "name": "Latex Academy",
     "url": "https://www.latexacademy.com/english",
     "categories": [
@@ -277,6 +328,26 @@
     ],
     "topic": "diy",
     "description": "Paid video workshops and downloadable patterns, organised by experience level."
+  },
+  {
+    "name": "LatexRepair — Free patterns and downloads",
+    "url": "https://www.latexrepair.nl/nl/gratis-hulpmiddelen",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "section": "Making latex gear",
+    "description": "Dutch-language downloads for working with latex, including patterns for a cushion cover, a bow and inflatable shapes."
+  },
+  {
+    "name": "Latex Workshop — Make your own clothes",
+    "url": "https://www.latexworkshop.nl/Make-your-own-latex-clothes/",
+    "categories": [
+      "Making latex gear"
+    ],
+    "topic": "diy",
+    "section": "Making latex gear",
+    "description": "Workshops on making latex clothing and drafting patterns, with options for online learning."
   },
   {
     "name": "Leather Archives & Museum",
@@ -325,6 +396,16 @@
     "topic": "stays",
     "section": "Groups & events",
     "description": "Find a local Masters And slaves Together chapter."
+  },
+  {
+    "name": "MR. Riegillio — Gear care",
+    "url": "https://mr-riegillio.com/pages/care-instructions",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Gear care",
+    "description": "Look up how to clean and store different fabrics, including PVC."
   },
   {
     "name": "Mr. S Leather — Leather care",
@@ -405,6 +486,36 @@
     "description": "Research and Desire’s guide to the wired remote and web controller."
   },
   {
+    "name": "Pup Hood UK — Your first event",
+    "url": "https://puphood.co.uk/pages/first-pup-play-event-uk",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Pup play",
+    "description": "Compare a munch, a social and a mosh before going to a first UK pup event."
+  },
+  {
+    "name": "Puppy Play Expert — Event finder",
+    "url": "https://puppyplayexpert.com/pup-play-events/",
+    "categories": [
+      "Community & Culture"
+    ],
+    "topic": "stays",
+    "section": "Groups & events",
+    "description": "Search for pup socials, moshes and workshops by location or event type and follow the organiser’s link for details."
+  },
+  {
+    "name": "Puppy Pride",
+    "url": "https://puppypride.social/",
+    "categories": [
+      "Pup & pet play"
+    ],
+    "topic": "community",
+    "section": "Pup & gear communities",
+    "description": "A pup and handler network with group feeds, live chat and event tickets on the web and in the app."
+  },
+  {
     "name": "Pupspace",
     "url": "https://www.pupspace.net/",
     "categories": [
@@ -455,6 +566,16 @@
     "description": "Tips for putting on latex, washing it and storing it between wears."
   },
   {
+    "name": "Rope365",
+    "url": "https://rope365.com/",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Rope & shibari",
+    "description": "A free rope curriculum with 365 practice ideas, from foundations to more complex shapes."
+  },
+  {
     "name": "Rubber Federation — Club directory",
     "url": "https://www.rubberfederation.org/clubs/directory",
     "categories": [
@@ -495,6 +616,16 @@
     "label": "The Duchy — Rope & shibari"
   },
   {
+    "name": "Shibari Study — General rope safety",
+    "url": "https://shibaristudy.com/library/courses/general-rope-safety-free",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Rope & shibari",
+    "description": "A free introductory video course about recognising and discussing the risks of rope play."
+  },
+  {
     "name": "Slave registry",
     "url": "https://slavereg.com",
     "categories": [
@@ -502,6 +633,17 @@
     ],
     "topic": "community",
     "description": "An online registry for the M/s community."
+  },
+  {
+    "name": "SM Paradijs — Bed & breakfast",
+    "url": "https://smparadijs.nl/sm-bed-breakfast/",
+    "categories": [
+      "BDSM Hotels"
+    ],
+    "topic": "stays",
+    "section": "Places to stay",
+    "country": "NL",
+    "description": "A standalone studio in the central Netherlands with a private bathroom and optional breakfast."
   },
   {
     "name": "Submissive Guide",
@@ -554,6 +696,17 @@
     "description": "Ohdoki’s guide to Bluetooth pairing, changing Wi-Fi networks and startup mode."
   },
   {
+    "name": "The Kinky Suite Amsterdam",
+    "url": "https://thesuite.amsterdam/en/accommodation/the-suite-amsterdam/",
+    "categories": [
+      "BDSM Hotels"
+    ],
+    "topic": "stays",
+    "section": "Places to stay",
+    "country": "NL",
+    "description": "A private Amsterdam suite with a lounge, a dedicated BDSM bedroom and a separate loft."
+  },
+  {
     "name": "Tom of Finland Foundation",
     "url": "https://www.tomoffinland.org/programs",
     "categories": [
@@ -592,6 +745,16 @@
     "section": "Groups & events",
     "description": "Dutch event listings and local meetups.",
     "country": "NL"
+  },
+  {
+    "name": "Wheel of Consent — Free handouts",
+    "url": "https://www.wheelofconsent.org/free-handouts",
+    "categories": [
+      "Instructions"
+    ],
+    "topic": "guides",
+    "section": "Consent & negotiation",
+    "description": "Download the Wheel of Consent diagram and the 3-Minute Game in English, Dutch and other languages."
   },
   {
     "name": "XLube — Mixing guide",

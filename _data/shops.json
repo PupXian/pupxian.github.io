@@ -7,6 +7,12 @@
     "tags": ["Casual & Streetwear"]
   },
   {
+    "name": "5.11 Tactical Europe",
+    "url": "https://www.511tactical.com/eu-en/mens/mens-pants/cargo-pants.html",
+    "countries": ["SE"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "24MX",
     "url": "https://www.24mx.nl/",
     "countries": ["NL"],
@@ -151,11 +157,47 @@
     "tags": ["Prints", "Kunst"]
   },
   {
+    "name": "Aneros",
+    "url": "https://www.aneros.com/collections/aneros-prostate-massagers",
+    "countries": ["US"],
+    "categories": ["Toys"]
+  },
+  {
+    "name": "Arktis",
+    "url": "https://store.arktis.co.uk/collections/smocks-and-jackets",
+    "countries": ["GB"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Army at Home",
+    "url": "https://www.armyathome.be/webshop/abl-belgie/kledij-2",
+    "countries": ["BE"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Army Navy Outdoors",
+    "url": "https://armynavyoutdoors.com/flightsuits-coveralls/",
+    "countries": ["US"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Army of Men",
     "url": "https://armyofmen.com/",
     "countries": ["AU"],
     "categories": ["Leather", "Harnesses"],
     "tags": ["Cuffs & Restraints", "Pup & Pet Play", "Underwear"]
+  },
+  {
+    "name": "Army Shop Herzogenbuchsee",
+    "url": "https://army-shop.ch/militaer-kleidung/",
+    "countries": ["CH"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "ArmyWorld.pl",
+    "url": "https://armyworld.pl/pol_m_ODZIEZ-_Kombinezony-_Kombinezony-wojskowe-381.html",
+    "countries": ["PL"],
+    "categories": ["Army"]
   },
   {
     "name": "Aroma Pump Hose",
@@ -171,11 +213,23 @@
     "tags": ["Prints", "Kunst"]
   },
   {
+    "name": "Artisan Leather",
+    "url": "https://www.artisanleather.co.uk/hardware.html",
+    "countries": ["GB"],
+    "categories": ["DIY & Repair Supplies"]
+  },
+  {
     "name": "ARubber",
     "url": "https://www.etsy.com/shop/ARubber",
     "countries": ["CZ"],
     "categories": ["Rubber & Latex"],
     "tags": ["Cuffs & Restraints", "Harnesses", "Pup & Pet Play"]
+  },
+  {
+    "name": "ASMC",
+    "url": "https://www.asmc.de/collections/bundeswehr-original",
+    "countries": ["DE"],
+    "categories": ["Army"]
   },
   {
     "name": "Ass tricks apparel",
@@ -201,6 +255,18 @@
     "url": "https://awruffgear.com/",
     "countries": ["DE"],
     "categories": ["Furry", "Casual & Streetwear"]
+  },
+  {
+    "name": "Backroom Gear",
+    "url": "https://www.backroomgear.store/",
+    "countries": ["AU"],
+    "categories": ["Casual & Streetwear"]
+  },
+  {
+    "name": "Badassworkroom",
+    "url": "https://badassworkroom.com/collections/bd-series-custom-cage",
+    "countries": [],
+    "categories": ["Chastity"]
   },
   {
     "name": "Bad Dragon",
@@ -237,6 +303,18 @@
     "tags": ["Paddles", "Floggers", "Zwepen", "Canes"]
   },
   {
+    "name": "BDSM Touwen",
+    "url": "https://www.bdsmtouwen.nl/",
+    "countries": ["BE"],
+    "categories": ["Rope & Shibari"]
+  },
+  {
+    "name": "beGLOSS",
+    "url": "https://www.begloss.com/en",
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "Care & Maintenance"]
+  },
+  {
     "name": "BehindBarz",
     "url": "https://behindbarz.co.uk/",
     "countries": ["UK"],
@@ -264,6 +342,12 @@
     "tags": ["Care & Maintenance", "Casual & Streetwear", "Chastity", "Cuffs & Restraints", "Harnesses", "Leather", "Neoprene", "Playroom", "Pup & Pet Play", "Sportswear", "Toys", "Underwear"]
   },
   {
+    "name": "Berne Apparel",
+    "url": "https://bernedirect.com/collections/mens-bibs-coveralls",
+    "countries": ["US"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "BestFixSystems",
     "url": "https://www.bestfixsystems.de/",
     "countries": ["DE"],
@@ -284,6 +368,12 @@
     "tags": ["Gevangeniskleding", "Gevangenis", "Prisoner", "Inmate uniforms", "Jail"]
   },
   {
+    "name": "Bieco Legerdump",
+    "url": "https://bieco.nl/product-categorie/legerkleding/",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
     "name": "BigTot",
     "url": "https://www.etsy.com/pl/shop/BigTot",
     "countries": ["US"],
@@ -294,6 +384,12 @@
     "url": "https://www.bllenterprises.com/",
     "countries": ["US"],
     "categories": ["Gags", "Cuffs & Restraints"]
+  },
+  {
+    "name": "Bitco Workwear",
+    "url": "https://bitcoworkwear.be/collections/elka-fishing",
+    "countries": ["BE"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Bizarre",
@@ -345,11 +441,23 @@
     "tags": ["Care & Maintenance", "Cuffs & Restraints", "DIY & Repair Supplies", "Gags", "Gas Masks & Connectors", "Harnesses", "Impact Play", "Leather", "Pup & Pet Play", "Sleepsacks & Straitjackets", "Underwear"]
   },
   {
+    "name": "Bleachers and Co.",
+    "url": "https://www.bleachers.co.uk/collections/6-7",
+    "countries": ["GB"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Bock Leder",
     "url": "https://www.bockleder.de/index.php",
     "countries": ["DE"],
     "categories": ["Leather", "PVC & Vinyl"],
     "tags": ["Underwear"]
+  },
+  {
+    "name": "Body Aware",
+    "url": "https://bodyaware.com/collections/mens-underwear",
+    "countries": ["US"],
+    "categories": ["Underwear"]
   },
   {
     "name": "BondageRope.EU",
@@ -385,6 +493,12 @@
     "tags": ["Casual & Streetwear", "Sportswear"]
   },
   {
+    "name": "Breathless UK",
+    "url": "https://www.breathless.uk.com/contents/en-uk/d15_mens_uniforms.html",
+    "countries": ["GB"],
+    "categories": ["Rubber & Latex", "Army"]
+  },
+  {
     "name": "Breedwell",
     "url": "https://breedwell.com/",
     "countries": ["US"],
@@ -398,11 +512,41 @@
     "tags": ["Care & Maintenance", "Sleepsacks & Straitjackets", "Superhero / Zentai", "Underwear"]
   },
   {
+    "name": "Bundeswehr und mehr",
+    "url": "https://www.bundeswehr-und-mehr.de/bekleidung/kombis-sets/panzerkombis",
+    "countries": ["DE"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Butcherei Lindinger",
     "url": "https://www.butcherei.com/",
     "countries": ["DE"],
     "categories": ["Leather", "Rubber & Latex"],
     "tags": ["Care & Maintenance", "Chastity", "Cuffs & Restraints", "Harnesses", "Impact Play", "Neoprene", "Pup & Pet Play", "Underwear"]
+  },
+  {
+    "name": "BUWEOS",
+    "url": "https://buweos.de/bekleidung__Flecktarn",
+    "countries": ["DE"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "BuyLeatherOnline",
+    "url": "https://buyleatheronline.com/en/60-leather-strips",
+    "countries": ["IT"],
+    "categories": ["DIY & Repair Supplies"]
+  },
+  {
+    "name": "BW Online Shop",
+    "url": "https://www.bw-online-shop.com/themenwelt/gebraucht/gebrauchte-bekleidung.html",
+    "countries": ["DE"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "CAMO – Günter Ctortnik",
+    "url": "https://www.camo.co.at/de/bekleidung/neuere-bekleidung",
+    "countries": ["AT"],
+    "categories": ["Army"]
   },
   {
     "name": "Candy Coated Kink",
@@ -412,10 +556,34 @@
     "tags": ["Rubber & Latex", "Vacbeds & Vacuum Gear"]
   },
   {
+    "name": "Carinthia",
+    "url": "https://www.carinthia.eu/en/garments/combat_garments/",
+    "countries": ["AT"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Carrara Designs",
     "url": "https://carrara-designs.be/",
     "countries": ["BE"],
     "categories": ["Chastity"]
+  },
+  {
+    "name": "CDM Bedrijfskleding",
+    "url": "https://cdm-bedrijfskleding.nl/werkkleding/overalls/thermo-overalls.html",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "CH-Armee-Shop",
+    "url": "https://www.armeeshop.ch/de/42-hosen-unterwaesche",
+    "countries": ["CH"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Cheap-Workwear.com",
+    "url": "https://cheap-workwear.com/brands/blaaklader/blaklader-bib-braces",
+    "countries": ["DK"],
+    "categories": ["Workwear"]
   },
   {
     "name": "CheapLubes",
@@ -445,6 +613,18 @@
     "tags": ["Chastity", "Electro", "Pup & Pet Play", "Rope & Shibari", "Toys"]
   },
   {
+    "name": "Clawgear",
+    "url": "https://www.clawgear.com/en/c/clothing/",
+    "countries": ["AT"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Cliff Keen Wrestling",
+    "url": "https://cliffkeen.com/collections/mens-singlets",
+    "countries": ["US"],
+    "categories": ["Sportswear"]
+  },
+  {
     "name": "Clone Zone",
     "url": "https://www.clonezonedirect.co.uk/",
     "countries": ["UK"],
@@ -472,6 +652,12 @@
     "tags": ["Lube", "Glijmiddel", "Glijmiddelen", "Water-based", "Waterbasis", "Silicone-based", "Siliconenbasis"]
   },
   {
+    "name": "Condor Outdoor",
+    "url": "https://condoroutdoor.com/collections/tactical-vests",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Crackstuffers",
     "url": "https://crackstuffers.com/",
     "countries": ["UK"],
@@ -484,11 +670,23 @@
     "categories": ["Toys"]
   },
   {
+    "name": "Crisiswear",
+    "url": "https://crisiswear.com/collections/vests",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "CrunchyCurl",
     "url": "https://crunchycurl.com/",
     "countries": ["DE"],
     "categories": ["Furry", "Harnesses"],
     "tags": ["Cuffs & Restraints"]
+  },
+  {
+    "name": "Crye Precision",
+    "url": "https://www.cryeprecision.com/products/uniforms",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Cuddle Kingdom",
@@ -508,6 +706,18 @@
     "countries": ["DE"],
     "categories": ["Cuffs & Restraints"],
     "tags": ["Harnesses", "Leather", "Rubber & Latex"]
+  },
+  {
+    "name": "Cyberdog",
+    "url": "https://cyberdog.net/collections/mens-bottoms",
+    "countries": ["GB"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Côté Pro",
+    "url": "https://www.cotepro.fr/30-combinaison-travail",
+    "countries": ["FR"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Dark-Ink",
@@ -536,6 +746,12 @@
     "countries": ["UK"],
     "categories": ["Art & Illustration"],
     "tags": ["Prints", "Kunst"]
+  },
+  {
+    "name": "DEMOBAZA",
+    "url": "https://www.demobaza.com/collections/vests-demoman",
+    "countries": ["BG"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Despair Lab",
@@ -567,6 +783,18 @@
     "url": "https://diaperu.com/",
     "countries": ["CN"],
     "categories": ["ABDL"]
+  },
+  {
+    "name": "Dickfashion",
+    "url": "https://dickfashion.com/en/collections/sportswear",
+    "countries": ["SE"],
+    "categories": ["Sportswear"]
+  },
+  {
+    "name": "Didi’s Outdoor & Armeeshop",
+    "url": "https://www.armeeshop.at/collections/kleidung",
+    "countries": ["AT"],
+    "categories": ["Army"]
   },
   {
     "name": "Dirtbike Xpress",
@@ -608,6 +836,12 @@
     "tags": ["Chastity", "Cuffs & Restraints", "Electro", "Gags", "Gas Masks & Connectors", "Impact Play", "Leather", "Neoprene", "Playroom", "Pup & Pet Play", "Rope & Shibari", "Toys"]
   },
   {
+    "name": "Dutch Defence Store",
+    "url": "https://www.dutchdefencestore.com/kleding/broeken/",
+    "countries": ["NL"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "E-Stim Systems",
     "url": "https://www.e-stim.co.uk/index.php",
     "countries": ["UK"],
@@ -619,6 +853,12 @@
     "countries": ["US"],
     "categories": ["Rubber & Latex"],
     "tags": ["Underwear"]
+  },
+  {
+    "name": "Ecareprotect",
+    "url": "https://www.ecareprotect.be/nl/werkkledij-werkschoenen/werkkledij/overalls/",
+    "countries": ["BE"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Edge O Matic",
@@ -642,11 +882,23 @@
     "categories": ["Electro"]
   },
   {
+    "name": "ElinHarness",
+    "url": "https://elinharness.com/collections/gags",
+    "countries": ["UA"],
+    "categories": ["Gags", "Cuffs & Restraints"]
+  },
+  {
     "name": "Encased Latex",
     "url": "https://encasedlatex.bigcartel.com/",
     "countries": ["UK"],
     "categories": ["Sleepsacks & Straitjackets", "Rubber & Latex"],
     "tags": ["Vacbeds & Vacuum Gear", "Encasedgear", "Skinsack"]
+  },
+  {
+    "name": "Enfin Levé",
+    "url": "https://enfinleve.com/collections/technical-pants",
+    "countries": ["PL"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "EOD Gear",
@@ -660,6 +912,12 @@
     "countries": ["FR"],
     "categories": ["Impact Play"],
     "tags": ["Paddles", "Floggers", "Zwepen"]
+  },
+  {
+    "name": "Eromale",
+    "url": "https://eromale.com/en/neoprene",
+    "countries": [],
+    "categories": ["Neoprene"]
   },
   {
     "name": "Erostek",
@@ -779,6 +1037,13 @@
     "categories": ["General"]
   },
   {
+    "name": "Fets Fash",
+    "url": "https://www.fets-fash.com/",
+    "countries": ["DE"],
+    "categories": ["Spandex & Lycra"],
+    "tags": ["Superhero / Zentai"]
+  },
+  {
     "name": "Fetters",
     "url": "https://fetters.co.uk/",
     "countries": ["UK"],
@@ -793,11 +1058,23 @@
     "tags": ["Chastity", "Gags", "Harnesses", "Pup & Pet Play"]
   },
   {
+    "name": "First Tactical",
+    "url": "https://www.firsttactical.com/collections/mens-pants",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "FKME",
     "url": "https://fkmemerch.com/",
     "countries": ["UK"],
     "categories": ["Underwear"],
     "tags": ["Art & Illustration", "Harnesses"]
+  },
+  {
+    "name": "Floggers.com",
+    "url": "https://www.floggers.com/",
+    "countries": ["US"],
+    "categories": ["Impact Play"]
   },
   {
     "name": "Flurb",
@@ -859,6 +1136,12 @@
     "tags": ["Casual & Streetwear", "Cuffs & Restraints", "Gags", "Harnesses", "Impact Play", "Leather", "Pup & Pet Play", "Toys", "Underwear"]
   },
   {
+    "name": "FUN FACTORY",
+    "url": "https://en.funfactory.com/collections/anal-toys",
+    "countries": ["DE"],
+    "categories": ["Toys"]
+  },
+  {
     "name": "Furrjoi",
     "url": "https://furrjoi.com/",
     "countries": ["CN"],
@@ -905,6 +1188,19 @@
     "tags": ["Casual & Streetwear", "Underwear", "Legerkleding", "Militair", "Military"]
   },
   {
+    "name": "Gibbon Black",
+    "url": "https://www.gibbonblack.com/",
+    "countries": [],
+    "categories": ["Pup & Pet Play"],
+    "tags": ["Neoprene"]
+  },
+  {
+    "name": "GoMilitar",
+    "url": "https://www.gomilitar.com/collections/surplus-parkas-with-liner",
+    "countries": ["LT"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Greedy Cluster",
     "url": "https://greedycluster.com/",
     "countries": ["US"],
@@ -917,6 +1213,18 @@
     "countries": ["DE"],
     "categories": ["Art & Illustration"],
     "tags": ["Prints", "Kunst"]
+  },
+  {
+    "name": "Grundéns Europe",
+    "url": "https://eu.grundens.com/collections/commercial-grade-bibs",
+    "countries": ["SE"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Guerrilla-Group",
+    "url": "https://www.guerrilla-group.co/collections/dir-all",
+    "countries": ["TW"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Gun Oil",
@@ -946,6 +1254,12 @@
     "tags": ["Neoprene"]
   },
   {
+    "name": "Helly Hansen Workwear",
+    "url": "https://www.hhworkwear.com/nl_nl_ww/concepts/hivis/uc-me",
+    "countries": ["NO"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Hero’s Time",
     "url": "https://www.herostime.com/",
     "countries": ["CN"],
@@ -959,10 +1273,22 @@
     "tags": ["Care & Maintenance"]
   },
   {
+    "name": "HG Industries",
+    "url": "https://holygrail.id/",
+    "countries": ["ID"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Holy Trainer",
     "url": "https://www.holytrainer.com/male-chastity-device/male-chastity-device.asp",
     "countries": ["SW"],
     "categories": ["Chastity"]
+  },
+  {
+    "name": "HomoLondon",
+    "url": "https://www.homolondon.com/",
+    "countries": ["GB"],
+    "categories": ["Casual & Streetwear"]
   },
   {
     "name": "Homoware",
@@ -1005,6 +1331,19 @@
     "tags": ["Gags", "Harnesses", "Impact Play", "Underwear"]
   },
   {
+    "name": "Hyena Agenda",
+    "url": "https://hyena-agenda.com/",
+    "countries": ["US"],
+    "categories": ["Furry"],
+    "tags": ["Casual & Streetwear"]
+  },
+  {
+    "name": "HYPEBROTHER",
+    "url": "https://www.hypebrother.com/headwear.html",
+    "countries": [],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "IEM Paris",
     "url": "https://www.iem.fr/fr/",
     "countries": ["FR"],
@@ -1019,11 +1358,23 @@
     "tags": ["Care & Maintenance", "Chastity", "Cuffs & Restraints", "Electro", "Gags", "Harnesses", "Impact Play", "Machines & Automation", "Playroom", "Toys", "Underwear"]
   },
   {
+    "name": "Inner Sanctum",
+    "url": "https://www.innersanctumonline.com/en/",
+    "countries": ["DE"],
+    "categories": ["Rubber & Latex", "Army"]
+  },
+  {
     "name": "Into Latex",
     "url": "https://www.into-latex.co.uk/",
     "countries": ["UK"],
     "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
     "tags": ["Care & Maintenance", "Electro", "Underwear", "Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
+  },
+  {
+    "name": "Invader Gear",
+    "url": "https://www.invadergear.com/en/c/clothing/",
+    "countries": ["AT"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Invincible Rubber",
@@ -1072,6 +1423,12 @@
     "categories": ["Poppers & Enhancers"]
   },
   {
+    "name": "Kapow Meggings",
+    "url": "https://kapowmeggings.com/",
+    "countries": ["US"],
+    "categories": ["Spandex & Lycra"]
+  },
+  {
     "name": "KB3D",
     "url": "https://www.kb3d.co.uk/",
     "countries": ["UK"],
@@ -1084,6 +1441,12 @@
     "categories": ["Vacbeds & Vacuum Gear", "Inflatables"],
     "aliases": ["Qianzhik"],
     "tags": ["Gags", "Gas Masks & Connectors"]
+  },
+  {
+    "name": "Kiiroo",
+    "url": "https://www.kiiroo.com/nl/collections/keon-collection",
+    "countries": ["NL"],
+    "categories": ["Machines & Automation"]
   },
   {
     "name": "KINK-OV-GEAR",
@@ -1139,6 +1502,12 @@
     "tags": ["Casual & Streetwear", "Harnesses", "PVC & Vinyl"]
   },
   {
+    "name": "KinkyRubberDoc",
+    "url": "https://kinkyrubberdoc.com/product-category/gas-mask/4-lens-covers/",
+    "countries": ["US"],
+    "categories": ["Gas Masks & Connectors"]
+  },
+  {
     "name": "Kinky Stuff Made",
     "url": "https://kinkystuffmade.com/",
     "countries": ["DE"],
@@ -1164,6 +1533,30 @@
     "url": "https://knotme.eu/",
     "countries": ["PL"],
     "categories": ["Toys"]
+  },
+  {
+    "name": "Kolzen Arbeitsschutz",
+    "url": "https://arbeitsschutz-arbeitskleidung.de/Arbeitskleidung/Overalls/Winteroverall/",
+    "countries": ["DE"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "KONSTANT",
+    "url": "https://www.konstant.at/produkte/warnschutz",
+    "countries": ["AT"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "KOX",
+    "url": "https://www.kox-direct.de/forst/forst-arbeitskleidung-forstbekleidung/schnittschutzhosen-schnittschutzhose?otpwebsalecat=true",
+    "countries": ["DE"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Krähe Workwear",
+    "url": "https://www.kraehe.de/zunftartikel/zunfthosen/zunfthosen-mit-schlag/",
+    "countries": ["DE"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Kudu Voodoo",
@@ -1299,6 +1692,24 @@
     "categories": ["Gags"]
   },
   {
+    "name": "LeatherWerks",
+    "url": "https://leatherwerks.com/",
+    "countries": ["US"],
+    "categories": ["Leather"]
+  },
+  {
+    "name": "Legerdumphandel.nl",
+    "url": "https://www.legerdumphandel.nl/kleding/onderkleding/lange-broek/",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Legerdump Weert",
+    "url": "https://www.legerdumpweert.nl/Jassen",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Libidex",
     "url": "https://libidex.com/",
     "countries": ["UK"],
@@ -1344,6 +1755,18 @@
     "tags": ["Lube", "Glijmiddel", "Glijmiddelen", "Water-based", "Waterbasis", "Silicone-based", "Siliconenbasis"]
   },
   {
+    "name": "M-Tac Polska",
+    "url": "https://m-tac.pl/produkty/odziez-taktyczna-militarna-outdoorowa-survivalowa/spodnie-trekkingowe-taktyczne-wojskowe-moro-bojowki/spodnie-taktyczne/2-181",
+    "countries": ["PL"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Machine56",
+    "url": "https://machine56.com/collections/all",
+    "countries": ["ID"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Maciag Offroad",
     "url": "https://www.maciag-offroad.com/",
     "countries": ["DE"],
@@ -1360,6 +1783,12 @@
     "name": "Mature Metal",
     "url": "https://www.maturemetal.com/",
     "countries": ["US"],
+    "categories": ["Chastity"]
+  },
+  {
+    "name": "MChastity",
+    "url": "https://mchastity.com/collections/custom-chastity",
+    "countries": [],
     "categories": ["Chastity"]
   },
   {
@@ -1384,6 +1813,13 @@
     "tags": ["Harnesses", "Rubber & Latex"]
   },
   {
+    "name": "Men Spandex",
+    "url": "https://menspandex.com/",
+    "countries": [],
+    "categories": ["Spandex & Lycra"],
+    "tags": ["Superhero / Zentai"]
+  },
+  {
     "name": "MEO",
     "url": "https://www.meo.de/nl/",
     "countries": ["DE"],
@@ -1397,11 +1833,54 @@
     "categories": ["Gags"]
   },
   {
+    "name": "Militaria.it",
+    "url": "https://www.militaria.it/abbigliamento-militare/",
+    "countries": ["IT"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Military 1st",
+    "url": "https://www.military1st.eu/clothing/men/shirts/combat",
+    "countries": ["GB"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Military Collectibles 4U",
+    "url": "https://www.militarycollectibles4u.nl/c-1758418/overalls/",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Military Mart",
+    "url": "https://www.militarymart.co.uk/collections/coveralls-flight-suits",
+    "countries": ["GB"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Military Surplus Europe",
+    "url": "https://www.militarysurplus.eu/eng_m_Military-Surplus_Romania_Used-Clothing-37458.html",
+    "countries": ["RO"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Militärbestände Schult",
+    "url": "https://www.militaerbestaende-schult.de/Bekleidung/Jacken/",
+    "countries": ["DE"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Mince",
     "url": "https://www.mince.nl/",
     "countries": ["NL"],
     "categories": ["General", "Impact Play"],
     "tags": ["Chastity", "Cuffs & Restraints", "Electro", "Gags", "Leather", "Rope & Shibari", "Rubber & Latex", "Underwear"]
+  },
+  {
+    "name": "Mintt",
+    "url": "https://mintt.co.uk/shop/",
+    "countries": ["GB"],
+    "categories": ["Impact Play"],
+    "tags": ["Cuffs & Restraints"]
   },
   {
     "name": "Mister B",
@@ -1523,11 +2002,23 @@
     "categories": ["Toys"]
   },
   {
+    "name": "Neo4ic",
+    "url": "https://neo4ic.com/collections/jacket-collection",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "NeoflyArt",
     "url": "https://www.etsy.com/shop/NeoflyArt",
     "countries": ["DE"],
     "categories": ["Art & Illustration"],
     "tags": ["Prints", "Kunst"]
+  },
+  {
+    "name": "NEOMACHI",
+    "url": "https://neomachi.com/collections/all?filter.p.tag=Techwear",
+    "countries": ["NL"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Neosteel",
@@ -1568,6 +2059,12 @@
     "countries": ["US"],
     "categories": ["DIY & Repair Supplies"],
     "tags": ["Latex sheeting", "Latexfolie", "Gereedschap", "Tools"]
+  },
+  {
+    "name": "Northbound Leather",
+    "url": "https://northbound.com/",
+    "countries": ["CA"],
+    "categories": ["Leather"]
   },
   {
     "name": "Nothosaur",
@@ -1612,6 +2109,12 @@
     "url": "https://onesiesdownunder.com/",
     "countries": ["US"],
     "categories": ["ABDL"]
+  },
+  {
+    "name": "Outlaw Racing",
+    "url": "https://www.outlawracing.nl/motorcross-kleding",
+    "countries": ["NL"],
+    "categories": ["MX Gear"]
   },
   {
     "name": "Oxballs",
@@ -1683,6 +2186,12 @@
     "tags": ["Lube", "Glijmiddel", "Glijmiddelen", "Water-based", "Waterbasis", "Silicone-based", "Siliconenbasis"]
   },
   {
+    "name": "Plastikhosen",
+    "url": "https://plastikhosen.com/en/collections/pvc-bekleidung",
+    "countries": ["DE"],
+    "categories": ["PVC & Vinyl"]
+  },
+  {
     "name": "Polymorphe",
     "url": "https://polymorphe.com/",
     "countries": ["CA"],
@@ -1722,6 +2231,12 @@
     "categories": ["ABDL"]
   },
   {
+    "name": "Proforto",
+    "url": "https://proforto.nl/werkkleding/werkjassen/pilotenjassen",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Provocateur",
     "url": "https://www.provocateur.shop/",
     "countries": ["NL"],
@@ -1729,10 +2244,35 @@
     "tags": ["Cuffs & Restraints", "Gags", "Harnesses", "Impact Play", "Underwear"]
   },
   {
+    "name": "Prowler",
+    "url": "https://www.prowler.co.uk/",
+    "countries": ["GB"],
+    "categories": ["General"]
+  },
+  {
+    "name": "Psylo",
+    "url": "https://psylofashion.com/collections/cyberpunk-clothing/men",
+    "countries": ["GB"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Pump!",
     "url": "https://wearpump.com/int/",
     "countries": ["CA"],
     "categories": ["Underwear"],
+    "tags": ["Harnesses"]
+  },
+  {
+    "name": "Puppy-Store",
+    "url": "https://puppy-store.de/",
+    "countries": ["DE"],
+    "categories": ["Pup & Pet Play"]
+  },
+  {
+    "name": "Puppy Play Expert",
+    "url": "https://puppyplayexpert.com/",
+    "countries": [],
+    "categories": ["Pup & Pet Play"],
     "tags": ["Harnesses"]
   },
   {
@@ -1782,6 +2322,12 @@
     "categories": ["Pup & Pet Play"]
   },
   {
+    "name": "RAVEMORE BERLIN",
+    "url": "https://www.ravemoreberlin.com/collections/bottoms",
+    "countries": ["DE"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "RB Originals",
     "url": "https://www.rboriginals.com/webshop/index.php",
     "countries": ["FR"],
@@ -1794,10 +2340,22 @@
     "categories": ["Sportswear"]
   },
   {
+    "name": "Rearz",
+    "url": "https://ca.rearz.ca/",
+    "countries": ["CA"],
+    "categories": ["ABDL"]
+  },
+  {
     "name": "Reborn Ropes",
     "url": "https://www.rebornropes.com/",
     "countries": ["UK"],
     "categories": ["Rope & Shibari"]
+  },
+  {
+    "name": "Recon Company",
+    "url": "https://www.recon-company.com/en/protective-tactical-equipment/chest-riggs",
+    "countries": ["DE"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Reduktionfan shop",
@@ -1817,6 +2375,37 @@
     "countries": ["UK"],
     "categories": ["General"],
     "tags": ["Care & Maintenance", "Chastity", "Cuffs & Restraints", "Electro", "Gags", "Gas Masks & Connectors", "Harnesses", "Impact Play", "Leather", "Pup & Pet Play", "Rubber & Latex", "Sleepsacks & Straitjackets", "Toys", "Underwear"]
+  },
+  {
+    "name": "Research and Desire",
+    "url": "https://www.researchanddesire.com/collections/frontpage",
+    "countries": ["CA"],
+    "categories": ["Machines & Automation"]
+  },
+  {
+    "name": "Restrict Gear",
+    "url": "https://restrictgear.com/leather-bondage-restraints/",
+    "countries": ["GB"],
+    "categories": ["Cuffs & Restraints"],
+    "tags": ["Leather"]
+  },
+  {
+    "name": "Rizwards Leather",
+    "url": "https://www.rizwardsleather.com/collections/sleep-sack",
+    "countries": ["GB"],
+    "categories": ["Sleepsacks & Straitjackets"]
+  },
+  {
+    "name": "RJ Army",
+    "url": "https://www.rjarmy.nl/product-categorie/dumpstore/defensie-spullen/",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "RMI Forsttechnik",
+    "url": "https://rmi-forsttechnik.at/zubehoer-fuer-holzfaeller/pfanner-forst-schutzbekleidung/",
+    "countries": ["AT"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Rob Shop",
@@ -1839,6 +2428,19 @@
     "tags": ["Care & Maintenance", "Electro", "Gags", "Toys"]
   },
   {
+    "name": "Rough Trade Gear",
+    "url": "https://www.roughtradegear.com/",
+    "countries": ["US"],
+    "categories": ["General"],
+    "tags": ["Harnesses", "Neoprene"]
+  },
+  {
+    "name": "Royal Dump",
+    "url": "https://www.royaldump.nl/kleding/jassen/",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Rub Addiction",
     "url": "https://www.rubaddiction.com/",
     "countries": ["DE"],
@@ -1851,6 +2453,12 @@
     "countries": ["NL"],
     "categories": ["Rubber & Latex", "DIY & Repair Supplies"],
     "tags": ["Care & Maintenance", "Underwear", "Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
+  },
+  {
+    "name": "Rubber55",
+    "url": "https://rubber55.co.uk/collections/made-to-order-1",
+    "countries": ["GB"],
+    "categories": ["Rubber & Latex"]
   },
   {
     "name": "Rubber Dutch",
@@ -1892,11 +2500,25 @@
     "tags": ["Underwear"]
   },
   {
+    "name": "Rubbermagic",
+    "url": "https://www.rubbermagic.de/Shop/Infalatable-latex-sacks--inflatable-latex-masks--inflatable-gloves--inflatable-latex-clothing--inflatable-latex-accessories/?language=en",
+    "countries": ["DE"],
+    "categories": ["Inflatables"],
+    "tags": ["Rubber & Latex"]
+  },
+  {
     "name": "Rubber Paws",
     "url": "https://www.rubberpaws.co.uk/shop",
     "countries": ["UK"],
     "categories": ["Rubber & Latex"],
     "tags": ["Inflatables"]
+  },
+  {
+    "name": "Rubber Rabbit",
+    "url": "https://rubberrabbit.it/en/product/vac-bed/",
+    "countries": ["IT"],
+    "categories": ["Vacbeds & Vacuum Gear"],
+    "tags": ["Rubber & Latex"]
   },
   {
     "name": "Rubber Tech Clothing",
@@ -1917,11 +2539,30 @@
     "categories": ["Leather"]
   },
   {
+    "name": "Safetec Direct",
+    "url": "https://www.safetecdirect.co.uk/hi-vis/hi-vis-overalls/orange-hi-vis-overalls",
+    "countries": ["GB"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Savotta",
+    "url": "https://www.savotta.fi/collections/combat-gear",
+    "countries": ["FI"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Saxos",
     "url": "https://men.saxos.eu/",
     "countries": ["PL"],
     "categories": ["Leather"],
     "tags": ["Gags", "Harnesses", "Toys"]
+  },
+  {
+    "name": "SCALLYCHAV",
+    "url": "https://www.scallychav.co.uk/collections/shiny-nylon",
+    "countries": ["GB"],
+    "categories": ["Nylon"],
+    "tags": ["Casual & Streetwear"]
   },
   {
     "name": "Scrapyard leather",
@@ -1955,6 +2596,12 @@
     "countries": ["UK"],
     "categories": ["Machines & Automation", "Electro", "Vacbeds & Vacuum Gear"],
     "tags": ["Harnesses"]
+  },
+  {
+    "name": "SERMILITAR",
+    "url": "https://sermilitar.store/en-eu/collections/pants",
+    "countries": ["ES"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Sew Dog",
@@ -2048,10 +2695,22 @@
     "categories": ["Sportswear"]
   },
   {
+    "name": "SnickersUK",
+    "url": "https://www.snickersuk.com/product-category/worksuits-overalls/",
+    "countries": ["GB"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Space Pup Silver",
     "url": "https://spacepupsilver.com/",
     "countries": ["UK"],
     "categories": ["Art & Illustration"]
+  },
+  {
+    "name": "SparkQAC",
+    "url": "https://www.etsy.com/shop/SparkQAC",
+    "countries": ["PL"],
+    "categories": ["Gas Masks & Connectors"]
   },
   {
     "name": "Spartas Harness",
@@ -2093,6 +2752,12 @@
     "categories": ["Chastity"]
   },
   {
+    "name": "Stormline",
+    "url": "https://www.stormlinegear.com/shop/waterproof-bib-and-brace/",
+    "countries": ["NZ"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Strait Jacket Shop",
     "url": "https://www.etsy.com/shop/StraitJacketShop",
     "countries": [],
@@ -2124,6 +2789,12 @@
     "tags": ["Cuffs & Restraints", "Gags", "Sleepsacks & Straitjackets"]
   },
   {
+    "name": "Stu’s Creation Station",
+    "url": "https://www.stuscreationstation.co.uk/shop/pyrography/lgbt-artwork",
+    "countries": ["GB"],
+    "categories": ["Art & Illustration"]
+  },
+  {
     "name": "StyleFetish",
     "url": "https://stylefetish.de/",
     "countries": ["DE"],
@@ -2137,6 +2808,30 @@
     "tags": ["Latex sheeting", "Latexfolie", "Latex per meter", "Latex meterware"]
   },
   {
+    "name": "Surplus and Outdoors",
+    "url": "https://www.surplusandoutdoors.com/military-clothing/flight-afv-suits.html",
+    "countries": ["GB"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Surplus Hector",
+    "url": "https://surplushector.fr/vetements-militaires/tenues-de-combat",
+    "countries": ["FR"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Surplus Quartermasters",
+    "url": "https://surplusqm.com/collections/british-army-surplus-uk",
+    "countries": ["GB"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "Sweet Candy Fursuits",
+    "url": "https://sweetcandyfursuits.com/nl/shop/",
+    "countries": ["PL"],
+    "categories": ["Furry"]
+  },
+  {
     "name": "SwisOk",
     "url": "http://swisok.com/",
     "countries": ["CN"],
@@ -2148,6 +2843,12 @@
     "countries": ["US"],
     "categories": ["Lubricants"],
     "tags": ["Lube", "Glijmiddel", "Glijmiddelen", "Water-based", "Waterbasis", "Silicone-based", "Siliconenbasis", "SwissNavy"]
+  },
+  {
+    "name": "TACWRK",
+    "url": "https://www.tacwrk.com/en/clothing/pants",
+    "countries": ["DE"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "TailEnds",
@@ -2174,6 +2875,12 @@
     "countries": ["UA"],
     "categories": ["Leather", "Pup & Pet Play"],
     "tags": ["Harnesses"]
+  },
+  {
+    "name": "Techwear UK",
+    "url": "https://techwear-uk.com/collections/tactical-vests",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
   },
   {
     "name": "Terginum",
@@ -2210,6 +2917,12 @@
     "tags": ["Chastity", "Cuffs & Restraints", "Gags", "Impact Play", "Toys", "Underwear"]
   },
   {
+    "name": "The Leather Tanners",
+    "url": "https://theleathertanners.co.uk/category/full-body-bondage/straitjackets",
+    "countries": ["GB"],
+    "categories": ["Sleepsacks & Straitjackets"]
+  },
+  {
     "name": "The London Tanners",
     "url": "https://thelondontanners.com/",
     "countries": ["NL"],
@@ -2217,11 +2930,29 @@
     "tags": ["Paddles"]
   },
   {
+    "name": "The Pup Play Hub",
+    "url": "https://www.thepupplayhub.com/collections/custom-pup-hoods",
+    "countries": ["GB"],
+    "categories": ["Pup & Pet Play"]
+  },
+  {
+    "name": "The Rainbow Collective — Leather & Kink",
+    "url": "https://www.therainbowcollective.co/collections/leather-kink",
+    "countries": ["AU"],
+    "categories": ["Art & Illustration"]
+  },
+  {
     "name": "The Slag Room",
     "url": "https://gayart.shop/",
     "countries": ["NL"],
     "categories": ["Art & Illustration"],
     "tags": ["Prints", "Kunst"]
+  },
+  {
+    "name": "The Tail Company",
+    "url": "https://thetailcompany.com/",
+    "countries": ["GB"],
+    "categories": ["Furry"]
   },
   {
     "name": "Timoteo",
@@ -2251,11 +2982,29 @@
     "tags": ["Chastity"]
   },
   {
+    "name": "Totalprotex",
+    "url": "https://www.totalprotex.nl/collections/thermo-diepvries-overalls",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Toy Versand",
     "url": "https://shop.toy-versand.com/en/index?language=en",
     "countries": ["DE"],
     "categories": ["General"],
     "tags": ["Cuffs & Restraints", "Electro", "Leather", "Neoprene", "Pup & Pet Play", "Rubber & Latex", "Toys"]
+  },
+  {
+    "name": "TRIPP NYC",
+    "url": "https://trippnyc.com/collections/darkstreet-1",
+    "countries": ["US"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
+    "name": "Tsurineko",
+    "url": "https://shop.tsurineko.org/nl",
+    "countries": ["BE"],
+    "categories": ["Rope & Shibari"]
   },
   {
     "name": "Tuftsquad",
@@ -2353,6 +3102,18 @@
     "tags": ["Care & Maintenance"]
   },
   {
+    "name": "USA Dump",
+    "url": "https://www.usadump.nl/legerdump/kleding",
+    "countries": ["NL"],
+    "categories": ["Army"]
+  },
+  {
+    "name": "USArmy-Store.de",
+    "url": "https://www.usarmy-store.de/Kombis",
+    "countries": ["DE"],
+    "categories": ["Army"]
+  },
+  {
     "name": "US Jail Supply",
     "url": "https://www.usjailsupply.com/category_s/1844.htm",
     "countries": ["US"],
@@ -2373,6 +3134,12 @@
     "tags": ["Underwear"]
   },
   {
+    "name": "Varusteleka",
+    "url": "https://varusteleka.com/en-eu/collections/military-surplus-clothing-and-accessories",
+    "countries": ["FI"],
+    "categories": ["Army"]
+  },
+  {
     "name": "Vast",
     "url": "https://www.vast.de/en",
     "countries": ["DE"],
@@ -2384,6 +3151,18 @@
     "url": "https://venusformen.com/",
     "countries": ["US"],
     "categories": ["Machines & Automation"]
+  },
+  {
+    "name": "Veys Bedrijfskleding",
+    "url": "https://www.veysbedrijfskleding.be/categorie/werkkleding/zaagkleding/",
+    "countries": ["BE"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Victor Hensel-Coe — Second Skin",
+    "url": "https://victorhenselcoe.com/collections/second-skin",
+    "countries": ["DE"],
+    "categories": ["Art & Illustration"]
   },
   {
     "name": "Villain garcon",
@@ -2405,10 +3184,34 @@
     "categories": ["General"]
   },
   {
+    "name": "Waibel Workwear",
+    "url": "https://www.waibel.at/jacken/warnschutzjacken/",
+    "countries": ["AT"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Wear2work",
+    "url": "https://www.wear2work.nl/collections/overalls-reflecterend",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
+  },
+  {
     "name": "Weredog",
     "url": "https://weredog.co.uk/",
     "countries": ["UK"],
     "categories": ["Toys"]
+  },
+  {
+    "name": "Werkgoed",
+    "url": "https://www.werkgoed.nl/product-categorie/werkkleding/overalls/",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
+  },
+  {
+    "name": "Werkkledij.be",
+    "url": "https://werkkledij.be/werkkledij/overalls",
+    "countries": ["BE"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Werkkleding.com",
@@ -2416,6 +3219,12 @@
     "countries": ["NL"],
     "categories": ["Workwear"],
     "tags": ["Werkkleding", "Overall"]
+  },
+  {
+    "name": "Werkspijkerbroek.nl",
+    "url": "https://werkspijkerbroek.nl/product-categorie/werkkleding/rwskleding/",
+    "countries": ["NL"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Westward Bound",
@@ -2431,10 +3240,28 @@
     "categories": ["Rubber & Latex"]
   },
   {
+    "name": "Whips by Wolf",
+    "url": "https://whipsbywolf.com/en",
+    "countries": ["NL"],
+    "categories": ["Impact Play"]
+  },
+  {
+    "name": "Wicked Sensual Care",
+    "url": "https://wickedsensualcare.com/collections/lubricants",
+    "countries": ["US"],
+    "categories": ["Lubricants"]
+  },
+  {
     "name": "Wolfstryker Leather",
     "url": "https://wolfstryker-leather.myshopify.com/",
     "countries": ["US"],
     "categories": ["Leather", "Impact Play", "Cuffs & Restraints"]
+  },
+  {
+    "name": "Work & Wear Direct",
+    "url": "https://www.workandweardirect.co.uk/product-category/rail-hi-vis-clothing/rail-hi-vis-coveralls-bibs-braces/",
+    "countries": ["GB"],
+    "categories": ["Workwear"]
   },
   {
     "name": "Workwear Express",
@@ -2484,10 +3311,28 @@
     "categories": ["Rubber & Latex"]
   },
   {
+    "name": "Zentai-Zentai",
+    "url": "https://www.zentai-zentai.com/",
+    "countries": ["CN"],
+    "categories": ["Superhero / Zentai"]
+  },
+  {
+    "name": "ZOLNAR",
+    "url": "https://zolnar.com/collections/tech-wear-clothing",
+    "countries": ["LV"],
+    "categories": ["Tactical & Tech Gear"]
+  },
+  {
     "name": "Éditions H&O",
     "url": "https://ho-editions.com/auteurs/patrick-fillion/",
     "countries": ["FR"],
     "categories": ["Art & Illustration"],
     "tags": ["Illustraties", "Comics"]
+  },
+  {
+    "name": "’t Amerikaantje",
+    "url": "https://amerikaantje.be/product-category/kleding/jassen/militaire-jassen/",
+    "countries": ["BE"],
+    "categories": ["Army"]
   }
 ]
