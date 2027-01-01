@@ -28,6 +28,13 @@
     "description": "Story-led recordings, including the fictional radio broadcasts of SINK FM. Each post has its own tags."
   },
   {
+    "name": "GimpyPup — Hypno Generator",
+    "url": "https://gimpypup.github.io/HypnoGenerator/",
+    "categories": ["Generators & tools"],
+    "type": "Browser audio generator",
+    "description": "Turn a script into spoken audio in your browser. Set pauses and repetitions for each line, then download a WAV or MP3 file."
+  },
+  {
     "name": "Hypno FYI — Nix’s Intro to Hypnosis",
     "url": "https://hypno.fyi/",
     "categories": ["Guides & community"],
@@ -89,6 +96,13 @@
     "categories": ["Generators & tools"],
     "type": "Live audio tool",
     "description": "Edit a text file while the program reads it aloud. A JSON file controls the playback order, background sound and effects."
+  },
+  {
+    "name": "S10 Boy — Hypno Audio Generator",
+    "url": "https://github.com/s10boi/hypno_audio_generator",
+    "categories": ["Generators & tools"],
+    "type": "Python audio generator",
+    "description": "Use Python and your computer’s text-to-speech voice to create WAV files from text. Repeat or shuffle lines and combine several scripts into one recording."
   },
   {
     "name": "Spiral Galère",
