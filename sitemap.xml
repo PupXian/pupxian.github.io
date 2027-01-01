@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for url in site.data.routes.sitemap %}  <url><loc>{{ url | xml_escape }}</loc></url>
+{% endfor %}</urlset>

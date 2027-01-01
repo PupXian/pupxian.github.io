@@ -1,40 +1,51 @@
-{% assign prefix = page.prefix | default: '' %}{% if page.hypno %}{% assign prefix = '../' %}{% endif %}
-{% if page.topic == 'travel' %}
-  {% assign page_info = site.data.pages.travel %}
-{% elsif page.topic %}
-  {% assign page_info = site.data.topics | where: "topic", page.topic | first %}
-{% elsif page.content_page %}
-  {% assign page_info = site.data.pages.other %}
-{% elsif page.hypno %}
-  {% assign page_info = site.data.pages.hypno %}
-{% else %}
-  {% assign page_info = site.data.pages.shops %}
-{% endif %}
+{% assign prefix = page.prefix | default: '' %}
+{% assign meta = site.data.routes.meta[page.url] %}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="rating" content="adult">
   <meta name="theme-color" content="#f7f6f2">
-  <title>{{ site.data.pages.brand | escape }} — {{ page_info.title | escape }}</title>
-  <meta name="description" content="{{ page_info.description | escape }}">
+  {% if meta %}
+  <title>{{ meta.title | escape }}</title>
+  <meta name="description" content="{{ meta.description | escape }}">
+  <link rel="canonical" href="{{ meta.canonical | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.data.pages.brand | escape }}">
+  <meta property="og:title" content="{{ meta.title | escape }}">
+  <meta property="og:description" content="{{ meta.description | escape }}">
+  <meta property="og:url" content="{{ meta.canonical | escape }}">
+  <meta property="og:image" content="{{ meta.image | escape }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ meta.imageLabel | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{ meta.schema }}</script>
+  {% else %}
+  <title>{{ site.data.pages.brand | escape }}</title>
+  <meta name="robots" content="noindex">
+  {% endif %}
+  {% if page.url == '/' %}
+    {% if site.data.seo.googleVerification != empty %}<meta name="google-site-verification" content="{{ site.data.seo.googleVerification | escape }}">{% endif %}
+    {% if site.data.seo.bingVerification != empty %}<meta name="msvalidate.01" content="{{ site.data.seo.bingVerification | escape }}">{% endif %}
+  {% endif %}
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23191a18'/%3E%3Cpath d='M6 4h12v16l-6-4-6 4Z' fill='%23b0ff2c'/%3E%3C/svg%3E">
   <link rel="preload" href="{{ prefix }}assets/px/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=24">
+  <link rel="stylesheet" href="{{ prefix }}assets/px/directory.css?v=27">
   {% if page.hypno %}
-  <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=21">
-  <script defer src="{{ prefix }}assets/px/hypno.js?v=13"></script>
+  <link rel="stylesheet" href="{{ prefix }}assets/px/hypno.css?v=27">
+  <script defer src="{{ prefix }}assets/px/hypno.js?v=27"></script>
   {% elsif page.content_page %}
-  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=20">
-  <script defer src="{{ prefix }}assets/px/other.js?v=18"></script>
-  {% else %}
+  <link rel="stylesheet" href="{{ prefix }}assets/px/other.css?v=27">
+  <script defer src="{{ prefix }}assets/px/other.js?v=27"></script>
+  {% elsif page.info == nil %}
   <link rel="stylesheet" href="{{ prefix }}assets/px/flags.css?v=5-{{ site.time | date: '%s' }}">
   {% endif %}
-  <script defer src="{{ prefix }}assets/px/directory.js?v=24"></script>
+  <script defer src="{{ prefix }}assets/px/directory.js?v=27"></script>
 </head>
-<body{% if page.hypno %} class="hypno"{% elsif page.content_page %} class="content-page{% if page.topic == 'travel' %} travel-page{% endif %}"{% endif %}>
+<body{% if page.hypno %} class="hypno"{% elsif page.content_page %} class="content-page{% if page.topic == 'travel' %} travel-page{% endif %}"{% elsif page.info %} class="info-page"{% endif %}>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
     <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 4.5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1V21l-7-4.5L5 21Z"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
@@ -48,57 +59,40 @@
   </svg>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" aria-label="{{ site.data.pages.brand | escape }} home"><b>{{ site.data.pages.brand | escape }}</b></a>
+      <a class="brand" href="{{ prefix }}./" aria-label="{{ site.data.pages.brand | escape }} home"><b>{{ site.data.pages.brand | escape }}</b></a>
       <div class="navigation enhanced">
         <nav id="nav" aria-label="Main">
-          <a href="{% if page.hypno or page.content_page %}{{ prefix }}{% else %}#home{% endif %}" id="home-link"{% unless page.hypno or page.content_page %} aria-current="page"{% endunless %}><span class="nav-full">{{ site.data.pages.shops.title | escape }}</span><span class="nav-short">{{ site.data.pages.shops.shortTitle | default: "Shops" | escape }}</span></a>
-          <a id="hypno-link" href="{% if page.hypno %}./{% else %}{{ prefix }}hypno/{% endif %}"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
+          <a href="{{ prefix }}./" id="home-link"{% unless page.hypno or page.content_page or page.info %} aria-current="page"{% endunless %}><span class="nav-full">{{ site.data.pages.shops.title | escape }}</span><span class="nav-short">{{ site.data.pages.shops.shortTitle | default: "Shops" | escape }}</span></a>
+          <a id="hypno-link" href="{{ prefix }}hypno/"{% if page.hypno %} aria-current="page"{% endif %}>{{ site.data.pages.hypno.title | escape }}</a>
           <a id="travel-link" href="{{ prefix }}travel-events/"{% if page.topic == 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.travel.title | escape }}</a>
           <a id="content-link" href="{{ prefix }}other-content/"{% if page.content_page and page.topic != 'travel' %} aria-current="page"{% endif %}>{{ site.data.pages.other.title | escape }}</a>
         </nav>
         <nav id="info-nav" aria-label="Site information">
-          <a href="#updates">{{ site.data.pages.updates.title | escape }}</a>
-          <a href="#about">{{ site.data.pages.about.title | escape }}</a>
+          <a href="{{ prefix }}updates/" id="updates-link"{% if page.info == "updates" %} aria-current="page"{% endif %}>{{ site.data.pages.updates.title | escape }}</a>
+          <a href="{{ prefix }}about/" id="about-link"{% if page.info == "about" %} aria-current="page"{% endif %}>{{ site.data.pages.about.title | escape }}</a>
         </nav>
       </div>
       <div class="actions enhanced">
         <button type="button" class="saved-btn" id="saved" title="Saved" aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="#i-bookmark"/></svg> <span class="saved-label">Saved</span><span id="saved-num"></span></button>
-        <a class="suggest" href="#contribute" title="{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
+        <a class="suggest" href="#contribute" title="{% if page.hypno or page.content_page or page.info %}Suggest a link{% else %}Suggest a shop{% endif %}"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>{% if page.hypno or page.content_page or page.info %}Suggest a link{% else %}Suggest a shop{% endif %}</a>
       </div>
     </div>
   </header>
-  <noscript><div class="wrap plain-nav"><a href="{{ prefix }}./">{{ site.data.pages.shops.title | escape }}</a><a href="{{ prefix }}hypno/">{{ site.data.pages.hypno.title | escape }}</a><a href="{{ prefix }}travel-events/">{{ site.data.pages.travel.title | escape }}</a><a href="{{ prefix }}other-content/">{{ site.data.pages.other.title | escape }}</a><a href="#shop-updates">{{ site.data.pages.updates.title | escape }}</a><a href="#editorial">{{ site.data.pages.about.title | escape }}</a></div></noscript>
+  <noscript><div class="wrap plain-nav"><a href="{{ prefix }}./">{{ site.data.pages.shops.title | escape }}</a><a href="{{ prefix }}hypno/">{{ site.data.pages.hypno.title | escape }}</a><a href="{{ prefix }}travel-events/">{{ site.data.pages.travel.title | escape }}</a><a href="{{ prefix }}other-content/">{{ site.data.pages.other.title | escape }}</a><a href="{{ prefix }}updates/">{{ site.data.pages.updates.title | escape }}</a><a href="{{ prefix }}about/">{{ site.data.pages.about.title | escape }}</a></div></noscript>
   <main>
     {{ content }}
+    {% if meta.crumbs.size > 0 %}
+    <nav class="wrap crumbs" aria-label="Breadcrumb">
+      {% for crumb in meta.crumbs %}<a href="{{ prefix }}{{ crumb.path | default: './' | escape }}">{{ crumb.name | escape }}</a><span aria-hidden="true">/</span>{% endfor %}
+      <span aria-current="page">{{ meta.label | escape }}</span>
+    </nav>
+    {% endif %}
     <article id="source" class="wrap">
-      {% if site.data.updates.size > 0 %}
-      <section id="shop-updates">
-        <h2>Latest updates</h2>
-        <div id="automatic-updates">{% include shop-updates.html %}</div>
-      </section>
-      {% endif %}
-      <div id="editorial">
-        {% include editorial.html %}
-      </div>
+      <div id="editorial">{% include editorial.html %}</div>
       <div id="resource-groups" hidden>
         {% assign slugs = site.data.links | map: "categories" | uniq %}
         {% for slug in slugs %}<span data-link-slug="{{ slug | slugify | escape }}"></span>{% endfor %}
       </div>
-      {% unless page.hypno or page.content_page %}
-      <!-- Standard links for browsers without the interactive directory. -->
-      <section id="kink--gear-shops">
-        <h2>All shops</h2>
-        <ul>
-        {% for shop in site.data.shops %}
-          {% assign https = shop.url | slice: 0, 8 | downcase %}
-          {% assign http = shop.url | slice: 0, 7 | downcase %}
-          {% if https == "https://" or http == "http://" %}
-            <li><a href="{{ shop.url | escape }}" rel="noreferrer nofollow">{{ shop.name | escape }}</a>{% if shop.aliases.size > 0 %} ({{ shop.aliases | join: " / " | escape }}){% endif %} · {{ shop.categories | join: ", " | escape }}{% if shop.countries.size > 0 %} · {{ shop.countries | join: " / " | escape }}{% endif %}</li>
-          {% endif %}
-        {% endfor %}
-        </ul>
-      </section>
-      {% endunless %}
     </article>
   </main>
   <footer class="wrap">
@@ -138,7 +132,7 @@
     <div class="foot-links">
       <span>Adults only (18+)</span>
       <a class="enhanced" href="#contribute">Suggest a link or report a problem</a>
-      <a class="enhanced" href="#disclaimer">Disclaimer &amp; privacy</a>
+      <a class="enhanced" href="{{ prefix }}about/#adults">Disclaimer &amp; privacy</a>
       <button class="enhanced" id="top" type="button">Back to top <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="m5 11 7-7 7 7M12 5v15"/></svg></button>
     </div>
   </footer>

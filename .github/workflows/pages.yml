@@ -28,11 +28,15 @@ jobs:
         run: php .github/actions/alphabetical.php
       - name: Build the update list from Git history
         run: python3 .github/scripts/shop_updates.py
+      - name: Generate directory pages, navigation and search metadata
+        run: python3 _scripts/directory_pages.py
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
+      - name: Check published pages and sitemap
+        run: python3 _scripts/check_pages.py _site
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./_site

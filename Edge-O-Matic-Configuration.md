@@ -1,5 +1,6 @@
 ---
 title: Edge-O-Matic
+layout: legacy-settings
 ---
 <!-- This legacy URL uses the same JSON as Other content > Device settings. -->
 [All device settings](./other-content/settings/)

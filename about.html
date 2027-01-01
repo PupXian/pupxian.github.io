@@ -1,0 +1,33 @@
+---
+layout: pupxian
+prefix: ../
+info: about
+permalink: /about/
+---
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap banner">
+    <svg class="section-icon banner-art" viewBox="0 0 520 420" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"><path d="M75 109Q75 55 130 55H390Q445 55 445 110V272Q445 327 390 327H237L125 391V327Q75 327 75 277Z"/><path d="M155 157H366M155 229H292"/></g>
+    </svg>
+    <div class="lead">
+      <h1 id="headline">{{ site.data.pages.about.heading | escape }}</h1>
+      <a class="age" href="../about/#adults" aria-label="Adults only. Read disclaimer">18+</a>
+    </div>
+    <p id="subtitle">How this independent directory works.</p>
+  </div>
+</section>
+<div class="wrap info-content">
+{% assign about = site.data.pages.about %}
+<div id="about-copy" data-title="{{ about.heading | escape }}">
+  <p>{{ about.intro | escape }}</p>
+  {% if about.credit %}<p>With thanks to <a href="{{ about.credit.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ about.credit.name | escape }}</a>.</p>{% endif %}
+  {% for block in about.sections %}
+    <h2{% if block.id %} id="{{ block.id | escape }}"{% elsif block.title contains '18+' %} id="adults"{% endif %}>{{ block.title | escape }}</h2>
+    {% for paragraph in block.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
+    {% if block.id == 'privacy' and site.data.pages.analytics.enabled == true %}
+      <p>{{ site.data.pages.analytics.notice | escape }} <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">{{ site.data.pages.analytics.privacyLinkText | escape }}</a></p>
+    {% endif %}
+  {% endfor %}
+</div>
+  <p class="byline"><a href="../updates/">Browse the latest updates</a></p>
+</div>

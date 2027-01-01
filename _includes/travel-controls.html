@@ -1,14 +1,14 @@
-<aside class="tr-bar" id="tr-bar" aria-labelledby="tr-browse" hidden>
+<aside class="tr-bar" id="tr-bar" aria-labelledby="tr-browse">
   <h2 id="tr-browse">{{ current_topic.browse | escape }}</h2>
-  <div class="tr-modes" role="group" aria-label="Travel categories">
-    <button type="button" data-mode="events" aria-pressed="true">
+  <div class="tr-modes" role="navigation" aria-label="Travel categories">
+    <a data-mode="events" href="{{ page.prefix }}travel-events/events/"{% if page.travel_mode == 'events' %} aria-current="page"{% endif %}>
       <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4Z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>
-      {{ current_topic.filters[0] | escape }}<small></small>
-    </button>
-    <button type="button" data-mode="clubs" aria-pressed="false">
+      {{ current_topic.filters[0] | escape }}<small>{{ site.data.events.size }}</small>
+    </a>
+    <a data-mode="clubs" href="{{ page.prefix }}travel-events/clubs/"{% if page.travel_mode == 'clubs' %} aria-current="page"{% endif %}>
       <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 4h19L12 14Zm4 4h11M12 14v7m-5 0h10"/></svg>
-      {{ current_topic.filters[1] | escape }}<small></small>
-    </button>
+      {{ current_topic.filters[1] | escape }}<small>{{ site.data.clubs.size }}</small>
+    </a>
   </div>
   <div class="tr-location-filter">
     <label for="tr-country">{{ current_topic.country | escape }}</label>

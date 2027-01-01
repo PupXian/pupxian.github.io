@@ -23,6 +23,7 @@
 {% endif %}
 {% assign lists = "events clubs" | split: " " %}
 {% for kind in lists %}
+  {% if page.travel_mode and page.travel_mode != kind %}{% continue %}{% endif %}
   <section class="oc-sub tr-list" data-kind="{{ kind }}">
     <h2>{{ t.filters[forloop.index0] | escape }}</h2>
     {% assign places = site.data[kind] | sort_natural: 'name' %}

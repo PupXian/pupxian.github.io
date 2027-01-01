@@ -62,10 +62,10 @@ nav a[aria-current]::after{content:"";position:absolute;bottom:-1px;left:0;right
 #browse-title{font-size:1.22rem;line-height:42px;font-weight:695;letter-spacing:-.032em;margin:0 0 1.13rem}
 .cat{display:flex;width:100%;gap:.6rem;align-items:center;text-align:left;justify-content:space-between;padding:.56rem 0;color:#3c3e39;font-weight:510;font-size:.965rem;line-height:1.32}
 .cat small{font-weight:450;font-size:.86rem;color:var(--sub);font-variant-numeric:tabular-nums}
-.cat[aria-pressed=true],.cat[aria-pressed=true] small,.cat:hover,.cat:hover small{color:var(--accent)}
-.cat[aria-pressed=true],.cat[aria-pressed=true] small{font-weight:720}
-.cat[aria-pressed=true] span{display:inline-flex;align-items:center;gap:.6rem}
-.cat[aria-pressed=true] span::before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:#90e008;flex:none}
+.cat:is([aria-pressed=true],[aria-current=page]),.cat:is([aria-pressed=true],[aria-current=page]) small,.cat:hover,.cat:hover small{color:var(--accent)}
+.cat:is([aria-pressed=true],[aria-current=page]),.cat:is([aria-pressed=true],[aria-current=page]) small{font-weight:720}
+.cat:is([aria-pressed=true],[aria-current=page]) span{display:inline-flex;align-items:center;gap:.6rem}
+.cat:is([aria-pressed=true],[aria-current=page]) span::before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:#90e008;flex:none}
 #all-cats{padding-block:.67rem;border-bottom:1px solid var(--line);margin-bottom:.53rem}
 #results{outline:none;min-width:0}
 .row,.modal-head{justify-content:space-between;gap:1rem}
@@ -393,4 +393,44 @@ dialog::backdrop{background:#20202080}
 }
 @media(max-width:370px){
   .banner > .art-travel{width:26vw}
+}
+
+/* Static routes reuse the existing header, banner, columns and type scale. */
+.ready .plain-shop-list{display:none}
+.plain-shop-list{padding-block:2rem;overflow-wrap:anywhere}
+.plain-shop-list a,.info-content a{color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+.plain-shop-list .plain-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1.25rem 0}
+#heading{overflow-wrap:anywhere;min-width:0}
+nav.crumbs{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;color:var(--secondary);font-size:.875rem;line-height:1.55;margin-bottom:1.45rem;overflow-wrap:anywhere}
+nav.crumbs a{white-space:normal;height:auto;display:inline}
+nav.crumbs a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+nav.crumbs span[aria-hidden]{color:#888d85}
+nav.crumbs [aria-current]{color:var(--text);font-weight:630}
+.info-page .banner{min-height:clamp(195px,17vw,235px)}
+.info-page .banner .banner-art{width:min(27vw,300px)}
+.info-page #subtitle{margin-bottom:0}
+.info-content{margin:2.2rem auto 3rem;color:#41433f;line-height:1.63;overflow-wrap:anywhere}
+.info-content>*{max-width:780px}
+.info-content h2{scroll-margin-top:1.5rem;color:var(--text);font-size:1.5rem;margin:1.8rem 0 .65rem}
+.info-content p+p{margin-top:.95rem}
+.info-content time{font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--text)}
+.info-content .update-day{margin:0 0 1.5rem;padding:0 0 1.6rem}
+.info-content .update-day h3,.info-content summary{padding:.37rem 0;color:var(--text);font-size:1rem;font-weight:650}
+.info-content .update-day h3 span,.info-content summary span{font-size:.92em;color:var(--accent);margin-left:.35em}
+.info-content summary{cursor:pointer}
+.info-content summary::marker{color:var(--accent)}
+.info-content .update-day ul{padding:0;list-style:none;margin:.2rem 0 .7rem}
+.info-content .archive time{display:block;color:var(--accent)}
+.info-content .byline{margin-top:1.6rem}
+@media(min-width:941px){
+ .info-content .update-day{display:grid;grid-template-columns:clamp(170px,19vw,240px) minmax(0,1fr);max-width:1000px}
+ .info-content .update-day h2{grid-column:1;grid-row:1;margin:.32rem 0 0;font-size:1.35rem}
+ .info-content .update-day>:not(h2){grid-column:2}
+}
+@media(max-width:600px){
+ .info-page .banner{min-height:154px}
+ .info-page .banner .banner-art{width:26vw}
+ .info-page #subtitle{max-width:65%}
+ .info-page #headline{width:auto!important}
+ .info-content{margin:1.5rem auto 2rem}
 }

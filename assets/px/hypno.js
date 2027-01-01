@@ -3,7 +3,8 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const normalize = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f'’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-  const buttons = [...document.querySelectorAll('[data-format]')];
+  const formats = [...document.querySelectorAll('.h-filter [data-format]')];
+  const selected = formats.find(a=>a.hasAttribute('aria-current'))?.dataset.format || '';
   const groups = [...document.querySelectorAll('.h-group')].map(section => {
     const name=section.dataset.group;
     const entries=[...section.querySelectorAll('.h-item')].map(row=>{
@@ -23,11 +24,15 @@
   const storage='pupxian.saved.hypno.v1';
   const pressed=(btn,on)=>btn.setAttribute('aria-pressed',String(on));
   const behaviour=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth';
-  let saved=new Set(), local=true, showingSaved=false, selected='', previous, timer;
-  try {
-    const state=JSON.parse(localStorage.getItem(storage)||'[]');
-    if(Array.isArray(state))saved=new Set(state.filter(k=>keys.has(k)));
-  } catch {local=false}
+  let saved=new Set(), local=true, showingSaved=false, previous='', timer;
+  function readSaved(){
+    try {
+      const state=JSON.parse(localStorage.getItem(storage)||'[]');
+      // Only the overview can prune links that are no longer in the directory.
+      if(Array.isArray(state))saved=new Set(state.filter(k=>typeof k==='string'&&(selected||keys.has(k))));
+    } catch {local=false}
+  }
+  readSaved();
   function store(){
     try{
       if(saved.size)localStorage.setItem(storage,JSON.stringify([...saved]));
@@ -42,25 +47,24 @@
   }
   function render(){
     const words=normalize(box.value).split(' ').filter(Boolean);
-    const valid=new Set(), visible=new Set();
+    const visible=new Set();
     for(const group of groups){
       let count=0;
       for(const entry of group.entries){
         const marked=saved.has(entry.address);
         pressed(entry.button,marked);
         const match=(!showingSaved||marked)&&words.every(w=>entry.search.includes(w));
-        if(match){count++;valid.add(entry.address)}
-        entry.row.hidden=!match||!!selected&&selected!==group.name;
-        if(!entry.row.hidden)visible.add(entry.address);
+        if(match){count++;visible.add(entry.address)}
+        entry.row.hidden=!match;
       }
-      group.section.hidden=!count||!!selected&&selected!==group.name;
+      group.section.hidden=!count;
       group.section.querySelector('.h-num').textContent=count;
       group.count=count;
     }
-    for(const btn of buttons){
-      const name=btn.dataset.format;
-      pressed(btn,selected===name);
-      btn.querySelector('small').textContent=name?groups.find(g=>g.name===name).count:valid.size;
+    for(const link of formats){
+      const name=link.dataset.format;
+      if(selected && name!==selected)continue;
+      link.querySelector('small').textContent=name?groups.find(g=>g.name===name).count:visible.size;
     }
     pressed(savedBtn,showingSaved);
     $('saved-num').textContent=saved.size||'';
@@ -83,13 +87,12 @@
     target.scrollIntoView({block:'start',behavior:behaviour()});
   }
   function reset(){
-    box.value='';selected='';showingSaved=false;render();
+    box.value='';showingSaved=false;render();
   }
   function updateView(){
     render();
     if($('h-results').getBoundingClientRect().top<0)focusResults();
   }
-  buttons.forEach(btn=>btn.onclick=()=>{selected=btn.dataset.format;updateView()});
   all.forEach(({button,address})=>button.onclick=()=>{
     const removing=saved.has(address);
     if(removing)saved.delete(address);else saved.add(address);
@@ -99,10 +102,14 @@
   });
   savedBtn.setAttribute('aria-label','Saved Hypno links');
   savedBtn.onclick=()=>{
+    if(selected && local){
+      location.href=$('h-all-formats').href+'#saved';
+      return;
+    }
     if(!showingSaved){
-      previous={text:box.value,selected};selected='';box.value='';showingSaved=true;
+      previous=box.value;box.value='';showingSaved=true;
     }else{
-      showingSaved=false;box.value=previous.text;selected=previous.selected;
+      showingSaved=false;box.value=previous;
     }
     updateView();
   };
@@ -121,5 +128,8 @@
       e.preventDefault();box.focus();box.select();
     }
   });
+  window.addEventListener('pageshow',e=>{if(e.persisted && local){readSaved();render()}});
+  window.addEventListener('storage',e=>{if(e.key===storage && local){readSaved();render()}});
+  if(!selected && location.hash==='#saved')showingSaved=true;
   render();
 })();

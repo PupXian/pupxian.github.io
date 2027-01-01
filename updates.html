@@ -1,0 +1,27 @@
+---
+layout: pupxian
+prefix: ../
+info: updates
+permalink: /updates/
+---
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap banner">
+    <svg class="section-icon banner-art" viewBox="0 0 520 420" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="currentColor" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"><path d="M97 191a163 163 0 1 1 38 125M48 120l49 71 74-44"/><path d="M260 108V210l81 48"/></g>
+    </svg>
+    <div class="lead">
+      <h1 id="headline">{{ site.data.pages.updates.title | escape }}</h1>
+      <a class="age" href="../about/#adults" aria-label="Adults only. Read disclaimer">18+</a>
+    </div>
+    <p id="subtitle">New listings, changes and removals across the directory.</p>
+  </div>
+</section>
+<div class="wrap info-content">
+  {% if site.data.updates.size > 0 %}
+  <div id="automatic-updates">{% include shop-updates.html %}</div>
+  {% endif %}
+  <section class="archive">
+    <h2>Earlier updates</h2>
+    {% for item in site.data.history %}<p><time datetime="{{ item.date | escape }}">{{ item.date | escape }}</time>{{ item.text | escape }}</p>{% endfor %}
+  </section>
+</div>

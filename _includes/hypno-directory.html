@@ -1,0 +1,99 @@
+{% comment %}
+  The order of the four core formats is stable. New categories appear automatically.
+  Keep all external resources in _data/hypno.json, including their descriptions.
+{% endcomment %}
+{% assign formats = '' | split: '' %}
+{% for entry in site.data.hypno %}
+  {% assign formats = formats | concat: entry.categories %}
+{% endfor %}
+{% assign formats = formats | uniq | sort_natural %}
+{% assign overview = page.prefix | append: "hypno/" %}
+{% assign preferred = site.data.pages.hypno.formats %}
+{% assign ordered = preferred | concat: formats | uniq %}
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="h-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="h-video" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path fill="currentColor" stroke="none" d="M10 8.5v7l5.5-3.5Z"/></symbol>
+  <symbol id="h-audio" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 1 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></symbol>
+  <symbol id="h-controls" viewBox="0 0 24 24"><path d="M4 3v9m0 5v4m8-18v4m0 5v9m8-18v9m0 5v4"/><circle cx="4" cy="14.5" r="2.5"/><circle cx="12" cy="9.5" r="2.5"/><circle cx="20" cy="14.5" r="2.5"/></symbol>
+  <symbol id="h-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15"/></symbol>
+</svg>
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap banner">
+    <img class="spiral" src="{{ page.prefix }}assets/px/hypno.svg?v=21" alt="" width="580" height="580" fetchpriority="high">
+    <div class="lead">
+      <h1 id="headline">{{ site.data.pages.hypno.title | escape }}{% if page.hypno_format %}<span class="sr"> · {{ page.hypno_format | escape }}</span>{% endif %}</h1>
+      <a class="age" href="{{ page.prefix }}about/#adults" aria-label="Adults only. Read disclaimer">18+</a>
+    </div>
+    <p id="subtitle">{{ site.data.pages.hypno.description | escape }}</p>
+    <form class="search enhanced" role="search" autocomplete="off">
+      <label for="q" class="sr">Search Hypno by creator, topic or format</label>
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="q" type="search" placeholder="{{ site.data.pages.hypno.search | escape }}" spellcheck="false" autocapitalize="off" enterkeyhint="search">
+      <button id="clear" type="button" aria-label="Clear search" hidden><svg class="icon"><use href="#i-close"/></svg></button>
+      <kbd id="shortcut" aria-hidden="true">/</kbd>
+    </form>
+  </div>
+</section>
+<div class="wrap h-layout">
+  <aside class="h-side" aria-label="Browse Hypno">
+    <div class="h-filter" role="navigation" aria-labelledby="format-title">
+      <h2 id="format-title">Formats</h2>
+      <a class="cat" id="h-all-formats" href="{{ overview }}" data-format=""{% unless page.hypno_format %} aria-current="page"{% endunless %}><span>All formats</span><small>{{ site.data.hypno.size }}</small></a>
+      {% for group in ordered %}{% if formats contains group %}
+        {% case group %}
+          {% when 'Videos' %}{% assign symbol = 'h-video' %}
+          {% when 'Audio files' %}{% assign symbol = 'h-audio' %}
+          {% when 'Generators & tools' %}{% assign symbol = 'h-controls' %}
+          {% when 'Guides & community' %}{% assign symbol = 'h-book' %}
+          {% else %}{% assign symbol = 'i-list' %}
+        {% endcase %}
+        {% assign format_slug = site.data.routes.hypno[group] %}
+        {% assign format_entries = site.data.hypno | where_exp: "entry", "entry.categories contains group" %}
+        <a class="cat" data-format="{{ group | escape }}" href="{{ overview }}{% if format_slug %}{{ format_slug | escape }}/{% else %}#h-title-{{ forloop.index }}{% endif %}"{% if page.hypno_format == group %} aria-current="page"{% endif %}>
+          <span><svg class="icon" aria-hidden="true"><use href="#{{ symbol }}"/></svg>{{ group | escape }}</span><small>{{ format_entries.size }}</small>
+        </a>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="h-notes">
+      <h3>{{ site.data.pages.hypno.noteTitle | escape }}</h3>
+      {% for line in site.data.pages.hypno.notes %}<p>{{ line | escape }}</p>{% endfor %}
+    </div>
+  </aside>
+  <div id="h-results" tabindex="-1">
+    <span class="sr" id="h-status" role="status"></span>
+    <div id="h-state" hidden>
+      <div><strong id="h-state-title"></strong><button class="accent" type="button" id="h-reset">Show all</button></div>
+      <p id="h-saved-info" hidden><span>Saved in this browser.</span> <button type="button" class="accent" id="h-unsave">Clear saved links</button></p>
+    </div>
+    {% for group in ordered %}{% if formats contains group %}
+      {% if page.hypno_format and page.hypno_format != group %}{% continue %}{% endif %}
+      <section class="h-group" data-group="{{ group | escape }}" aria-labelledby="h-title-{{ forloop.index }}">
+        <div class="title">
+          <h2 id="h-title-{{ forloop.index }}">{{ group | escape }}</h2>
+          <span class="h-num" aria-hidden="true"></span>
+        </div>
+        <ul>
+          {% for entry in site.data.hypno %}
+            {% if entry.categories contains group %}
+              {% assign https = entry.url | slice: 0, 8 | downcase %}
+              {% assign http = entry.url | slice: 0, 7 | downcase %}
+              {% if https == 'https://' or http == 'http://' %}
+                <li class="h-item">
+                  <a href="{{ entry.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">
+                    <div class="h-info">
+                      <h3>{{ entry.name | escape }}<svg class="icon" aria-hidden="true"><use href="#h-out"/></svg></h3>
+                      {% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}
+                    </div>
+                    {% if entry.type %}<span class="h-type">{{ entry.type | escape }}</span>{% endif %}
+                  </a>
+                  <button type="button" class="h-mark enhanced" aria-label="Save {{ entry.name | escape }}" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+                </li>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}{% endfor %}
+    <div class="empty" id="h-empty" hidden><h3>No matching links</h3><p>Try a different search or format.</p><button class="solid" type="button">Browse all links</button></div>
+  </div>
+</div>

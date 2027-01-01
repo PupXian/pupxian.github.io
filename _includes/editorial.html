@@ -1,23 +1,9 @@
-{% assign about = site.data.pages.about %}
 {% assign help = site.data.pages.contribute %}
-<div id="about-copy" data-title="{{ about.heading | escape }}">
-  <p>{{ about.intro | escape }}</p>
-  {% if about.credit %}<p>With thanks to <a href="{{ about.credit.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ about.credit.name | escape }}</a>.</p>{% endif %}
-  {% for block in about.sections %}
-    <h3>{{ block.title | escape }}</h3>
-    {% for paragraph in block.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
-    {% if block.id == 'privacy' and site.data.pages.analytics.enabled == true %}
-      <p>{{ site.data.pages.analytics.notice | escape }} <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">{{ site.data.pages.analytics.privacyLinkText | escape }}</a></p>
-    {% endif %}
-  {% endfor %}
-</div>
 <h2 id="report-broken-links-or-suggest-new-sites">{{ help.title | escape }}</h2>
 <div id="help-copy" data-title="{{ help.title | escape }}">
-  <p>{% if page.hypno or page.content_page %}{{ help.other | escape }}{% else %}{{ help.shops | escape }}{% endif %} {{ help.report | escape }}</p>
+  <p>{% if page.hypno or page.content_page or page.info %}{{ help.other | escape }}{% else %}{{ help.shops | escape }}{% endif %} {{ help.report | escape }}</p>
   {% for contact in help.contacts %}
     <p><a href="{{ contact.url | escape }}" target="_blank" rel="noopener noreferrer nofollow">{{ contact.name | escape }}</a></p>
   {% endfor %}
   <p>{{ help.notice | escape }}</p>
 </div>
-<h2 id="updates">{{ site.data.pages.updates.title | escape }}</h2>
-<ul>{% for item in site.data.history %}<li>{{ item.date | escape }} {{ item.text | escape }}</li>{% endfor %}</ul>

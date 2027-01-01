@@ -20,12 +20,13 @@
   const country=$('tr-country'), bar=$('tr-bar');
   const formats=$('tr-formats');
   const options=Array.from(results.querySelectorAll('[data-format]'));
-  let activeKind='events', selectedFormat='all';
+  const fixedKind=main.dataset.kind;
+  let activeKind=fixedKind || 'events', selectedFormat='all';
   const names = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames(['en'],{type:'region'}) : null;
   const fullName = code => code ? names?.of(code) || code : 'Multiple locations';
   const modes = Array.from(document.querySelectorAll('#tr-bar [data-mode]'));
   const allHint = input.placeholder;
-  const rows = Array.from(results.querySelectorAll('.oc-row'), row => {
+  function prepareRow(row) {
     const id = row.dataset.id;
     const group = row.closest('.oc-group');
     const topic = group.querySelector('.oc-tname').textContent + ' ' + group.dataset.keywords;
@@ -53,13 +54,75 @@
     });
     row.append(mark);
     return {row,id,mark,text,name:normalize(title),local,kind,code};
-  });
+  }
+  const rows = Array.from(results.querySelectorAll('.oc-row'), prepareRow);
+
+  // The rendered topic pages are the search index. Load only their relevant
+  // groups, once, on a global search or when someone opens a non-empty Saved.
+  // Never send the search terms or bookmarked addresses with these requests.
+  const topics = JSON.parse(main.dataset.topics);
+  const loaded = new Set(current && !fixedKind ? [current] : []);
+  const progress = $('oc-progress');
+  let loading = false;
+  async function getGroup(topic) {
+    const target = main.dataset.root + (topic==='travel' ? 'travel-events/' : 'other-content/'+topic+'/');
+    const response = await fetch(target, {mode:'same-origin'});
+    if (!response.ok) throw Error('Topic unavailable');
+    const source = new DOMParser().parseFromString(await response.text(),'text/html');
+    const group = source.querySelector('#oc-results .oc-group');
+    if (!group || group.dataset.topic !== topic) throw Error('Unexpected topic');
+    group.querySelector('.oc-tname a').setAttribute('href',target);
+    // Keep controls from the current page only.
+    group.querySelectorAll('#tr-formats,.tr-empty,#tr-status').forEach(el=>el.remove());
+    return group;
+  }
+  async function loadTopics() {
+    if (loading || loaded.size===topics.length) return;
+    loading = true;
+    progress.textContent = 'Loading topics…';
+    const pending = topics.filter(name=>!loaded.has(name));
+    const replies = await Promise.allSettled(pending.map(getGroup));
+    replies.forEach((reply,i)=>{
+      if (reply.status!=='fulfilled') return;
+      const topic = pending[i], group = reply.value;
+      let addition = group;
+      if (topic===current && fixedKind) {
+        // A dedicated travel URL already has one of the two sections.
+        const existing = results.querySelector('.oc-group[data-topic="travel"]');
+        addition = Array.from(group.querySelectorAll('.tr-list')).find(el=>el.dataset.kind!==fixedKind);
+        if (!addition) return;
+        if (fixedKind==='clubs') existing.querySelector('.tr-list').before(addition);
+        else existing.append(addition);
+      } else {
+        results.append(group);
+        groups.push(group);
+      }
+      rows.push(...Array.from(addition.querySelectorAll('.oc-row'),prepareRow));
+      loaded.add(topic);
+    });
+    loading = false;
+    progress.textContent = '';
+    if (loaded.size!==topics.length) {
+      progress.textContent = 'Some topics could not be loaded. ';
+      const retry=document.createElement('button');
+      retry.type='button';
+      retry.textContent='Try again';
+      retry.onclick=()=>{ loadTopics(); render(); };
+      progress.append(retry);
+    } else {
+      // Only a complete index can distinguish removed items from unloaded ones.
+      const known = new Set(rows.map(r=>r.id));
+      for (const id of saved) if (!known.has(id)) saved.delete(id);
+    }
+    render();
+  }
+
   function readBookmarks() {
     try {
       const data = JSON.parse(localStorage.getItem(storageKey) || '[]');
       if (!Array.isArray(data)) return;
       saved.clear();
-      for (const {id} of rows) if (data.includes(id)) saved.add(id);
+      for (const id of data) if (typeof id==='string') saved.add(id);
     } catch { /* Bookmarks still work while the page is open. */ }
   }
   if (traveling) {
@@ -78,11 +141,6 @@
       selectedFormat=option.dataset.format;
       render(true);
     };
-    for (const button of modes) button.onclick=()=>{
-      activeKind=button.dataset.mode;
-      if (activeKind!=='events') selectedFormat='all';
-      render(true);
-    };
     results.querySelector('.tr-empty button').onclick=()=>{
       input.value=''; country.value=''; selectedFormat='all'; render(); input.focus();
     };
@@ -92,6 +150,9 @@
     const words = query.split(' ').filter(Boolean);
     const localTravel = traveling && !savedOnly;
     const searching = !localTravel && (Boolean(query) || savedOnly);
+    const needTopics = searching && (!savedOnly || saved.size>0);
+    if (needTopics && !progress.textContent) loadTopics();
+    progress.hidden = !needTopics || !progress.textContent;
     if (bar) {
       bar.hidden = !localTravel;
       input.placeholder = savedOnly ? 'Search saved items' : allHint;
@@ -111,7 +172,7 @@
       mark.setAttribute('aria-pressed',String(saved.has(id)));
       const haystack=localTravel ? local : text;
       const compact=haystack.replace(/ /g,'');
-      const match = (!localTravel || kind && (!country.value || (code||'-')===country.value)) &&
+      const match = (!localTravel || kind && (!fixedKind || fixedKind===kind) && (!country.value || (code||'-')===country.value)) &&
         (!localTravel || kind!=='events' || selectedFormat==='all' || row.dataset.eventFormat===selectedFormat) &&
         (!savedOnly || saved.has(id)) && (!exact || name===query) &&
         words.every(word=>haystack.includes(word) || (word.length>=3 && compact.includes(word)));
@@ -121,10 +182,11 @@
     if (localTravel) {
       if (!keepMode && selectedFormat==='all' && !counts[activeKind] && count) activeKind=Object.keys(counts).find(k=>counts[k]);
       for (const option of options) option.setAttribute('aria-pressed',String(selectedFormat===option.dataset.format));
-      for (const button of modes) {
-        const key=button.dataset.mode;
-        button.setAttribute('aria-pressed',String(activeKind===key));
-        button.querySelector('small').textContent=counts[key];
+      for (const link of modes) {
+        const key=link.dataset.mode;
+        if (activeKind===key) link.setAttribute('aria-current',fixedKind ? 'page' : 'true');
+        else link.removeAttribute('aria-current');
+        if (!fixedKind || fixedKind===key) link.querySelector('small').textContent=counts[key];
       }
       results.querySelector('.tr-empty').hidden=!!counts[activeKind];
       $('tr-status').textContent=counts[activeKind]+' matching '+activeKind;
@@ -142,7 +204,7 @@
     results.querySelector('.oc-result-head').hidden=!searching;
     $('oc-status').textContent=searching ? (savedOnly ? 'Saved' : 'Search results')+' ('+count+')' : '';
     $('oc-reset').textContent=current ? 'Back to '+$('headline').textContent : 'Show all topics';
-    $('oc-empty').hidden=!searching || count>0;
+    $('oc-empty').hidden=!searching || count>0 || !progress.hidden;
     $('oc-empty').textContent=savedOnly && !saved.size ?
       'Select the bookmark beside a link or note to save it here.' : 'No matches. Try a topic, a site name or a device.';
   }

@@ -1,0 +1,56 @@
+{
+  "origin": "https://pupxian.github.io",
+  "googleVerification": "",
+  "bingVerification": "",
+  "shopTitle": "Kink & fetish webshop directory",
+  "shopDescription": "Browse {count} kink and fetish webshops across {categories} categories. Find specialists by country, material or type of gear in this independent 18+ directory.",
+  "hypnoTitle": "Hypno videos, audio, tools & guides",
+  "formatSlugs": {
+    "Videos": "videos",
+    "Audio files": "audio",
+    "Generators & tools": "generators",
+    "Guides & community": "guides"
+  },
+  "formatDescriptions": {
+    "Videos": "Explore hypnosis videos and visual creators. Read the notes on each collection before you watch.",
+    "Audio files": "Find hypnosis audio creators, recordings and stories for adults. Compare free and subscription collections.",
+    "Generators & tools": "Browse spiral generators, audio tools and interactive visual players for hypnosis.",
+    "Guides & community": "Find introductions to hypnosis, guides for participants and community resources."
+  },
+  "travelTitle": "Kink events, festivals & clubs",
+  "eventsDescription": "Discover gear nights, social meetups and festivals. Follow the organisers for dates and tickets.",
+  "clubsDescription": "Find clubs and bars by city or country. Check the venue for opening times and entry rules.",
+  "otherTitle": "Kink guides, DIY projects & community links",
+  "aboutDescription": "How Pup Xian selects specialist shops and community links, how to suggest a site and how the directory handles privacy.",
+  "updatesDescription": "See which webshops, events, clubs and resources have been added, changed or removed from the Pup Xian directory.",
+  "categorySlugs": {},
+  "hypnoDescription": "Browse adult hypnosis videos, audio files, spiral generators and guides. Find a creator, compare formats or try a visual tool.",
+  "travelDescription": "Explore {events} kink events and {clubs} clubs and bars by city or country. Filter by Social or NSFW and check dates with each organiser.",
+  "otherDescription": "Explore practical kink guides, BDSM checklists, DIY projects, device settings, places to stay and community groups.",
+  "topics": {
+    "guides": {
+      "title": "Kink guides, consent & gear care",
+      "description": "Find guides to consent and negotiation, leather and rubber care, pup play, rope, e-stim and app setup."
+    },
+    "lists": {
+      "title": "BDSM checklists, tests & worksheets",
+      "description": "Compare BDSM interests and boundaries with kink checklists, questionnaires for couples and printable negotiation worksheets."
+    },
+    "diy": {
+      "title": "DIY kink projects, 3D printing & latex",
+      "description": "Browse 3D printing files, latex making resources, a silicone dressing aid recipe and open hardware projects using Buttplug and Intiface."
+    },
+    "settings": {
+      "title": "Device settings, manuals & compatibility",
+      "description": "Read the Edge-O-Matic settings shared by Pup Xian and find device manuals, setup guides and compatibility lists for connected gear."
+    },
+    "stays": {
+      "title": "Kink-friendly stays & local groups",
+      "description": "Look for a place to stay and find local clubs, meetups or community groups through international directories."
+    },
+    "community": {
+      "title": "Kink communities, forums & apps",
+      "description": "Explore pup play and gear communities, forums, chastity apps and resources for Masters and slaves."
+    }
+  }
+}

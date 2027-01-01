@@ -1,5 +1,4 @@
-/* PupXian. Jekyll embeds _data/shops.json in #shop-data and pages.json and history.json in #editorial.
-   Search and filtering stay local. The shared layout loads GoatCounter for page visits when enabled. */
+/* Each public category URL has a static list. Searches, filters and bookmarks stay in the browser. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -45,7 +44,6 @@
     modal.scrollTop = 0;
   }
   function paragraph(text) {body.append(el('p',text));}
-  function section(text) {body.append(el('h3',text));}
   // Retain category hashes from older versions of Other content.
   const linkGroups = $('resource-groups');
   const linkSlugs = new Set(Array.from(linkGroups.querySelectorAll('[data-link-slug]'), h=>h.dataset.linkSlug));
@@ -55,43 +53,12 @@
     show(sourcePanel.dataset.title);
     for (const item of sourcePanel.children) body.append(item.cloneNode(true));
   }
-  const about = () => editorialPanel('about-copy');
   const panels = {
-    about, disclaimer:about,
+    about:()=>location.assign($('about-link').href),
+    disclaimer:()=>location.assign($('about-link').href + '#adults'),
     contribute:()=>editorialPanel('help-copy'),
-    updates:()=>{
-      show($('updates').textContent);
-      const automatic = $('automatic-updates');
-      const earlier = $('updates')?.nextElementSibling?.querySelectorAll('li') || [];
-      if (automatic) {
-        for (const day of automatic.children) {
-          const sectionCopy = day.cloneNode(true);
-          // Keep long update days readable while retaining every underlying entry.
-          for (const list of sectionCopy.querySelectorAll('ul')) {
-            if (list.childElementCount <= 10) continue;
-            const fold = el('details');
-            const summary = el('summary', 'View ' + list.childElementCount + ' entries', 'accent');
-            summary.style.cursor = 'pointer';
-            list.replaceWith(fold);
-            fold.append(summary, list);
-          }
-          body.append(sectionCopy);
-        }
-        if (earlier.length) section('Earlier updates');
-      } else if (!earlier.length) paragraph('No updates yet.');
-      for (const li of earlier) {
-        const row=el('p'), date=li.textContent.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
-        if (date) {
-          const time = el('time',date);
-          time.dateTime = date;
-          row.append(time);
-        }
-        row.append(li.textContent.slice(date?.length||0).trim());body.append(row);
-      }
-    },
-    resources:()=>{
-      location.replace($('content-link').href);
-    }
+    updates:()=>location.assign($('updates-link').href),
+    resources:()=>location.replace($('content-link').href)
   };
   $('close').onclick = ()=>modal.close();
   modal.onclick = e=>{
@@ -102,7 +69,16 @@
   const onHypno = document.body.classList.contains('hypno');
   const categories = new Map();
   let shopRoute;
-  if (!onHypno && !document.body.classList.contains('content-page')) {
+  const staticLinks = new Map();
+  if (document.body.classList.contains('info-page')) {
+    $('saved').onclick = () => location.assign($('home-link').href+'#saved');
+    $('top').onclick = () => window.scrollTo({top:0});
+    try {
+      const ids = JSON.parse(localStorage.getItem('pupxian.saved.v1')||'[]');
+      if (Array.isArray(ids)) $('saved-num').textContent = ids.length || '';
+    } catch { /* the browser can disable local storage */ }
+  }
+  if ($('shop-data')) {
     // UK and GB share one filter. Keep historically ambiguous CH and SW labels literal.
     const regionCode = code => code === 'UK' ? 'GB' : code;
     const english = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames('en', {type:'region'}) : null;
@@ -147,7 +123,15 @@
     const shops = new Map();
     // Never interpret shop text as HTML. Without usable data leave the static page visible.
     const data = $('shop-data');
-    if (!data) return;
+    const current=data.dataset.current;
+    const allURL=$('all-cats').href;
+    const links=[...document.querySelectorAll('#extras a[data-shop]')];
+    const byLabel=new Map(links.map(a=>[a.dataset.shop,a]));
+    for (const a of links) {
+      staticLinks.set(categoryId(a.dataset.shop),a);
+      staticLinks.set(new URL(a.href).pathname.split('/').filter(Boolean).pop(),a);
+    }
+    if (current) $('saved').title='See all saved shops';
     let records;
     try { records = JSON.parse(data.textContent); } catch { return; }
     if (!Array.isArray(records)) return;
@@ -182,7 +166,7 @@
     }
     if (!shops.size) return;
     const entries = Array.from(shops.values()).sort(byName);
-    const regions = new Set();
+    const regions = new Set((JSON.parse(data.dataset.countries || 'null') || []).map(code=>code==='GB' ? 'UK' : code));
     for (const item of entries) {
       item.regions.forEach(code=>regions.add(code));
       item.names = Array.from(item.aliases,normalize);
@@ -253,7 +237,7 @@
     let timer;
     try {
       const data = JSON.parse(localStorage.getItem(storage) || '[]');
-      if (Array.isArray(data)) saved = new Set(data.filter(id=>shops.has(id)));
+      if (Array.isArray(data)) saved = new Set(data.filter(id=>typeof id==='string' && (current||shops.has(id))));
     } catch { persist = false; }
     function toast(text) {
       clearTimeout(timer);
@@ -326,21 +310,33 @@
       savedOnly = false;
       order.value = 'az';
     }
-    function choose(c) {
-      category = c && category!==c ? c : null;
-      render();
-      if ($('results').getBoundingClientRect().top < 0) goResults();
+    // Carry the current filters across a same-tab category selection.
+    // These values never appear in a link, in analytics or in shared bookmarks.
+    const transitionKey='pupxian.category.next';
+    function changeCategory(label) {
+      const target=byLabel.get(label)?.href || allURL;
+      try {
+        sessionStorage.setItem(transitionKey,JSON.stringify({
+          path:new URL(target).pathname, expires:Date.now()+30000,
+          query:query.value, region:region.value, order:order.value, savedOnly,
+          grid:!$('shops').classList.contains('list'),
+          scroll:$('results').getBoundingClientRect().top<0
+        }));
+      } catch { /* Category navigation also works with storage disabled. */ }
+      location.assign(target);
     }
-    $('all-cats').querySelector('small').textContent=entries.length;
-    $('all-cats').onclick=()=>choose(null);
-    for (const c of [...categories.values()].sort(byName)) {
-      const row=makeButton(null,()=>choose(c),'cat');
-      row.append(el('span',c.name),el('small',c.count));
-      row.dataset.category=c.id;
-      $('extras').append(row);
-      $('mobile-category').add(new Option(c.name,c.id));
+    for (const a of [$('all-cats'), ...links]) {
+      const label=a.dataset.shop || '';
+      if (label) $('mobile-category').add(new Option(label,label));
+      a.addEventListener('click',e=>{
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button!==0) return;
+        e.preventDefault();
+        if (!label && !current) return;
+        changeCategory(label===current ? '' : label);
+      });
     }
-    $('mobile-category').onchange = e=>choose(categories.get(e.target.value));
+    $('mobile-category').onchange = e=>changeCategory(e.target.value);
+    if (current) category=[...categories.values()].find(c=>c.name===current);
     function refreshChips() {
       const group = $('active');
       group.replaceChildren();
@@ -350,7 +346,7 @@
         b.append(icon('close'));
         group.append(b);
       }
-      if (category && (savedOnly || query.value.trim())) chip(category.name,()=>category=null);
+      if (category && (savedOnly || query.value.trim())) chip(category.name,()=>changeCategory(''));
       if (query.value.trim()) chip('“'+query.value.trim()+'”',()=>query.value='');
 
       if (savedOnly) chip('Saved',leaveSaved);
@@ -368,11 +364,9 @@
       $('saved-info').hidden = !savedOnly || !saved.size;
       $('saved-info').firstChild.textContent = persist ? 'Saved in this browser only. ' : 'Saved in this tab only. ';
       pressed($('saved'),savedOnly);
-      $('mobile-category').value = category?.id || '';
+      $('mobile-category').value = current || '';
       $('shortcut').hidden = !!query.value;
       $('columns').hidden = !results.length;
-      pressed($('all-cats'),!category);
-      for (const b of $('browse').querySelectorAll('[data-category]')) pressed(b,b.dataset.category===category?.id);
       refreshChips();
       if (!more) $('shops').replaceChildren();
       const start = $('shops').childElementCount;
@@ -392,7 +386,7 @@
       query.placeholder = tiny.matches ? 'Search shops…' : compact.matches ? 'Shop, product type or country' : 'Search by shop, product type or country';
       $('mobile-category').options[0].textContent = tiny.matches ? 'Category' : 'All categories';
       region.options[0].textContent = tiny.matches ? 'Country' : 'All countries';
-      $('subtitle').textContent = compact.matches
+      if (!current) $('subtitle').textContent = compact.matches
         ? entries.length+' kink shops in '+categories.size+' categories.'
         : 'A community guide to '+entries.length+' kink shops across '+categories.size+' categories.';
     }
@@ -419,6 +413,7 @@
       }
     }
     $('saved').onclick = ()=>{
+      if (current && !savedOnly) return location.assign(allURL+'#saved');
       if (savedOnly) leaveSaved();
       else {
         previous={query:query.value, region:region.value, order:order.value, category};
@@ -446,6 +441,7 @@
       },'solid'),makeButton('Cancel',()=>modal.close()));
     };
     function home() {
+      if (current) return location.assign(allURL);
       reset();render();
       window.scrollTo({top:0,behavior:smooth()});
     }
@@ -454,10 +450,37 @@
       if (id==='underwear--clothing' && !categories.has(id)) {
         reset();query.value='clothing';render();goResults();return;
       }
-      if (categories.has(id)) { reset();choose(categories.get(id));goResults(); }
+      if (id==='saved') {
+        if (!savedOnly) $('saved').click();
+      }
+      else if (staticLinks.has(id)) {
+        const a=staticLinks.get(id);
+        if (a.dataset.shop===current) goResults();
+        else location.replace(a.href);
+      }
       else if (id==='home' || id==='kink--gear-shops') home();
     };
+    try {
+      const next=JSON.parse(sessionStorage.getItem(transitionKey));
+      sessionStorage.removeItem(transitionKey);
+      if (next && next.path===location.pathname && next.expires>Date.now()) {
+        query.value=next.query;
+        region.value=next.region;
+        order.value=next.order;
+        savedOnly=!!next.savedOnly;
+        if (next.grid) $('grid').click();
+        if (next.scroll) requestAnimationFrame(goResults);
+      }
+    } catch { /* Storage is optional. */ }
     render();
+    window.addEventListener('pageshow',e=>{
+      if(!e.persisted)return;
+      try{
+        const ids=JSON.parse(localStorage.getItem(storage)||'[]');
+        if(Array.isArray(ids))saved=new Set(ids.filter(id=>typeof id==='string' && (current||shops.has(id))));
+      }catch{}
+      render();
+    });
   }
 
   function route(id) {
@@ -470,7 +493,7 @@
     if (id==='shop-updates') id='updates';
     // Keep old README anchors working without shadowing a shop category or a menu item.
     if (id==='additional-interesting-kink-sites--channels' || id==='chastity-1') id='resources';
-    if (id && linkSlugs.has(id) && !categories.has(id) && !Object.hasOwn(panels,id) &&
+    if (id && linkSlugs.has(id) && !categories.has(id) && !staticLinks.has(id) && !Object.hasOwn(panels,id) &&
         id!=='home' && id!=='kink--gear-shops') id='resources';
     if (Object.hasOwn(panels,id)) panels[id]();
     else if (shopRoute) shopRoute(id);
@@ -478,6 +501,7 @@
   document.addEventListener('click',e=>{
     const a=e.target.closest('a[href^="#"]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (!['#home','#about','#updates','#contribute','#disclaimer','#resources','#shop-updates'].includes(a.hash)) return;
     e.preventDefault();
     route(a.hash.slice(1));
   });

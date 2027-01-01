@@ -1,6 +1,6 @@
 {% comment %}
   The Pages workflow builds _data/updates.json. Only link to current entries.
-  Older notes are still rendered from README.md.
+  The Updates page also lists older notes from history.json.
 {% endcomment %}
 {% assign update_lists = 'shops links hypno events clubs recipes' | split: ' ' %}
 {% assign update_titles = 'Webshops|Other content|Hypno|Events|Clubs|DIY recipes' | split: '|' %}
@@ -8,7 +8,7 @@
 {% assign update_kinds = 'added changed removed' | split: ' ' %}
 {% for day in site.data.updates %}
 <section class="update-day">
-  <h3><time datetime="{{ day.date | escape }}">{{ day.date | escape }}</time></h3>
+  <h2><time datetime="{{ day.date | escape }}">{{ day.date | escape }}</time></h2>
   {% for list in update_lists %}
     {% assign changes = day[list] %}
     {% if changes %}
@@ -21,7 +21,11 @@
       {% for kind in update_kinds %}
         {% assign items = changes[kind] %}
         {% if items.size > 0 %}
-        <h4>{{ topic }} · {{ kind | capitalize }}</h4>
+        {% if items.size > 10 %}
+          <details><summary>{{ topic }} · {{ kind | capitalize }} <span>{{ items.size }}</span></summary>
+        {% else %}
+          <h3>{{ topic }} · {{ kind | capitalize }} <span>{{ items.size }}</span></h3>
+        {% endif %}
         <ul>
           {% for item in items %}
             {% assign can_link = false %}
@@ -43,6 +47,7 @@
             </li>
           {% endfor %}
         </ul>
+        {% if items.size > 10 %}</details>{% endif %}
         {% endif %}
       {% endfor %}
     {% endif %}

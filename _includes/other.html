@@ -23,8 +23,8 @@
     {% else %}
     {% include other-folder.html %}
     {% endif %}
-    <div class="lead"><h1 id="headline">{{ current_topic.title | escape }}</h1><a class="age" href="#disclaimer" aria-label="Adults only, read disclaimer">18+</a></div>
-    <p id="subtitle">{{ current_topic.description | escape }}</p>
+    <div class="lead"><h1 id="headline">{{ page.travel_heading | default: current_topic.title | escape }}</h1><a class="age" href="{{ page.prefix }}about/#adults" aria-label="Adults only, read disclaimer">18+</a></div>
+    <p id="subtitle">{{ page.travel_description | default: current_topic.description | escape }}</p>
     <form class="enhanced search" role="search">
       <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
       <input id="q" type="search" aria-label="{{ search_hint | escape }}" placeholder="{{ search_hint | escape }}" autocomplete="off" spellcheck="false">
@@ -33,7 +33,7 @@
     </form>
   </div>
 </div>
-<div class="wrap oc-main" data-current="{{ page.topic }}">
+<div class="wrap oc-main" data-current="{{ page.topic }}" data-kind="{{ page.travel_mode }}" data-root="{{ page.prefix }}" data-topics="{{ all_topics | map: 'topic' | jsonify | escape }}">
   {% unless page.topic %}
     <div class="oc-index" id="oc-index" role="navigation" aria-label="Topics">
       {% for t in topics %}
@@ -72,10 +72,12 @@
       <button id="oc-reset" type="button">Show all topics</button>
     </div>
     <p id="oc-empty" hidden></p>
-    {% comment %}One group per topic. Search and Saved can show results across all topics without loading any remote data.{% endcomment %}
-    {% for t in all_topics %}
+    <p id="oc-progress" role="status" hidden></p>
+    {% comment %}Only the active topic is part of this page. Search and Saved load other topics on demand.{% endcomment %}
+    {% if page.topic %}
+    {% assign t = current_topic %}
     {% if t.topic == 'travel' %}{% assign target = page.prefix | append: 'travel-events/' %}{% else %}{% assign target = hub | append: t.topic | append: '/' %}{% endif %}
-    <section class="oc-group" data-topic="{{ t.topic }}" data-keywords="{{ t.keywords | escape }}"{% unless t.topic == page.topic %} hidden{% endunless %}>
+    <section class="oc-group" data-topic="{{ t.topic }}" data-keywords="{{ t.keywords | escape }}">
       <h2 class="oc-tname" hidden><a href="{{ target }}">{{ t.title | escape }} <svg class="icon" aria-hidden="true"><use href="#oc-arrow"/></svg></a></h2>
       {% if t.topic == 'travel' %}
       {% include travel.html %}
@@ -123,6 +125,6 @@
       {% endfor %}
       {% endif %}
     </section>
-    {% endfor %}
+    {% endif %}
   </div>
 </div>
